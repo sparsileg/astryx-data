@@ -2,4 +2,4 @@
 
 Use the 'mkdocs' tool.
 
-Add new pages into mkdocs.yml
+Add new pages into mkdocs.yml and index.md

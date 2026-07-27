@@ -1,5 +1,32 @@
 # Astryx Change Log
 
+## Version 1.4.0
+July 27, 2026
+
+- Astryx now runs as an installable desktop app (Tauri) for Linux,
+  syncing all your data locally via SQLite instead of the browser,
+  alongside the existing web version. Windows and MacOS versions
+  planned.
+- Added a self-test view under Admin Tools that verifies the app's own
+  astronomy calculations against known-correct reference values.
+- Improved the accuracy of dusk/dawn, twilight, moon rise/set, and
+  angular separation calculations throughout the app.
+- Fixed a Sequence Planner bug where a target briefly dipping behind
+  terrain was wrongly flagged as an altitude violation.
+- Sped up sky-survey image loading and fixed occasional stale images
+  after switching telescopes.
+- Redesigned all dropdown menus for consistent styling and behavior
+  across web and desktop.
+- Replaced drag-and-drop target reordering in the Sequence Planner
+  with up/down buttons for better desktop reliability.
+- Added a new combined report that merges your ASIAir and PHD2 logs
+  into a single analysis of an imaging night, with per-frame quality
+  tiering, guiding analysis, findings, setting recommendations, and
+  PDF export.
+- Fixed numerous longstanding bugs in the ASIAir and PHD2 log
+  analysis, including guiding statistics that previously showed as
+  unusable on many nights.
+
 ## Version 1.3.0
 June 17, 2026
 
