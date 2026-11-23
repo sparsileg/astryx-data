@@ -55,14 +55,27 @@ def merge_numeric_field(p_value, s_value):
         return p_value
     return s_value if s_value else ''
 
+REQUIRED_FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
+                   'Size_max', 'Size_min', 'Common', 'Other']
+
+
 def read_as_dict(filename):
+    """Read a target CSV keyed by Object. Exits if the file is empty or malformed,
+    because merging an empty file silently produces a database missing those targets."""
     with open(filename, 'r', encoding='utf-8') as f:
         reader = csv.DictReader(f)
+        missing = [c for c in REQUIRED_FIELDS if c not in (reader.fieldnames or [])]
+        if missing:
+            print(f"Error: {filename} is empty or missing columns {missing}", file=sys.stderr)
+            sys.exit(1)
         result = {}
         for row in reader:
             if row['Object'] in result:
                 print(f"Warning: Duplicate Object '{row['Object']}' found in {filename}", file=sys.stderr)
             result[row['Object']] = row
+        if not result:
+            print(f"Error: {filename} has a header but no records", file=sys.stderr)
+            sys.exit(1)
         return result
 
 def main():

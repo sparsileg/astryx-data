@@ -1,0 +1,12 @@
+# Build intermediates and logs (./build.sh writes everything here)
+target-lists/build/
+
+# Left behind by the old 1-/2-/3- scripts
+target-lists/openngc.csv
+target-lists/openngc_addendum.csv
+target-lists/sac.csv
+target-lists/temp_dso.csv
+target-lists/scrubber.log
+
+__pycache__/
+*.pyc

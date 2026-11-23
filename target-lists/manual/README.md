@@ -1,0 +1,75 @@
+# Manual lists
+
+Hand-made data merged on top of the source catalogues by `../../build.sh`.
+Why particular objects are handled as they are, and which are left out on
+purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
+
+## Which file to edit
+
+| To... | Edit |
+|---|---|
+| Add a new object (any catalogue, or Extra for a one-off) | `misc_addendum.csv` |
+| Add a common name or other designation to an existing object | `misc_addendum.csv` (or `ic_addendum.csv` for IC objects) |
+| Add a size to an object that has none | `no-size-nebulae.csv` |
+| **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
+| Add to a catalogue that has its own file | `sharpless.csv`, `caldwell.csv`, `messier_addendum.csv`, `exotic.csv`, `minor_planets.csv` |
+
+An addendum can only **add**: names are appended, and Mag, Subr and sizes
+are filled only where empty. Type, RA, Dec and Const are taken from the
+first file that has the object, normally OpenNGC. That's why changing a
+value needs `overrides.csv`.
+
+## Row format (all files except overrides.csv)
+
+```
+Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
+```
+
+- **Existing object, adding names:** fill only Object, Catalogue and
+  Common and/or Other; leave the rest empty.
+  `NGC 7789,NGC,,,,,,,,,Caroline's Rose,`
+- **New object:** fill every field you can. RA in decimal hours, Dec in
+  decimal degrees, sizes in arcminutes, Type a code used in the database
+  (GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL).
+  **Give it a size**, or the scrubber removes it.
+  `WPS 46,Extra,REFNB,9.4186,69.0365,UMA,,,80,80,Vulcan Nebula,`
+- Quote a field that contains commas: `"Cygnus X-1, Cyg X-1"`.
+- Use the designation style of the rest of the database: `NGC 7789`,
+  `Sh 2-155`, `B 150`, with a space.
+
+After building, check that your object is under *Added* (or *Changed*) in
+the comparison, and not in the *not in the database* warning.
+
+## overrides.csv
+
+```
+Stage,Object,Field,Value,Reason
+openngc,NGC 6994,Type,OPNCL,"Why, specifically"
+```
+
+- **Stage**: where to apply it. `openngc`, `openngc_addendum` or `sac`
+  changes that converted source before the merge; `merged` changes the
+  merged data before the scrubber. For a value that comes from OpenNGC,
+  use `openngc`.
+- **Object**: the name as it appears at that stage (look in
+  `target-lists/build/<stage>.csv` after a build).
+- **Field**: any database field, or `DELETE` to remove the record. Setting
+  `Object` renames it; later rows use the new name.
+- **Reason**: required. It's the only record of why.
+
+An override that matches nothing stops the build, so a fix that a newer
+source release made unnecessary gets noticed.
+
+## The files
+
+| File | Contents |
+|---|---|
+| `misc_addendum.csv` | New objects and common names for any catalogue |
+| `ic_addendum.csv` | Common names for IC objects |
+| `messier_addendum.csv` | All 110 Messier objects with positions, types and NGC cross-references, so the catalogue is complete |
+| `caldwell.csv` | All 109 Caldwell objects |
+| `sharpless.csv` | Sharpless (Sh 2) H II regions |
+| `no-size-nebulae.csv` | Sizes for nebulae the sources give none, so the scrubber keeps them |
+| `exotic.csv` | Quasars, X-ray binaries, unusual supernova remnants (catalogue Exotic) |
+| `minor_planets.csv` | Bright asteroids (catalogue Minor Planet); positions are 0 because they move |
+| `overrides.csv` | Corrections that replace source values |

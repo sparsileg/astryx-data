@@ -1,0 +1,23 @@
+{
+    "openngc": {
+        "file": "openngc.txt",
+        "name": "OpenNGC NGC.csv",
+        "version": "v20231203",
+        "url": "https://github.com/mattiaverga/OpenNGC/blob/v20231203/database_files/NGC.csv",
+        "sha256": "d3a7aa38796a33c9fbd4966b392e02fd59b6fd04175c2a69f152a8097df2d535"
+    },
+    "openngc_addendum": {
+        "file": "openngc_addendum.txt",
+        "name": "OpenNGC addendum.csv",
+        "version": "v20231203",
+        "url": "https://github.com/mattiaverga/OpenNGC/blob/v20231203/database_files/addendum.csv",
+        "sha256": "6ba07156f3b39697badeeede1defc39e51064061f5cc17a9cb02655558481c6d"
+    },
+    "sac": {
+        "file": "SAC_DeepSky_Ver81_Fence.TXT",
+        "name": "Saguaro Astronomy Club Deep Sky Database",
+        "version": "8.1 (2010-03-22)",
+        "url": "",
+        "sha256": "9ca954d4ffa4edc0c9777fea4f719e58b61724f3e4ea8fc36ba3eaa314f4638c"
+    }
+}

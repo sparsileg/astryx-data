@@ -1,210 +1,180 @@
-# Create the target database
+# Creating the target database
 
-These scripts are found in the DSO folder. You will also need the Source
-folder with the original source files.
+For the everyday task, adding or correcting a target, follow the short
+recipe in the [README](../README.md#adding-or-correcting-a-target). This
+document explains what the build does, so you can change it or update a
+source catalogue.
 
+## Running it
 
-## Change History
-
-**v1**
-Initial version. Final database content was defined by the header:
-
-```
-Object	Type	RA	Dec	Const	Common	Other
-```
-
-**v2**
-Added additional information to the database, defined by the header:
+From the repo root. Needs only `python3` and its standard library (no pandas,
+no virtual environment).
 
 ```
-Object	Type	RA	Dec	Const	Mag	Subr	Size_max	Size_min	Common	Other
+./build.sh            # build, compare with the current database, install into src/data/
+./build.sh --dry-run  # build and compare only
+./build.sh --force    # install even if the comparison checks fail
+./deploy.sh [path]    # copy src/data/ into the astryx repo (default ../astryx)
 ```
 
-**v3**
-Added new field to the database, "Catalogue". New header:
+`build.sh` stops at the first error and shows the last lines of the log
+that explains it. All intermediate files and logs are in
+`target-lists/build/`, which is rebuilt every run and not committed:
+
+| File | Contents |
+|---|---|
+| `convert.log` | Row counts and unresolved duplicates from the conversions |
+| `overrides.log` | Every override applied |
+| `validate.log` | Validation output for each input file (informational) |
+| `merge.log` | Files merged and duplicate warnings |
+| `scrubber.log` | Every change the scrubber made, record by record |
+| `compare-report.txt` | Full comparison with the previous database |
+
+## The pipeline
 
 ```
-Object	Catalogue	Type	RA	Dec	Const	Mag	Subr	Size_max	Size_min	Common	Other
+original/openngc.txt ──convert──┐
+original/openngc_addendum.txt ──┤ apply overrides     manual/*.csv
+original/SAC_...Fence.TXT ──────┘  (per source)            │
+                                        │                  │
+                                        └──── merge ───────┘
+                                                │ apply "merged" overrides
+                                              scrub
+                                                │
+                                compare with src/data/ database ── fail? stop
+                                                │
+                                   install into src/data/ ── deploy.sh ──> astryx
 ```
 
-    * Object: Designator (M 31, NGC 5323, etc.)
-    * Catalogue: Messier, NGC, IC, etc.)
-    * Type: Type of object
-    * RA: Right Ascension
-    * Dec: Declination
-    * Const: Constellation
-    * Mag: Brightness magnitude
-    * Subr: Surface brightness (only for galaxies)
-    * Size_max: Major axis (arc minutes)
-    * Size_min: Minor axis (arc minutes)
-    * Common: Common name(s), if any (Crab Nebula, etc.)
-    * Other: Other name(s), if any
+**1. Check, convert, override, validate.**
+`bin/sources.py check` confirms the files in `original/` match the
+checksums in `original/sources.json`, so an accidental edit can't slip in.
+`process_raw_openngc.py` and `process_raw_sac.py` convert the two source
+formats to the database's CSV format (names like `NGC0224` become `NGC 224`,
+coordinates become decimal, types are mapped to SAC codes, OpenNGC `NonEx`
+and `Nova` records are dropped). `apply_overrides.py` then applies the rows
+of `manual/overrides.csv` for that source. `validate.py` checks every input
+and writes warnings to `validate.log`; it doesn't stop the build.
 
-The scripts *process_raw_openngc.py*, *process_raw_sac.py*, *validate.py*
-were updated to automatically add the new 'catalogue' field and contents
-when converting from the original TXT format into CSV file. The remaining
-existing files containing other catalogs or updated information were
-updated with the new field and contents.
+**2. Merge** (`merge.py`). `openngc.csv` is the primary file. The secondary
+files are merged in this order, set in `build.sh`:
 
-Changed mapping of some objects and annotated docs that some types never
-show up because we're using OpenNGC as the baseline. The other databases
-add information only if it is missing from the OpenNGC database.
+1. `openngc_addendum.csv`, `sac.csv`
+2. `manual/ic_addendum.csv`, `messier_addendum.csv`, `caldwell.csv`,
+   `misc_addendum.csv`, `minor_planets.csv`, `no-size-nebulae.csv`,
+   `exotic.csv`, `sharpless.csv`
 
-**v4**
+For an object already present, a secondary file can only **add** to it:
+`Common` and `Other` names are appended if new, and `Mag`, `Subr`,
+`Size_max`, `Size_min` are filled only if empty. Type, coordinates and
+constellation are never changed by the merge. Objects not yet present are
+added whole. To *replace* a value, use `manual/overrides.csv`.
+After the merge, overrides with stage `merged` are applied.
 
-Added multiple command-line options in **scrubber.py** to provide more
-flexibility in defining which catalogs to keep in the database and which to
-not keep.
+**3. Scrub** (`scrubber.py`, full reference in [scrubber.md](scrubber.md)).
+The options `build.sh` uses, in the order the scrubber runs them:
 
-Fixed bug where the --fill option was not doing reciprocal copies to the
-object in different catalogs
+| Option | Effect |
+|---|---|
+| `--create-missing` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way |
+| `--fill` with `--prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,LDN,Abell,Arp,Caldwell,Barnard,Messier"` | Fill empty fields from cross-referenced records, trusting catalogues in that order |
+| `--dupe-size` | If only one size is known, copy it to the other. (The scrubber then always swaps sizes where min > max.) |
+| `--to-extra "Pal,RCW,vdB"` | Fold these small catalogues into a virtual catalogue named Extra |
+| `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
+| `--rm-no-size` | Remove records with neither size. **This also removes manual entries without a size**; see [data decisions](data-decisions.md#known-gaps) |
+| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Sharpless"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
+| `--to-stars` | Change types 1STAR, 2STAR, ASTER to `Stars`, with Common "Single Star", "Double Star", "Asterism" |
+| `--null-sentinels` | Blank the placeholder magnitudes 79.9 and 99.9 |
 
+**4. Compare** (`compare.py`). The new database is compared with the one
+named in `src/data/targets-meta.json`. It prints totals, counts by catalogue
+and type, and the objects added, removed and changed. These checks stop the
+build unless `--force` is given:
 
-**v5**
+- wrong header, no records, duplicate names, RA outside 0–24 h or Dec
+  outside ±90°
+- Messier or Caldwell lost any object
+- the total, or any catalogue, shrank more than 2%, or a catalogue vanished
+- a Type value appeared that the previous database didn't have (usually an
+  unmapped type from a source)
 
-Added --to-extra <catalog-list> command line option to
-**scrubber.py**. This option condenses the specified catalogs into a
-virtual catalog named "Extra". This reduces the number of catalogs with a
-small number of objects to make it easier to select the desired catalogs
-for filtering.
+It also warns, without stopping, about objects in the manual lists that
+aren't in the result.
 
+**5. Install.** The new `astryx-targets-<version>.csv` and
+`targets-meta.json` go into `src/data/`, and the previous CSV is removed.
+The version is the Unix time of the build; the app reloads its targets
+whenever the version changes.
 
-## Summary
+**Deploy.** `deploy.sh` checks the record count against `targets-meta.json`,
+copies both files to `astryx/src/data/`, removes older CSVs there, and shows
+the astryx `git status`. It doesn't commit.
 
-There are two foundation data sources (openngc & SAC). Other catalogues or
-miscellaneous additions or modifications are manually created in CSV.
+## Database format
 
-
-**Steps**
-
-    * Convert the two base files (openngc & SAC) in "txt" format to CSV (comma
-      separated value) files.
-    * Convert the openngc_addendum to CSV.
-    * Validate all CSV files.
-    * Merge by using one database (openngc) as the original and then
-      adding, or updating, with the other databases.
-    * Validate the final output (final_targets.csv)
-    * Import CSV database
-
-## Detailed Instruction
-
-We use the merge.py script, which requires a target file to be designated
-the primary file and other input files to be designated as secondary
-files. The primary file is used as the baseline and the secondary files add
-only those things that the primary file does not have.
-
-But first, we have to create the initial primary and secondary files. The
-two initial target sets that we use come from the OpenNGC project and the
-SAC project. The OpenNGC data seems to be more current than the SAC
-database.
-
-The baseline is openngc.csv. All others are merged into the final database
-using that as the foundation. This means that the secondary databases
-contribute to the final database only if openngc.csv is missing
-information.
-
-We use the SAC type mappings, but some of the SAC types are not to be found
-in the final database because OpenNGC classified them
-differently. misc_addendum.csv can be used to add new information to the
-existing baseline as it becomes available. Put misc_addendum.csv as the
-last file to be merged.
-
-The interim working files are tab-separated. The final output is a comma
-separated file with double quote delimiters.
-
-To clean up the database, reduce duplication, and populate the data fields
-as much as possible, there is another utility called **scrubber.py**.
-
-
-## Running the scripts
-
-Note that these scripts run in the linux environment and require
-Python. However, creating a Windows script is trivial if Python is
-installed.
+Comma-separated, every field double-quoted, header row:
 
 ```
-./1-process-validate.sh*
-./2-do-merge.sh*
-./3-do-scrubber.sh*
+Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
 ```
 
-## Example Scripts
+| Field | Contents |
+|---|---|
+| Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
+| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, LDN, Abell, Arp, Extra, Exotic, Minor Planet |
+| Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet) in manual lists) |
+| RA | Right ascension, decimal hours, J2000 |
+| Dec | Declination, decimal degrees, J2000 |
+| Const | Constellation, three-letter upper case |
+| Mag | Visual magnitude |
+| Subr | Surface brightness (mostly galaxies) |
+| Size_max, Size_min | Major and minor axis, arcminutes |
+| Common | Common names, comma-separated |
+| Other | Other designations, comma-separated |
 
-**bin/1-process-validate.sh**
+`targets-meta.json` holds `filename`, `version` and `count`, which the app
+reads, plus `generated`, `catalogues` (count per catalogue) and `sources`
+(source versions) for people.
 
-```
-#!/bin/bash
+## Updating a source catalogue
 
-python bin/process_raw_openngc.py ../Source/openngc.txt > openngc.csv
-python bin/process_raw_openngc.py ../Source/openngc_addendum.txt > openngc_addendum.csv
-python bin/process_raw_sac.py ../Source/SAC_DeepSky_Ver81_Fence.TXT > sac.csv
+The originals in `target-lists/original/` are kept identical to the
+published files; corrections live in `manual/overrides.csv`. To move to a
+newer OpenNGC release:
 
-python bin/validate.py openngc.csv
-python bin/validate.py openngc_addendum.csv
-python bin/validate.py sac.csv
-python bin/validate.py manual/ic_addendum.csv
-python bin/validate.py manual/messier_addendum.csv
-python bin/validate.py manual/caldwell.csv
-python bin/validate.py manual/misc_addendum.csv
-```
+1. Download `database_files/NGC.csv` and `addendum.csv` from the release on
+   <https://github.com/mattiaverga/OpenNGC> and save them over
+   `openngc.txt` and `openngc_addendum.txt`.
+2. Update the entries in `original/sources.json`: `version`, `url` and
+   `sha256` (`sha256sum target-lists/original/openngc*.txt`). Note it in
+   [SOURCES.md](../target-lists/original/SOURCES.md).
+3. `./build.sh --dry-run`. An override that no longer matches stops the
+   build; check whether the new release fixed the problem and remove or
+   adjust the override.
+4. Read `compare-report.txt` carefully. Many changed values are expected;
+   large removals or new types are not. Use `--force` once you're satisfied.
+5. Record the update in the [changelog](target-database-changelog.md),
+   including the new source versions.
 
+## History of the format and tools
 
-**bin/2-do-merge.sh**
+**v1.** Header `Object Type RA Dec Const Common Other`.
 
+**v2.** Added Mag, Subr, Size_max, Size_min.
 
-```
-#!/bin/bash
+**v3.** Added Catalogue. The converters and `validate.py` fill it in; the
+manual files were updated. Some type mappings changed; some SAC types never
+appear because OpenNGC is the baseline and SAC only fills gaps.
 
+**v4.** `scrubber.py` options for choosing which catalogues to keep; fixed
+`--fill` not copying in both directions between catalogues.
 
-# merge all csv files and then scrub to produce the final CSV for import
+**v5.** `scrubber.py --to-extra` folds small catalogues into Extra.
 
-python bin/merge.py  \
-    -p openngc.csv \
-    -s openngc_addendum.csv sac.csv manual/ic_addendum.csv manual/messier_addendum.csv manual/caldwell.csv manual/misc_addendum.csv \
-    > temp_dso.csv
-
-rm -f openngc.csv openngc_addendum.csv sac.csv
-```
-
-
-**bin/3-do-scrubber.sh**
-
-```
-#!/bin/bash
-
-
-# scrubber.py - perform various operations to distribute accurate data and
-# to delete duplicate records.
-
-# --in read from the specified input file
-# --out output to the specified output file
-# --log log to file
-# --create-missing create missing records that are cross-referenced from other targets
-# --fill fill empty fields from cross-referenced targets in other catalogs
-# --prefer use the preferred catalogs, in specified order, for --fill
-# --dupe-size if only one size field is filled, copy the value to the other
-# --to-extra send the specified catalogs to the virtual Extra list
-# --keep keep only the specified catalogs
-# --dedupe-from delete records that are duplicates of each other from the specified catalogs
-#      --dedupe-from "NGC,IC,UGC,RCW,vdB,Pal"
-
-
-
-python bin/scrubber.py \
-       --in temp_dso.csv \
-       --out final_targets.csv \
-       --log scrubber.log \
-       --create-missing \
-       --fill \
-       --prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,Abell,Arp,Caldwell,Barnard,Messier" \
-       --dupe-size \
-       --to-extra "Pal,RCW,vdB" \
-       --keep "Abell,Arp,Barnard,Caldwell,Extra,IC,Messier,NGC,Sharpless"
-
-
-rm temp_dso.csv
-
-echo
-echo "Import final_targets.csv after clearing existing target database"
-echo
-```
+**v6 (November 2026).** One `build.sh` replaces the three numbered
+scripts; it stops on any error, compares each build with the previous one
+and installs only if checks pass. `deploy.sh` copies to the astryx repo.
+The OpenNGC converter no longer needs pandas. Originals restored to the
+published files, with checksums in `sources.json` and the three local edits
+moved to `manual/overrides.csv`. `targets-meta.json` gained `catalogues`
+and `sources`.

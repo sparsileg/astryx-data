@@ -1,0 +1,10 @@
+Stage,Object,Field,Value,Reason
+openngc,NGC 6994,Type,OPNCL,"OpenNGC types NGC 6994 (M 73) as Other. --fill copies that onto M 73 and --rm-unknown then removes M 73, leaving Messier incomplete. Treat it as an open cluster. See docs/data-decisions.md."
+openngc_addendum,Cl399,Object,Cr 399,"OpenNGC names Collinder 399 (Brocchi's Cluster) Cl399; use the Cr prefix the converter uses for Collinder."
+openngc_addendum,Cr 399,Catalogue,Cr,Catalogue to match the renamed Object.
+openngc_addendum,M 102,DELETE,,"OpenNGC lists M 102 as a duplicate of M 101 (NED's identification, which is disputed). Removed so M 102 comes from messier_addendum.csv instead. See docs/data-decisions.md."
+openngc,IC 4606,Type,REFNB,"IC 4606 is the Antares Nebula, the reflection nebulosity around Antares. OpenNGC types it Other (""nothing here; nominal position""), so --rm-unknown removed it."
+openngc,IC 4606,RA,16.491,"Antares (16h29m24s). OpenNGC's nominal IC position is about 35' away, where there is nothing."
+openngc,IC 4606,Dec,-26.432,Antares (-26°25'55'').
+openngc,IC 4606,Size_max,30,"Approximate extent of the nebulosity around Antares; OpenNGC has no size."
+openngc,IC 4606,Size_min,30,See Size_max.

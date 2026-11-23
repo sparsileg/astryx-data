@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import pandas as pd
 import sys
 import re
 import csv
@@ -15,6 +14,60 @@ Features:
     Creates the 12-field CSV output format with all fields quoted
     Includes error handling and informative error messages
 """
+
+_INT_RE = re.compile(r'^[+-]?\d+$')
+
+
+def is_missing(value):
+   """True for an empty cell (read_semicolon_table stores those as None)."""
+   return value is None
+
+
+def _is_float(text):
+   try:
+      float(text)
+      return True
+   except ValueError:
+      return False
+
+
+def read_semicolon_table(path):
+   """
+   Read a semicolon-separated file with a header row into (columns, rows).
+
+   Uses only the standard library. Column typing follows the rules the
+   script relied on when it used pandas, so the output is unchanged:
+   empty cells become None; a column whose values are all whole numbers and
+   has no empty cells becomes int; a column whose values are all numbers
+   (or whole numbers with some empty cells) becomes float, so 31 prints as
+   "31.0" and 5.00 as "5.0"; any other column stays text.
+   """
+   with open(path, newline='', encoding='utf-8') as f:
+      reader = csv.reader(f, delimiter=';')
+      columns = next(reader)
+      raw = [r for r in reader if r]
+
+   for line_num, r in enumerate(raw, start=2):
+      if len(r) != len(columns):
+         raise ValueError(f"line {line_num}: {len(r)} fields, expected {len(columns)}")
+
+   converters = []
+   for i in range(len(columns)):
+      present = [r[i] for r in raw if r[i] != '']
+      has_empty = len(present) != len(raw)
+      if present and not has_empty and all(_INT_RE.match(v) for v in present):
+         converters.append(int)
+      elif present and all(_is_float(v) for v in present):
+         converters.append(float)
+      else:
+         converters.append(str)
+
+   rows = []
+   for r in raw:
+      rows.append({col: (conv(v) if v != '' else None)
+                   for col, conv, v in zip(columns, converters, r)})
+   return columns, rows
+
 
 # Type field mapping dictionary
 # Map from OpenNGC value to SAC value, which we use for Astryx
@@ -49,7 +102,7 @@ def clean_object_name(name):
    Handles catalogues: NGC, IC, B (Barnard), C (Caldwell), ESO, H, HCG, M (Messier),
                        Me, Mel, MWSC, PGC, UGC, Cr
    """
-   if pd.isna(name) or str(name).strip() == '':
+   if is_missing(name) or str(name).strip() == '':
        return ''
 
    name_str = str(name).strip()
@@ -207,7 +260,7 @@ def clean_numeric_field(value):
    """
    Clean numeric field to remove unwanted .0 suffixes.
    """
-   if pd.isna(value) or str(value).strip() == '':
+   if is_missing(value) or str(value).strip() == '':
        return ''
 
    value_str = str(value)
@@ -221,7 +274,7 @@ def map_type_field(type_str):
    """
    Map Type field values according to the provided mapping.
    """
-   if pd.isna(type_str) or str(type_str).strip() == '':
+   if is_missing(type_str) or str(type_str).strip() == '':
        return ''
 
    type_str = str(type_str).strip()
@@ -231,7 +284,7 @@ def convert_ra_to_decimal(ra_str):
    """
    Convert RA from HH:MM:SS.ddd format to decimal hours.
    """
-   if pd.isna(ra_str) or str(ra_str).strip() == '':
+   if is_missing(ra_str) or str(ra_str).strip() == '':
        return ''
 
    try:
@@ -257,7 +310,7 @@ def convert_dec_to_decimal(dec_str):
    """
    Convert Dec from +/-DD:MM:SS.ddd format to decimal degrees.
    """
-   if pd.isna(dec_str) or str(dec_str).strip() == '':
+   if is_missing(dec_str) or str(dec_str).strip() == '':
        return ''
 
    try:
@@ -295,7 +348,7 @@ def convert_const_to_uppercase(const_str):
    """
    Convert constellation abbreviation to uppercase and handle special cases.
    """
-   if pd.isna(const_str) or str(const_str).strip() == '':
+   if is_missing(const_str) or str(const_str).strip() == '':
        return ''
 
    const_str = str(const_str).strip().upper()
@@ -310,7 +363,7 @@ def extract_field_unchanged(value):
    """
    Extract field value unchanged, return empty string if blank.
    """
-   if pd.isna(value) or str(value).strip() == '':
+   if is_missing(value) or str(value).strip() == '':
        return ''
    return str(value).strip()
 
@@ -382,11 +435,11 @@ def process_openngc_file(input_file_path):
    """
    try:
        # Read the CSV file with semicolon delimiter
-       df = pd.read_csv(input_file_path, sep=';', header=0)
+       columns, rows = read_semicolon_table(input_file_path)
 
        # Check for required columns. These are the columns we pull data from.
        required_cols = ['Name', 'Type', 'RA', 'Dec', 'Const', 'MajAx', 'MinAx', 'V-Mag', 'SurfBr', 'Common names', 'M', 'NGC', 'IC']
-       missing_cols = [col for col in required_cols if col not in df.columns]
+       missing_cols = [col for col in required_cols if col not in columns]
        if missing_cols:
            print(f"Error: Missing required columns: {missing_cols}", file=sys.stderr)
            return False
@@ -394,7 +447,7 @@ def process_openngc_file(input_file_path):
        # Process each row
        processed_rows = []
 
-       for index, row in df.iterrows():
+       for row in rows:
            # Field 1: Clean object names
            object_name = clean_object_name(row['Name'])
 
@@ -427,23 +480,23 @@ def process_openngc_file(input_file_path):
            subr_field = extract_field_unchanged(row['SurfBr'])
 
            # Field 10: Common
-           common_names = str(row['Common names']).strip() if pd.notna(row['Common names']) else ''
+           common_names = str(row['Common names']).strip() if not is_missing(row['Common names']) else ''
 
            # Field 11: Process M, NGC, IC fields and combine
            other_parts = []
 
            # Process M field - clean numeric values
-           if pd.notna(row['M']) and str(row['M']).strip() != '':
+           if not is_missing(row['M']) and str(row['M']).strip() != '':
                m_value = clean_numeric_field(row['M'])
                other_parts.append(f"M {m_value}")
 
            # Process NGC field - clean numeric values
-           if pd.notna(row['NGC']) and str(row['NGC']).strip() != '':
+           if not is_missing(row['NGC']) and str(row['NGC']).strip() != '':
                ngc_value = clean_numeric_field(row['NGC'])
                other_parts.append(f"NGC{ngc_value}")
 
            # Process IC field - clean numeric values
-           if pd.notna(row['IC']) and str(row['IC']).strip() != '':
+           if not is_missing(row['IC']) and str(row['IC']).strip() != '':
                ic_value = clean_numeric_field(row['IC'])
                other_parts.append(f"IC{ic_value}")
 
