@@ -104,11 +104,18 @@ aren't in the result.
 **5. Install.** The new `astryx-targets-<version>.csv` and
 `targets-meta.json` go into `src/data/`, and the previous CSV is removed.
 The version is the Unix time of the build; the app reloads its targets
-whenever the version changes.
+whenever the version is newer than the one it has stored.
 
 **Deploy.** `deploy.sh` checks the record count against `targets-meta.json`,
 copies both files to `astryx/src/data/`, removes older CSVs there, and shows
 the astryx `git status`. It doesn't commit.
+
+**Delivery.** Committing and pushing astryx publishes the database:
+
+- The **web app** loads it on its next start.
+- The **desktop app** (from 1.101.0) checks `https://app.astryx.tools/data/`
+  when it starts and asks whether to update, so it needs no new release.
+  Older desktop versions only get it with a new installer.
 
 ## Database format
 
@@ -132,9 +139,11 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
 | Common | Common names, comma-separated |
 | Other | Other designations, comma-separated |
 
-`targets-meta.json` holds `filename`, `version` and `count`, which the app
-reads, plus `generated`, `catalogues` (count per catalogue) and `sources`
-(source versions) for people.
+`targets-meta.json` holds `format`, `filename`, `version` and `count`, which
+the app reads, plus `generated`, `catalogues` (count per catalogue) and `sources`
+(source versions) for people. `format` (set in `bin/sources.py`) is
+raised only when the CSV changes in a way older apps can't read; they then
+ignore the new database instead of breaking. A file without it is format 1.
 
 ## Updating a source catalogue
 

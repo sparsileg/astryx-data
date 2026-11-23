@@ -22,7 +22,8 @@ This is the usual task, done every few months.
 4. **Record it** in [docs/target-database-changelog.md](docs/target-database-changelog.md).
 5. **Commit** this repo (the manual list, `src/data/` and the changelog).
 6. **Deploy:** `./deploy.sh` copies the database into `../astryx/src/data/`.
-   Commit it there.
+   Commit and push it there. The web app and the desktop app (1.101.0 and
+   later) pick it up on their next start.
 
 If a check fails, nothing is installed; the message says why.
 `./build.sh --dry-run` builds and compares without installing, and

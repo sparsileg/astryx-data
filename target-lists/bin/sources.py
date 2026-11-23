@@ -9,7 +9,7 @@ Source-file checks and database metadata for build.sh.
 
     sources.py meta original/sources.json TARGETS.csv VERSION
         Print targets-meta.json for TARGETS.csv to stdout. The app reads
-        filename, version and count; the rest is for people.
+        format, filename, version and count; the rest is for people.
 
 Uses only the Python standard library.
 """
@@ -53,11 +53,18 @@ def check(sources_path):
     return 0
 
 
+# The CSV layout the app expects. Raise it only when the columns change in a
+# way an older app can't read; older apps then ignore the database
+# (APP_CONFIG.TARGET_DATA_FORMAT in astryx).
+FORMAT = 1
+
+
 def meta(sources_path, targets_path, version):
     with open(targets_path, newline='', encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
     catalogues = Counter(r['Catalogue'] for r in rows)
     out = {
+        'format': FORMAT,
         'filename': os.path.basename(targets_path),
         'version': int(version),
         'count': len(rows),
