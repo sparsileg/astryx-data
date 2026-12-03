@@ -51,6 +51,7 @@ SECONDARY=(
     "$TL/manual/caldwell.csv"
     "$TL/manual/misc_addendum.csv"
     "$TL/manual/minor_planets.csv"
+    "$TL/manual/planets.csv"
     "$TL/manual/no-size-nebulae.csv"
     "$TL/manual/exotic.csv"
     "$TL/manual/sharpless.csv"
@@ -115,7 +116,7 @@ TARGET_FILE="astryx-targets-${EPOCH}.csv"
     --rm-no-size \
     --rm-unknown \
     --to-stars \
-    --keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Sharpless" \
+    --keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless" \
     > "$OUT/scrubber-stdout.log" 2>&1
 COUNT=$(( $(wc -l < "$OUT/$TARGET_FILE") - 1 ))
 echo "   $COUNT records -> build/$TARGET_FILE"

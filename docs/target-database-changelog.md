@@ -8,6 +8,18 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1796319229 (2026-12-03)
+
+14,038 targets (+11). Sources: OpenNGC v20231203, SAC 8.1. Built with
+`--force`: the new type `PLNET` fails the "new type" check on purpose.
+
+- Added the major planets Mercury, Venus, Mars, Jupiter, Saturn, Uranus and
+  Neptune, catalogue Planet, new type `PLNET` (Planet), RA/Dec 0
+  (`planets.csv`, astryx #464). Needs an app that knows `PLNET` (has it in
+  `NO_FIXED_POSITION_TYPES`); an older app would plan them at RA 0h, Dec 0°.
+- Added the dwarf planets MP 134340 Pluto, MP 136108 Haumea, MP 136199 Eris
+  and MP 136472 Makemake, nominal size 0.1' (`minor_planets.csv`, astryx #464).
+
 ## 1795404695 (2026-11-22)
 
 14,027 targets (+17). Sources: OpenNGC v20231203, SAC 8.1. First build

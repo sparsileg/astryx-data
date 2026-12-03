@@ -82,7 +82,7 @@ The options `build.sh` uses, in the order the scrubber runs them:
 | `--to-extra "Pal,RCW,vdB"` | Fold these small catalogues into a virtual catalogue named Extra |
 | `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
 | `--rm-no-size` | Remove records with neither size. **This also removes manual entries without a size**; see [data decisions](data-decisions.md#known-gaps) |
-| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Sharpless"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
+| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
 | `--to-stars` | Change types 1STAR, 2STAR, ASTER to `Stars`, with Common "Single Star", "Double Star", "Asterism" |
 | `--null-sentinels` | Blank the placeholder magnitudes 79.9 and 99.9 |
 
@@ -128,8 +128,8 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
 | Field | Contents |
 |---|---|
 | Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
-| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, LDN, Abell, Arp, Extra, Exotic, Minor Planet |
-| Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet) in manual lists) |
+| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, LDN, Abell, Arp, Extra, Exotic, Minor Planet, Planet |
+| Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
 | RA | Right ascension, decimal hours, J2000 |
 | Dec | Declination, decimal degrees, J2000 |
 | Const | Constellation, three-letter upper case |

@@ -12,7 +12,7 @@ purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
 | Add a common name or other designation to an existing object | `misc_addendum.csv` (or `ic_addendum.csv` for IC objects) |
 | Add a size to an object that has none | `no-size-nebulae.csv` |
 | **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
-| Add to a catalogue that has its own file | `sharpless.csv`, `caldwell.csv`, `messier_addendum.csv`, `exotic.csv`, `minor_planets.csv` |
+| Add to a catalogue that has its own file | `sharpless.csv`, `caldwell.csv`, `messier_addendum.csv`, `exotic.csv`, `minor_planets.csv`, `planets.csv` |
 
 An addendum can only **add**: names are appended, and Mag, Subr and sizes
 are filled only where empty. Type, RA, Dec and Const are taken from the
@@ -71,5 +71,6 @@ source release made unnecessary gets noticed.
 | `sharpless.csv` | Sharpless (Sh 2) H II regions |
 | `no-size-nebulae.csv` | Sizes for nebulae the sources give none, so the scrubber keeps them |
 | `exotic.csv` | Quasars, X-ray binaries, unusual supernova remnants (catalogue Exotic) |
-| `minor_planets.csv` | Bright asteroids (catalogue Minor Planet); positions are 0 because they move |
+| `minor_planets.csv` | Bright asteroids and the dwarf planets down to Eris (catalogue Minor Planet); positions are 0 because they move |
+| `planets.csv` | The major planets, Mercury to Neptune (catalogue Planet, type PLNET); positions are 0 because they move |
 | `overrides.csv` | Corrections that replace source values |

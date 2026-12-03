@@ -47,7 +47,7 @@ uses for Collinder objects.
 ## Catalogues
 
 **Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, LDN, Abell, Arp,
-Exotic, Minor Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
+Exotic, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
 is used only to cross-fill data and then dropped by `--keep`.
 
 **Extra.** A virtual catalogue for small catalogues that would clutter the
@@ -67,7 +67,17 @@ because M 40 is a double star.
 **Minor Planet.** Thirteen asteroids in `manual/minor_planets.csv`, added
 mainly so Ceres could be logged. Object names are `MP <number>`. Their
 positions change, so RA and Dec are 0 (see "Point sources and nominal
-sizes" below).
+sizes" below). The dwarf planets bright enough to image, down to Eris
+(mag 18.7), were added with them (astryx #464): MP 134340 Pluto, MP 136108
+Haumea, MP 136199 Eris and MP 136472 Makemake. Ceres was already in. The
+app works out their positions from Minor Planet Center orbits, as for the
+other minor planets.
+
+**Planet.** The seven major planets, Mercury to Neptune, in
+`manual/planets.csv` (astryx #464), type `PLNET`. The Object is the
+planet's name, with no Common name. RA and Dec are 0 and Const is empty:
+the app works out their positions from JPL's approximate planetary
+elements. Mag is the planet at its brightest.
 
 ## Objects deliberately left out
 
@@ -87,10 +97,12 @@ meaningful size get a nominal one:
 - **M 40** (Winnecke 4, a double star): 0.8', the pair's separation.
 - **Minor planets** and the point-like **Exotic** objects (Cygnus X-1,
   APM 08279+5255): 0.1'.
+- **Planets:** the largest apparent diameter, rounded up to 0.1'
+  (Saturn's with its rings; Uranus and Neptune 0.1').
 
-Minor planets move, so their RA and Dec are 0 and Const is empty. Any
-visibility the app shows for them is for that fixed point, not the
-asteroid.
+Minor planets and planets move, so their RA and Dec are 0 and Const is
+empty. The app treats their types (`MPLAN`, `PLNET`) as having no fixed
+position (`APP_CONFIG.NO_FIXED_POSITION_TYPES`) and never uses that 0, 0.
 
 ## History of fixes
 

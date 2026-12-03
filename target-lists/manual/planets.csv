@@ -1,0 +1,8 @@
+"Object","Catalogue","Type","RA","Dec","Const","Mag","Subr","Size_max","Size_min","Common","Other"
+"Jupiter","Planet","PLNET","0","0","","-2.9","","0.8","0.8","",""
+"Mars","Planet","PLNET","0","0","","-2.9","","0.4","0.4","",""
+"Mercury","Planet","PLNET","0","0","","-2.5","","0.2","0.2","",""
+"Neptune","Planet","PLNET","0","0","","7.7","","0.1","0.1","",""
+"Saturn","Planet","PLNET","0","0","","-0.5","","0.8","0.8","",""
+"Uranus","Planet","PLNET","0","0","","5.3","","0.1","0.1","",""
+"Venus","Planet","PLNET","0","0","","-4.9","","1.1","1.1","",""
