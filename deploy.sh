@@ -40,3 +40,6 @@ done
 echo "Deployed $NAME ($COUNT records) to $DEST"
 echo
 git -C "$ASTRYX" status --short -- src/data || true
+echo
+echo "Next, in $ASTRYX: run 'just guide-stats' and paste its output into"
+echo "guide/chapters/appendix-target-database.md (the Guide's figures must match; astryx #417)."
