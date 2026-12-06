@@ -8,6 +8,13 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1796524730 (2026-12-06)
+
+14,038 targets (+0). Sources: OpenNGC v20231203, SAC 8.1.
+
+- IC 447 named Dreyer's Nebula (`ic_addendum.csv`). IC 2169, which OpenNGC
+  lists as the same nebula, takes the name too (cross-fill).
+
 ## 1796319229 (2026-12-03)
 
 14,038 targets (+11). Sources: OpenNGC v20231203, SAC 8.1. Built with
