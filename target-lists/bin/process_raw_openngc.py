@@ -11,7 +11,7 @@ Features:
     Outputs processed data to stdout (redirect to file of your choice)
     Converts RA/Dec coordinates to decimal format with trailing zeros removed
     Handles positive/negative declinations correctly
-    Creates the 12-field CSV output format with all fields quoted
+    Creates the 13-field CSV output format with all fields quoted
     Includes error handling and informative error messages
 """
 
@@ -429,6 +429,7 @@ def process_openngc_file(input_file_path):
    SurfBr(14)           -> Subr
    MajAx(6)             -> Size_max
    MinAx(7)             -> Size_min
+   PosAng(8)            -> Pos_angle (degrees, north through east; Issue #468)
    "Common names"(29)   -> Common
    M(24),NGC(25),IC(26) -> Other
 
@@ -438,7 +439,7 @@ def process_openngc_file(input_file_path):
        columns, rows = read_semicolon_table(input_file_path)
 
        # Check for required columns. These are the columns we pull data from.
-       required_cols = ['Name', 'Type', 'RA', 'Dec', 'Const', 'MajAx', 'MinAx', 'V-Mag', 'SurfBr', 'Common names', 'M', 'NGC', 'IC']
+       required_cols = ['Name', 'Type', 'RA', 'Dec', 'Const', 'MajAx', 'MinAx', 'PosAng', 'V-Mag', 'SurfBr', 'Common names', 'M', 'NGC', 'IC']
        missing_cols = [col for col in required_cols if col not in columns]
        if missing_cols:
            print(f"Error: Missing required columns: {missing_cols}", file=sys.stderr)
@@ -472,6 +473,10 @@ def process_openngc_file(input_file_path):
 
            # Field 7: Size_min (MinAx) - unchanged
            size_min_field = extract_field_unchanged(row['MinAx'])
+
+           # Field 13: Pos_angle (PosAng), whole degrees: the column has
+           # empty cells, so it is read as float (Issue #468)
+           pos_angle_field = clean_numeric_field(row['PosAng'])
 
            # Field 8: Mag (V-Mag) - unchanged
            mag_field = extract_field_unchanged(row['V-Mag'])
@@ -509,7 +514,7 @@ def process_openngc_file(input_file_path):
            # Extract catalogue from object name
            catalogue_field = extract_catalogue(object_name)
 
-           # Create row with exactly 12 fields (added Catalogue as field 2)
+           # Create row with exactly 13 fields (added Catalogue as field 2, Pos_angle last)
            row_data = [
                object_name or '',      # Field 1: Object
                catalogue_field or '',  # Field 2: Catalogue
@@ -522,7 +527,8 @@ def process_openngc_file(input_file_path):
                size_max_field or '',   # Field 9: Size_max
                size_min_field or '',   # Field 10: Size_min
                common_names or '',     # Field 11: Common
-               other_field or ''       # Field 12: Other
+               other_field or '',      # Field 12: Other
+               pos_angle_field or ''   # Field 13: Pos_angle
            ]
 
            processed_rows.append(row_data)
@@ -535,12 +541,12 @@ def process_openngc_file(input_file_path):
 
        # Write header with CSV format
        writer = csv.writer(sys.stdout, quoting=csv.QUOTE_ALL)
-       writer.writerow(["Object", "Catalogue", "Type", "RA", "Dec", "Const", "Mag", "Subr", "Size_max", "Size_min", "Common", "Other"])
+       writer.writerow(["Object", "Catalogue", "Type", "RA", "Dec", "Const", "Mag", "Subr", "Size_max", "Size_min", "Common", "Other", "Pos_angle"])
 
        # Write data rows with explicit field count verification
        for row in processed_rows:
-           if len(row) != 12:
-               print(f"ERROR: Row has {len(row)} fields instead of 12: {row}", file=sys.stderr)
+           if len(row) != 13:
+               print(f"ERROR: Row has {len(row)} fields instead of 13: {row}", file=sys.stderr)
                continue
            writer.writerow(row)
 

@@ -8,3 +8,20 @@ openngc,IC 4606,RA,16.491,"Antares (16h29m24s). OpenNGC's nominal IC position is
 openngc,IC 4606,Dec,-26.432,Antares (-26°25'55'').
 openngc,IC 4606,Size_max,30,"Approximate extent of the nebulosity around Antares; OpenNGC has no size."
 openngc,IC 4606,Size_min,30,See Size_max.
+openngc,NGC 2736,Pos_angle,20,"OpenNGC has no position angle for the Pencil Nebula; SAC's PA (astryx #468). RCW 37 takes it through --fill."
+sac,vdB 20,Other,,"SAC links vdB 20 (the Electra nebulosity) to IC 349, which is Barnard's Merope Nebula, vdB 22. --fill then gave vdB 20 IC 349's names. Magakian 2003 has no NGC/IC for vdB 20."
+sac,vdB 20,Mag,,"SAC's 11.6 isn't the nebula's (Electra is 3.7); nebulae have no integrated magnitude in the database (docs/data-decisions.md, ""Magnitude"")."
+sac,vdB 23,Mag,,"SAC's 11.9 isn't the nebula's (vdB 23 is the Alcyone nebulosity; Alcyone is 2.9). See vdB 20."
+sac,NGC 2149,Other,vdB 66,"SAC writes VdB 66; the database writes vdB."
+openngc,IC 2118,Size_max,180,"OpenNGC has no size for the Witch Head; NGC 1909's, the same nebula. --fill takes an empty field from the last twin in Other, which is now vdB 36, an 820' circle around Rigel."
+openngc,IC 2118,Size_min,60,See Size_max.
+openngc,IC 420,Size_min,6.03,"OpenNGC gives only a major axis; without this vdB 44's 8.6' fills Size_min and is swapped into Size_max. See IC 349."
+openngc,NGC 7129,Size_min,2.1,"OpenNGC gives only a major axis; without this vdB 146's 9' fills Size_min and is swapped into Size_max. See IC 349."
+sac,vdB 126,Other,,"SAC gives vdB 126 (Vulpecula) Ced 16, which is vdB 17 near NGC 1333 in Perseus (Magakian 2003); the link made the two one object."
+vdb,vdB 5,Other,Sh 2-185,"Magakian gives vdB 5, the nebulosity around Gamma Cas, both IC 59 and IC 63, two nebulae OpenNGC keeps apart; in Other they would make the app show IC 59 and IC 63 as one target. vdB 5 is the region, as is Sh 2-185 (both 120' on Gamma Cas), not a twin of either nebula."
+vdb,vdB 22,Other,NGC 1435,"Magakian gives vdB 22 both NGC 1435 (the Merope Nebula) and IC 349 (Barnard's Merope Nebula, a small knot in it), which made IC 349 a twin of NGC 1435. vdB 22's 52' circle is NGC 1435's extent."
+sac,IC 349,Other,,"SAC links IC 349 to vdB 22, which is NGC 1435 (see vdB 22)."
+openngc,NGC 755,Other,NGC 763,"OpenNGC's NGC column on NGC 755 gives 0764, a double star 7 degrees south; NGC 763 is the duplicate entry for NGC 755 (OpenNGC's Dup record)."
+openngc,NGC 6851,Other,,"OpenNGC's NGC column gives 6861A, a galaxy 29' away."
+openngc,NGC 7368,Other,,"OpenNGC's IC column gives 1459, a galaxy 3.7 degrees away (IC 1459's group, not the same object)."
+openngc,NGC 7418,Other,,"OpenNGC's IC column gives 1459, a galaxy 35' away (IC 1459's group, not the same object)."

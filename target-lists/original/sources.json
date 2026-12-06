@@ -19,5 +19,26 @@
         "version": "8.1 (2010-03-22)",
         "url": "",
         "sha256": "9ca954d4ffa4edc0c9777fea4f719e58b61724f3e4ea8fc36ba3eaa314f4638c"
+    },
+    "vdb": {
+        "file": "vdb_VII_21.tsv",
+        "name": "van den Bergh, Catalogue of Reflection Nebulae (1966), VizieR VII/21",
+        "version": "VizieR 2022-11-13",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-out.max=unlimited&-out.all&-out.add=_RAJ,_DEJ&-oc.form=d&-source=VII/21/catalog",
+        "sha256": "384510a6d03a26e962c1409cb8cb1d0765ea8d01b2ae42f28cf15539859bea4c"
+    },
+    "magakian": {
+        "file": "magakian_J_AA_399_141.tsv",
+        "name": "Magakian, Merged catalogue of reflection nebulae (2003), VizieR J/A+A/399/141",
+        "version": "VizieR 2006-02-20",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/399/141&-out.max=unlimited&-out.all&-out.add=_RAJ,_DEJ&-oc.form=d",
+        "sha256": "22ddb6b5ff8e74ef3900006b796f1dd3aa09ba9634214553e0de2fcff2dee659"
+    },
+    "constellation_bounds": {
+        "file": "constellation_bounds_VI_42.tsv",
+        "name": "Roman, Identification of a Constellation From Position (1987), VizieR VI/42",
+        "version": "VizieR 2026-06-05",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-out.max=unlimited&-out.all&-source=VI/42/data",
+        "sha256": "875a1d2c951768c5aab6cb7e910be89f3c2acead02d38a77d2ba0292d9516864"
     }
 }

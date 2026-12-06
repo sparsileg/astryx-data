@@ -25,6 +25,7 @@ that explains it. All intermediate files and logs are in
 |---|---|
 | `convert.log` | Row counts and unresolved duplicates from the conversions |
 | `overrides.log` | Every override applied |
+| `links.log` | Every name `check_sac_links.py` dropped from a SAC record's `Other` |
 | `validate.log` | Validation output for each input file (informational) |
 | `merge.log` | Files merged and duplicate warnings |
 | `scrubber.log` | Every change the scrubber made, record by record |
@@ -34,10 +35,14 @@ that explains it. All intermediate files and logs are in
 
 ```
 original/openngc.txt ──convert──┐
-original/openngc_addendum.txt ──┤ apply overrides     manual/*.csv
-original/SAC_...Fence.TXT ──────┘  (per source)            │
-                                        │                  │
+original/openngc_addendum.txt ──┤
+original/vdb_VII_21.tsv ────────┤ apply overrides     manual/*.csv
+  (+ magakian, boundaries)      │  (per source)            │
+original/SAC_...Fence.TXT ──────┘                          │
+                                        │ check SAC links  │
+                                        │  (OpenNGC)       │
                                         └──── merge ───────┘
+                                                │ fill galaxies' Mag from B-Mag
                                                 │ apply "merged" overrides
                                               scrub
                                                 │
@@ -49,27 +54,44 @@ original/SAC_...Fence.TXT ──────┘  (per source)            │
 **1. Check, convert, override, validate.**
 `bin/sources.py check` confirms the files in `original/` match the
 checksums in `original/sources.json`, so an accidental edit can't slip in.
-`process_raw_openngc.py` and `process_raw_sac.py` convert the two source
-formats to the database's CSV format (names like `NGC0224` become `NGC 224`,
-coordinates become decimal, types are mapped to SAC codes, OpenNGC `NonEx`
-and `Nova` records are dropped). `apply_overrides.py` then applies the rows
-of `manual/overrides.csv` for that source. `validate.py` checks every input
+`process_raw_openngc.py`, `process_raw_vdb.py` and `process_raw_sac.py`
+convert the source formats to the database's CSV format (names like
+`NGC0224` become `NGC 224`, coordinates become decimal, types are mapped to
+SAC codes, OpenNGC `NonEx` and `Nova` records are dropped).
+`process_raw_vdb.py` reads three VizieR downloads: the vdB catalogue, with
+VizieR's J2000 position of each illuminating star; Magakian's 2003 merged
+catalogue of reflection nebulae, for each vdB's NGC/IC, Ced and DG numbers;
+and the constellation boundaries, to work out `Const` (see "vdB" in
+[data-decisions.md](data-decisions.md)). `apply_overrides.py` then applies the rows
+of `manual/overrides.csv` for that source. `check_sac_links.py` then drops
+names from SAC's `Other` that would join two different objects: an M, NGC
+or IC name OpenNGC calls another object, and any other name (UGC, OCL,
+LDN, Arp, ...) that two SAC records share when OpenNGC calls them different
+objects or, where OpenNGC doesn't know them, they lie farther apart than
+half the larger one's size. Each drop is in `links.log` (see "False
+cross-references" in [data-decisions.md](data-decisions.md)). `validate.py` checks every input
 and writes warnings to `validate.log`; it doesn't stop the build.
 
 **2. Merge** (`merge.py`). `openngc.csv` is the primary file. The secondary
 files are merged in this order, set in `build.sh`:
 
-1. `openngc_addendum.csv`, `sac.csv`
+1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv` (vdB before SAC, so the
+   vdB catalogue's position, type and size win for the vdB objects SAC has)
 2. `manual/ic_addendum.csv`, `messier_addendum.csv`, `caldwell.csv`,
    `misc_addendum.csv`, `minor_planets.csv`, `no-size-nebulae.csv`,
    `exotic.csv`, `sharpless.csv`
 
 For an object already present, a secondary file can only **add** to it:
 `Common` and `Other` names are appended if new, and `Mag`, `Subr`,
-`Size_max`, `Size_min` are filled only if empty. Type, coordinates and
+`Size_max`, `Size_min`, `Pos_angle` are filled only if empty.
+`Pos_angle` is optional in the inputs: only the OpenNGC files have it, and
+SAC and the manual lists keep their 12 columns. Type, coordinates and
 constellation are never changed by the merge. Objects not yet present are
 added whole. To *replace* a value, use `manual/overrides.csv`.
-After the merge, overrides with stage `merged` are applied.
+After the merge, `fill_bmag.py` gives a galaxy still without `Mag`, and
+whose twins have none, OpenNGC's `B-Mag` minus the galaxies' median B − V
+(0.76; see "Magnitude" in [data-decisions.md](data-decisions.md)). Then
+overrides with stage `merged` are applied.
 
 **3. Scrub** (`scrubber.py`, full reference in [scrubber.md](scrubber.md)).
 The options `build.sh` uses, in the order the scrubber runs them:
@@ -79,10 +101,10 @@ The options `build.sh` uses, in the order the scrubber runs them:
 | `--create-missing` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way |
 | `--fill` with `--prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,LDN,Abell,Arp,Caldwell,Barnard,Messier"` | Fill empty fields from cross-referenced records, trusting catalogues in that order |
 | `--dupe-size` | If only one size is known, copy it to the other. (The scrubber then always swaps sizes where min > max.) |
-| `--to-extra "Pal,RCW,vdB"` | Fold these small catalogues into a virtual catalogue named Extra |
+| `--to-extra "Pal,RCW"` | Fold these small catalogues into a virtual catalogue named Extra (vdB was folded in too until it became a catalogue of its own) |
 | `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
 | `--rm-no-size` | Remove records with neither size. **This also removes manual entries without a size**; see [data decisions](data-decisions.md#known-gaps) |
-| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
+| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless,vdB"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
 | `--to-stars` | Change types 1STAR, 2STAR, ASTER to `Stars`, with Common "Single Star", "Double Star", "Asterism" |
 | `--null-sentinels` | Blank the placeholder magnitudes 79.9 and 99.9 |
 
@@ -122,22 +144,23 @@ the astryx `git status`. It doesn't commit.
 Comma-separated, every field double-quoted, header row:
 
 ```
-Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
+Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_angle
 ```
 
 | Field | Contents |
 |---|---|
 | Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
-| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, LDN, Abell, Arp, Extra, Exotic, Minor Planet, Planet |
+| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, Abell, Arp, Extra, Exotic, Minor Planet, Planet |
 | Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
 | RA | Right ascension, decimal hours, J2000 |
 | Dec | Declination, decimal degrees, J2000 |
 | Const | Constellation, three-letter upper case |
-| Mag | Visual magnitude |
+| Mag | Visual (V) magnitude; for about 3,600 galaxies with none, OpenNGC's B magnitude converted to V (`fill_bmag.py`) |
 | Subr | Surface brightness (mostly galaxies) |
 | Size_max, Size_min | Major and minor axis, arcminutes |
 | Common | Common names, comma-separated |
 | Other | Other designations, comma-separated |
+| Pos_angle | Position angle of the major axis, whole degrees 0–180, north through east (OpenNGC's `PosAng`); empty when unknown. A Messier or Caldwell record takes its NGC/IC twin's through `--fill` |
 
 `targets-meta.json` holds `format`, `filename`, `version` and `count`, which
 the app reads, plus `generated`, `catalogues` (count per catalogue) and `sources`
@@ -187,3 +210,18 @@ The OpenNGC converter no longer needs pandas. Originals restored to the
 published files, with checksums in `sources.json` and the three local edits
 moved to `manual/overrides.csv`. `targets-meta.json` gained `catalogues`
 and `sources`.
+
+**v7 (December 2026).** Added `Pos_angle`, last, from OpenNGC's `PosAng`
+(astryx #468). Optional in every input, so SAC and the manual lists are
+unchanged; `compare.py` reads a previous database without it as empty.
+`format` 2 (astryx #467): an older desktop app would store the database
+without the angles and, once updated, not load it again, so it must not
+take this one. Format 2 needs Astryx 1.113.0 or later.
+`fill_bmag.py` fills a galaxy's empty `Mag` from OpenNGC's `B-Mag`, after
+the merge, so the app's Limiting Mag filter no longer passes about 3,600
+faint galaxies that had no magnitude.
+The vdB catalogue of reflection nebulae became a source of its own
+(`process_raw_vdb.py`, VizieR downloads in `original/`) and a kept
+catalogue, no longer folded into Extra. Overrides can target stage `vdb`.
+`check_sac_links.py` drops SAC cross-references OpenNGC contradicts, after
+SAC's overrides and before the merge (`links.log`).

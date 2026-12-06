@@ -8,6 +8,73 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1796534818 (2026-12-06)
+
+14,134 targets (−33). Sources unchanged. Compared with 1796533372. Built
+with `--force`: Arp, Extra and LDN shrinking fails the catalogue check on
+purpose. Why each change: "False cross-references" in
+[data-decisions.md](data-decisions.md).
+
+- False cross-references removed. A wrong name in `Other` made the app
+  show two different objects as one target and copied one's values onto
+  the other. Shared targets drop from 2,625 to 2,386; linked pairs farther
+  apart than half the larger size from 124 to 1 (NGC 5504A, 1′ from
+  NGC 5504).
+  - SAC (`check_sac_links.py`, new): 208 names dropped, M/NGC/IC names
+    OpenNGC calls another object, and UGC, OCL, LDN, Arp and other names
+    shared by different objects.
+  - OpenNGC (`overrides.csv`): NGC 755, NGC 6851, NGC 7368, NGC 7418.
+  - Manual lists: M 24 is IC 4715, not NGC 6603, and takes its position
+    and type (`Stars`); Sh 2-185 and vdB 5 no longer join IC 59 and IC 63;
+    Sh 2-37 is IC 1284 only; NGC 1893 no longer is Sh 2-236 / IC 410;
+    vdB 22 is NGC 1435 only, not IC 349; B 76 is not LDN 93 (B 86 is).
+- 33 removed: 23 stars and "nothing here" NGC/IC records that had a
+  galaxy's or nebula's values through a wrong link (IC 1126, IC 4681,
+  NGC 764, NGC 1855, ...), and 10 records made only from a shared name:
+  LDN 1450, 1470, 1472, 1583, 509, 534, 906, Arp 331 and RCW 60.
+- 319 changed, most by losing a wrong name from `Other`; those that took a
+  wrong twin's values now have the right ones (IC 117 has NGC 560's size
+  and magnitude, not NGC 558's; NGC 1893 6′, not 55′; NGC 6603 4.2′, not
+  60′).
+  11,584 targets have a position angle (was 11,626).
+- IC 349's size override is gone: without the vdB 22 link it keeps
+  25.7′ × 25.7′ by itself.
+
+## 1796533372 (2026-12-06)
+
+14,167 targets (+129). Sources: OpenNGC v20231203, SAC 8.1, and from VizieR
+the vdB catalogue (VII/21), Magakian 2003 (J/A+A/399/141) and the
+constellation boundaries (VI/42). Compared with 1796524730, the last
+database deployed. Built with `--force`: Extra shrinking 38% fails the
+catalogue check on purpose.
+
+- New catalogue vdB: van den Bergh's 158 reflection nebulae
+  (`process_raw_vdb.py`), 157 kept (vdB 76 has no size; it lies in
+  IC 2169). Its 29 records in Extra move to vdB, now typed reflection
+  nebulae with the catalogue's positions and sizes; 129 are new. NGC/IC,
+  Ced and DG numbers from Magakian in `Other`; 36 have an NGC/IC twin and
+  take its values and names. Extra drops from 73 to 45. Why each choice:
+  "vdB" in [data-decisions.md](data-decisions.md).
+- NGC/IC records gain their vdB number (and Ced, DG) in `Other`: 81 changed.
+- SAC errors fixed (`overrides.csv`): vdB 20 no longer linked to IC 349,
+  vdB 126 no longer to Ced 16, NGC 2149's "VdB 66" is vdB 66, and the
+  stars' magnitudes on vdB 20 and 23 are blanked. IC 349 is 25.7′ × 25.7′
+  (it was 60′ × 25.7′, SAC's vdB 20 size mixed in); IC 2118, IC 420 and
+  NGC 7129 keep their sizes through overrides.
+- New last column `Pos_angle`: the position angle of the major axis, from
+  OpenNGC's `PosAng` (astryx #468). 11,626 targets have one, Messier and
+  Caldwell from their NGC/IC twin. NGC 2736 with RCW 37 (20°) takes SAC's
+  angle through `overrides.csv`. IC 443 has none: it is a round shell, and
+  SAC's 170°, tried in a test build, didn't fit it (astryx #467).
+- 3,684 galaxies without a magnitude take OpenNGC's B magnitude converted
+  to V (B − 0.76; `fill_bmag.py`): 3,611 from their own B-Mag, the rest
+  their twins'. Astryx's Limiting Mag filter kept them at every limit.
+  NGC 3058 NED02, IC 573 and NGC 3058 NED 02 change from 15.0 (NGC 3058's,
+  the pair) to 13.8, their own. No other magnitude changed. 1,304 targets
+  have none, mostly nebulae (151 of them vdB).
+- `format` 2: needs Astryx 1.113.0 or later, which stores the angle on
+  desktop (astryx #467). Older apps keep the database they have.
+
 ## 1796524730 (2026-12-06)
 
 14,038 targets (+0). Sources: OpenNGC v20231203, SAC 8.1.

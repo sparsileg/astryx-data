@@ -14,6 +14,8 @@ This script inspects converted SAC and OpenNGC data files for the following pote
 - Type validation: Verify Type field contains only approved values from the standard list
 - Constellation validation: Verify Const field contains only approved constellation abbreviations
 - Numeric field validation: Verify Size_max, Size_min, Mag, and Subr are numeric (if not blank)
+- Pos_angle: optional last column (OpenNGC's sources have it, the others don't);
+  whole degrees 0-180 if not blank (Issue #468)
 """
 
 import sys
@@ -222,8 +224,9 @@ def validate_file(filename):
              header = next(reader)
              expected_header = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr', 'Size_max', 'Size_min', 'Common', 'Other']
 
-             if header != expected_header:
-                 print(f"{filename}, line 1, header mismatch - expected {expected_header}, got {header}")
+             if header not in (expected_header, expected_header + ['Pos_angle']):
+                 print(f"{filename}, line 1, header mismatch - expected {expected_header} (+ Pos_angle), got {header}")
+             columns = len(header)
 
          except StopIteration:
              print(f"{filename}, line 1, empty file")
@@ -237,12 +240,18 @@ def validate_file(filename):
              data_rows.append(row)
 
              # Check column count
-             if len(row) != 12:
-                 print(f"{filename}, line {line_num}, wrong number of columns: expected 12, got {len(row)}")
+             if len(row) != columns:
+                 print(f"{filename}, line {line_num}, wrong number of columns: expected {columns}, got {len(row)}")
                  line_num += 1
                  continue
 
-             object_name, catalogue_field, type_field, ra_field, dec_field, const_field, mag, subr, size_max, size_min, common_names, other_field = row
+             object_name, catalogue_field, type_field, ra_field, dec_field, const_field, mag, subr, size_max, size_min, common_names, other_field = row[:12]
+
+             # Validate Pos_angle (Field 13, optional)
+             if columns == 13 and row[12].strip():
+                 pos_angle = row[12].strip()
+                 if not (pos_angle.isdigit() and 0 <= int(pos_angle) <= 180):
+                     print(f"{filename}, line {line_num}, invalid Pos_angle (not 0-180): {pos_angle}")
 
              # Validate Object name (Field 1)
              valid, error = validate_object_name(object_name)
@@ -331,6 +340,8 @@ def validate_file(filename):
                  'Common': sum(1 for row in data_rows if not row[10].strip()),
                  'Other': sum(1 for row in data_rows if not row[11].strip())
              }
+             if columns == 13:
+                 empty_counts['Pos_angle'] = sum(1 for row in data_rows if not row[12].strip())
 
              print("Empty field counts:")
              for field, count in empty_counts.items():

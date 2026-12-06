@@ -12,10 +12,10 @@ original/ (which stay identical to the published downloads; see
 original/SOURCES.md).
 
 overrides.csv columns:
-    Stage   openngc, openngc_addendum or sac (a converted source, before the
+    Stage   openngc, openngc_addendum, sac or vdb (a converted source, before the
             merge) or merged (the merged file, before the scrubber)
     Object  the Object name as it appears at that stage
-    Field   one of the 12 database fields (Object renames the record), or
+    Field   one of the database fields (Object renames the record), or
             DELETE to remove the record
     Value   the new value (ignored for DELETE)
     Reason  why; shown nowhere else, so be specific
@@ -30,8 +30,10 @@ import csv
 import sys
 
 FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
-          'Size_max', 'Size_min', 'Common', 'Other']
-STAGES = {'openngc', 'openngc_addendum', 'sac', 'merged'}
+          'Size_max', 'Size_min', 'Common', 'Other', 'Pos_angle']
+# A source with no position angle (SAC, vdB) has the first 12 (Issue #468)
+HEADERS = (FIELDS, FIELDS[:-1])
+STAGES = {'openngc', 'openngc_addendum', 'sac', 'vdb', 'merged'}
 
 
 def load_overrides(path, stage):
@@ -64,8 +66,10 @@ def main():
 
     with open(args.input, newline='', encoding='utf-8') as f:
         reader = csv.DictReader(f)
-        if reader.fieldnames != FIELDS:
-            sys.exit(f"Error: {args.input} header is {reader.fieldnames}, expected {FIELDS}")
+        fields = reader.fieldnames
+        if fields not in HEADERS:
+            sys.exit(f"Error: {args.input} header is {fields}, expected {FIELDS} "
+                     f"(Pos_angle optional)")
         rows = list(reader)
 
     # Overrides apply in file order, so a rename can be followed by more
@@ -81,6 +85,8 @@ def main():
             del index[o['Object']]
             print(f"override: deleted {o['Object']}", file=sys.stderr)
             continue
+        if o['Field'] not in fields:
+            sys.exit(f"Error: {args.overrides}:{line}: {args.input} has no {o['Field']} column")
         print(f"override: {o['Object']} {o['Field']} {row[o['Field']]!r} -> {o['Value']!r}",
               file=sys.stderr)
         row[o['Field']] = o['Value']
@@ -89,9 +95,9 @@ def main():
             index[o['Value']] = row
 
     writer = csv.writer(sys.stdout, quoting=csv.QUOTE_ALL)
-    writer.writerow(FIELDS)
+    writer.writerow(fields)
     for r in rows:
-        writer.writerow([r[f] for f in FIELDS])
+        writer.writerow([r[f] for f in fields])
 
 
 if __name__ == '__main__':

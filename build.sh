@@ -7,9 +7,11 @@
 #   ./build.sh --force    install even if the comparison checks fail
 #
 # Steps:
-#   1. Check original/ against sources.json; convert OpenNGC and SAC to CSV;
-#      apply manual/overrides.csv; validate every input
+#   1. Check original/ against sources.json; convert OpenNGC, vdB and SAC to
+#      CSV; apply manual/overrides.csv; drop SAC cross-references OpenNGC
+#      contradicts (bin/check_sac_links.py); validate every input
 #   2. Merge: openngc.csv is the primary, the rest fill gaps in list order;
+#      fill galaxies' empty Mag from OpenNGC's B-Mag (bin/fill_bmag.py);
 #      apply the "merged" overrides
 #   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py)
 #   4. Compare the result with the database named in src/data/targets-meta.json
@@ -36,15 +38,18 @@ for arg in "$@"; do
     case "$arg" in
         --dry-run) DRY_RUN=1 ;;
         --force)   FORCE=1 ;;
-        -h|--help) sed -n '2,23p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        -h|--help) sed -n '2,24p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
         *) echo "Unknown option: $arg (try --help)" >&2; exit 2 ;;
     esac
 done
 
 # Secondary inputs, merged in this order. Each only fills fields the earlier
 # files left empty. Keep misc_addendum.csv late so its additions apply.
+# vdb.csv comes before sac.csv so the vdB catalogue's own position, type and
+# size win over SAC's for the vdB objects SAC has.
 SECONDARY=(
     "$OUT/openngc_addendum.csv"
+    "$OUT/vdb.csv"
     "$OUT/sac.csv"
     "$TL/manual/ic_addendum.csv"
     "$TL/manual/messier_addendum.csv"
@@ -81,12 +86,19 @@ echo "   original/ files match sources.json"
 "$PY" bin/process_raw_openngc.py original/openngc.txt          > "$OUT/openngc.raw.csv"          2>>"$OUT/convert.log"
 "$PY" bin/process_raw_openngc.py original/openngc_addendum.txt > "$OUT/openngc_addendum.raw.csv" 2>>"$OUT/convert.log"
 "$PY" bin/process_raw_sac.py original/SAC_DeepSky_Ver81_Fence.TXT > "$OUT/sac.raw.csv"          2>>"$OUT/convert.log"
+"$PY" bin/process_raw_vdb.py original/vdb_VII_21.tsv original/magakian_J_AA_399_141.tsv \
+    original/constellation_bounds_VI_42.tsv > "$OUT/vdb.raw.csv" 2>>"$OUT/convert.log"
 { grep -h '^Processed' "$OUT/convert.log" || true; } | sed 's/^/   /'
 
-for stage in openngc openngc_addendum sac; do
+for stage in openngc openngc_addendum sac vdb; do
     "$PY" bin/apply_overrides.py --stage "$stage" --overrides manual/overrides.csv \
         "$OUT/$stage.raw.csv" > "$OUT/$stage.csv" 2>>"$OUT/overrides.log"
 done
+# SAC names in Other that OpenNGC calls a different object would merge two objects
+mv "$OUT/sac.csv" "$OUT/sac.overrides.csv"
+"$PY" bin/check_sac_links.py "$OUT/sac.overrides.csv" original/openngc.txt original/openngc_addendum.txt \
+    > "$OUT/sac.csv" 2>"$OUT/links.log"
+tail -1 "$OUT/links.log" | sed 's/^check_sac_links: /   /'
 
 for f in "$OUT/openngc.csv" "${SECONDARY[@]}"; do
     "$PY" bin/validate.py "$f" >> "$OUT/validate.log" 2>&1
@@ -95,8 +107,12 @@ echo "   validated $(( ${#SECONDARY[@]} + 1 )) files (details: build/validate.lo
 
 step "2. Merge"
 "$PY" bin/merge.py -p "$OUT/openngc.csv" -s "${SECONDARY[@]}" > "$OUT/merged.raw.csv" 2>"$OUT/merge.log"
+# Galaxies still without a magnitude take OpenNGC's B-Mag, on the V scale
+"$PY" bin/fill_bmag.py "$OUT/merged.raw.csv" original/openngc.txt original/openngc_addendum.txt \
+    > "$OUT/merged.bmag.csv" 2>"$OUT/fill_bmag.log"
+sed 's/^fill_bmag: /   /' "$OUT/fill_bmag.log"
 "$PY" bin/apply_overrides.py --stage merged --overrides manual/overrides.csv \
-    "$OUT/merged.raw.csv" > "$OUT/merged.csv" 2>>"$OUT/overrides.log"
+    "$OUT/merged.bmag.csv" > "$OUT/merged.csv" 2>>"$OUT/overrides.log"
 echo "   $(( $(wc -l < "$OUT/merged.csv") - 1 )) records"
 echo "   $(grep -c '^override:' "$OUT/overrides.log" || true) overrides applied (details: build/overrides.log)"
 
@@ -111,12 +127,12 @@ TARGET_FILE="astryx-targets-${EPOCH}.csv"
     --fill \
     --prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,LDN,Abell,Arp,Caldwell,Barnard,Messier" \
     --dupe-size \
-    --to-extra "Pal,RCW,vdB" \
+    --to-extra "Pal,RCW" \
     --null-sentinels \
     --rm-no-size \
     --rm-unknown \
     --to-stars \
-    --keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless" \
+    --keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless,vdB" \
     > "$OUT/scrubber-stdout.log" 2>&1
 COUNT=$(( $(wc -l < "$OUT/$TARGET_FILE") - 1 ))
 echo "   $COUNT records -> build/$TARGET_FILE"
@@ -134,7 +150,7 @@ fi
 trap - ERR
 set +e
 "$PY" bin/compare.py "$OUT/$TARGET_FILE" "${PREV_ARGS[@]}" --report "$OUT/compare-report.txt" \
-    --expect "${SECONDARY[@]:2}"
+    --expect "${SECONDARY[@]:3}"
 CMP=$?
 set -e
 trap 'on_error $LINENO' ERR

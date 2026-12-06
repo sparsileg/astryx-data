@@ -15,6 +15,117 @@ differently. Values that must replace OpenNGC's go in
 which stay identical to the published downloads so a newer release can be
 dropped in.
 
+## Position angle
+
+`Pos_angle` comes from OpenNGC only (its NGC file and addendum), about
+11,500 objects; the scrubber's `--fill` copies it to Messier, Caldwell and
+other cross-referenced records. SAC has a `PA` column too, but it isn't
+used as a source (astryx #468). Tried in December 2026, it filled 164 gaps,
+mostly galaxy groups (where the angle is a member galaxy's) and stars, and
+through `--fill` changed 189 of OpenNGC's angles, 42 by more than 15°.
+Where both give an angle (4,952 objects), 4,289 agree within 15° and 204
+differ by more than 45°.
+
+NGC 2736, the Pencil Nebula, takes SAC's angle (20°, which RCW 37 takes
+too) through `overrides.csv`: a long thin filament, and the angle matches
+the sky image. IC 443, the Jellyfish Nebula, was given SAC's 170° too, then
+left without one: it is a round shell, and the 50′ × 40′ ellipse at 170°
+didn't fit it in the Viewfinder (astryx #467). It is drawn as a circle.
+
+## Magnitude
+
+`Mag` is a V (visual) magnitude: OpenNGC's `V-Mag`, then SAC's `MAG` where
+OpenNGC has none. That left 4,864 objects without one, 3,762 of them
+galaxies, mostly faint NGC and IC galaxies that OpenNGC gives only a B
+magnitude. Astryx's Limiting Mag filter keeps a target with no magnitude,
+so those galaxies passed every limit, however tight.
+
+Since December 2026 (`bin/fill_bmag.py`, run after the merge) a galaxy
+still without a magnitude takes OpenNGC's `B-Mag` shifted onto the V scale:
+Mag = B-Mag − 0.76, to 0.1 mag. 0.76 is the median B − V of the 3,328
+OpenNGC galaxies with both magnitudes, worked out from the data on each
+build (it is in `build/fill_bmag.log`); the middle half of them lie
+between 0.53 and 0.96, so a converted value is good to about ±0.2 for most
+galaxies, enough for a magnitude limit. Against the database's existing Mag (SAC's
+included) the median difference is 0.77, so the two scales agree.
+
+- A V magnitude always wins. The fill runs after the merge, so SAC's MAG
+  fills first; and a galaxy is skipped when a twin has a V magnitude (an
+  object named in its `Other`, or naming it), because the scrubber's
+  `--fill` copies that across. SAC calls NGC 3667 "NGC 3667A", so its MAG
+  lands on OpenNGC's NGC 3667A and comes back to NGC 3667 that way.
+- Galaxies only. OpenNGC has B magnitudes for a few nebulae and clusters
+  (19 bright and 10 reflection nebulae, 7 open clusters, 1 galaxy group),
+  but their colours vary too much for one offset.
+- 3,611 galaxies take a converted magnitude, 3,684 records with their
+  twins. 78 galaxies still have none (no B-Mag either), and 1,180 objects
+  in all, mostly bright and dark nebulae, which have no meaningful
+  integrated magnitude (1,304 once vdB was added: see "vdB" below).
+- One V magnitude changed: NGC 3058 NED02 (IC 573) had 15.0 through its
+  link to NGC 3058, the galaxy pair, in SAC; it now has its own, 13.8.
+
+## False cross-references
+
+Every name in `Other` is treated as the same object: the scrubber copies
+empty fields across and merges the `Other` lists, and the app shows linked
+targets once. So one wrong name joins two real objects, and the app hides
+one of them behind the other. In 1796533372, 2,625 targets shared an object
+with another entry; 124 linked pairs lay farther apart than half the larger
+one's size. They came from three places.
+
+**SAC's `OTHER` column** gives older identifications (SAC's NGC 558 is
+IC 117, where OpenNGC has IC 117 = NGC 560), neighbours and components
+(NGC 1516A in NGC 1516), and mistyped numbers shared by two unrelated
+objects (UGC 10353 on NGC 6126 and NGC 6162, 228′ apart). Group names did
+the same: Arp 331 on NGC 375, 382, 384 and 385; LDN 1472 on B 1 and B 2,
+69′ apart. `check_sac_links.py` (build step 1) drops these, using OpenNGC
+(Corwin's identifications) as the reference for M, NGC and IC, its `Dup`
+records included and its `NonEx` records as no object:
+
+- an M, NGC or IC name in a SAC record's `Other` that OpenNGC calls a
+  different object;
+- any other name two SAC records share when OpenNGC calls them different
+  objects or, where OpenNGC doesn't know them (Barnard, say), they lie
+  farther apart than half the larger one's size. It goes from all of them,
+  because the build can't tell which is right.
+
+In December 2026 that dropped 208 names. Records OpenNGC calls stars or
+"nothing here" no longer borrow a galaxy's values through a wrong link, so
+the scrubber removes them (IC 1126, IC 4681, NGC 1855, ...: 23 targets).
+The LDN, Arp and RCW records the scrubber created only from such a shared
+name go too: LDN 1450, 1470, 1472, 1583, 509, 534 and 906, Arp 331 and
+RCW 60. None had data of its own; each was a copy of one of the objects
+that named it.
+
+**OpenNGC's own NGC/IC columns**, in four cases, name an object far away.
+Overrides at stage `openngc` correct them: NGC 755's `0764` (a double star
+7° south; its duplicate is NGC 763), NGC 6851's `6861A` (29′ away), and
+`1459` on NGC 7368 and NGC 7418 (IC 1459's group, not IC 1459).
+
+**The manual lists** linked a region to the objects inside it:
+
+- M 24 is IC 4715, the Small Sagittarius Star Cloud (OpenNGC), not
+  NGC 6603, the small cluster inside it. `messier_addendum.csv` now says
+  so, and the star cloud's names (Delle Caustiche, Milky Way Patch,
+  Sagittarius Star Cloud) moved from NGC 6603 to IC 4715 in
+  `misc_addendum.csv`. M 24 takes IC 4715's position and type (`Stars`,
+  an asterism, as OpenNGC has it), and NGC 6603 its own 4.2′.
+- Sh 2-185 listed IC 59 and IC 63, which merged the two nebulae. It and
+  vdB 5 are now the 120′ region, named Gamma Cassiopeiae Nebula.
+- Sh 2-37 listed IC 1283 and IC 1284; it is IC 1284 (same position, same
+  size). OpenNGC notes that NGC 6589 "is not IC 1283", and IC 1283 now has
+  its own position and size.
+- NGC 1893, the cluster, listed Sh 2-236, which is IC 410, the nebula
+  around it. NGC 1893 now has its own size (6′, not 55′).
+- vdB 22 is NGC 1435, the Merope Nebula; IC 349, Barnard's Merope Nebula,
+  is a separate small knot in it.
+- B 76 was given LDN 93 in `no-size-nebulae.csv`; LDN 93 is B 86, the Ink
+  Spot, 552′ away.
+
+Left as they are: M 102 = NGC 5866 (see "Overrides in use"), and SAC
+links OpenNGC can't check between objects that touch, such as NGC 5504A to
+NGC 5504, 1′ apart (OpenNGC has no NGC 5504A).
+
 ## Overrides in use
 
 These were originally hand edits to the OpenNGC files. In November 2026 the
@@ -46,14 +157,72 @@ uses for Collinder objects.
 
 ## Catalogues
 
-**Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, LDN, Abell, Arp,
-Exotic, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
+**Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, vdB, LDN, Abell,
+Arp, Exotic, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
 is used only to cross-fill data and then dropped by `--keep`.
 
 **Extra.** A virtual catalogue for small catalogues that would clutter the
-catalogue filter: Pal, RCW and vdB are folded into it by `--to-extra`, and
+catalogue filter: Pal and RCW are folded into it by `--to-extra`, and
 one-off objects such as Ou 4 (Squid Nebula) and WPS 46 (Vulcan Nebula) are
 entered directly as `Extra` in `misc_addendum.csv`.
+
+**vdB.** Van den Bergh's Catalogue of Reflection Nebulae (1966, 158
+nebulae around stars north of −33°) is a catalogue of its own since
+database 1796533372. Until then SAC's 29 vdB objects were folded into
+Extra, typed emission nebulae, and the rest were missing. Why each choice:
+
+- *Source.* VizieR VII/21 (the 2022 corrected version), downloaded as TSV
+  because the catalogue itself gives only galactic coordinates to 0.1°;
+  VizieR adds the J2000 position of the illuminating star, which is used
+  as the nebula's. For a type II nebula, beside its star, the position is
+  off-centre by up to the radius.
+- *Size.* The catalogue gives the largest radius seen on the blue and the
+  red Sky Survey prints; the size is a circle twice the larger one, with no
+  position angle. vdB 76 has neither radius and is dropped by
+  `--rm-no-size`; it lies within IC 2169, which is in the database.
+- *Type* REFNB for all. A vdB that is also an NGC/IC object takes that
+  record's position, type, size and names through `--fill`, as Messier and
+  Caldwell do (NGC and IC rank above vdB in `--prefer`); the app then shows
+  it once, under NGC or IC.
+- *Other.* NGC/IC, Ced and DG numbers from Magakian's merged catalogue of
+  reflection nebulae (2003, VizieR J/A+A/399/141). Lettered parts (Ced 4a)
+  are left out, and so is a name Magakian gives to more than one vdB: DG 20
+  covers the whole Pleiades nebulosity, vdB 20 to 23, and in `Other` it
+  made the scrubber merge them into one object. Uncertain NGC/IC
+  identifications ("N2195(?)") are left out too.
+- *Common names* only through twins. SIMBAD's "VDB n" identifiers are the
+  illuminating stars, not the nebulae, so SIMBAD names were matched by
+  position and rejected: it calls vdB 152 the Cave Nebula, a name the
+  database gives to Sh 2-155 (C 9).
+- *Mag* empty, as for other nebulae: the catalogue's magnitude is the
+  star's. SAC's 11.6 for vdB 20 and 11.9 for vdB 23 (Electra and Alcyone
+  are 3.7 and 2.9) are blanked in `overrides.csv`.
+- *Constellation* from the position: precessed to B1875 (IAU 1976) and
+  looked up in the IAU boundaries (Roman 1987, VizieR VI/42). The lookup
+  agrees with OpenNGC's and SAC's `Const` for 14,009 of 14,014 database
+  targets.
+- *SAC's errors,* fixed in `overrides.csv`: SAC links vdB 20 to IC 349
+  (which is vdB 22) and vdB 126 to Ced 16 (which is vdB 17), and writes
+  NGC 2149's twin "VdB 66".
+- *Sizes it would have changed.* `--fill` takes an empty field from the last
+  twin listed in `Other`, whatever `--prefer` says, and fills an empty
+  `Size_min` from a twin even when `Size_max` is known, after which the two
+  are swapped if min > max. With the vdB links that gave IC 2118 (the
+  Witch Head) vdB 36's 820′ circle around Rigel in place of NGC 1909's
+  180′ × 60′, and IC 420 and NGC 7129 a vdB circle as their major axis
+  (IC 349 too, until it lost its false link to vdB 22). Overrides give
+  those three their own sizes. Changing the scrubber rule was tried in
+  December 2026 and rejected: it changed about 150 targets, shrinking about
+  45 open clusters from SAC's visual sizes to OpenNGC's single axis, and
+  the larger visual sizes are kept on purpose.
+- *vdB 5 and vdB 22.* Magakian gives each two NGC/IC objects. vdB 5 (with
+  Sh 2-185, the region around Gamma Cas) lists IC 59 and IC 63; vdB 22
+  lists NGC 1435 and IC 349. Overrides make vdB 5 a twin of Sh 2-185 and
+  vdB 22 of NGC 1435 only (see "False cross-references").
+
+Ced (Cederblad 1946) and LBN were looked at at the same time and left out:
+75 of Ced's 330 objects have no size anywhere, and LBN's 1,125 overlap
+Sharpless and NGC/IC heavily.
 
 **Stars.** Single stars, double stars and asterisms (types 1STAR, 2STAR,
 ASTER) are given type `Stars` by `--to-stars`, with Common names "Single

@@ -10,7 +10,8 @@ changed objects) and writes the full detail to --report. Exits 1 if a check
 fails, so a broken build is not installed:
 
   * the file has the wrong header, no records, or duplicate Object names
-  * a record has RA outside 0-24 or Dec outside -90..+90
+  * a record has RA outside 0-24 or Dec outside -90..+90, or a Pos_angle
+    that is not whole degrees 0-180
   * Messier or Caldwell lost any objects (closed catalogues)
   * the total, or any other catalogue, shrank by more than --max-drop-pct
   * a catalogue disappeared, or a Type value appeared that the previous
@@ -30,15 +31,17 @@ import sys
 from collections import Counter
 
 FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
-          'Size_max', 'Size_min', 'Common', 'Other']
+          'Size_max', 'Size_min', 'Common', 'Other', 'Pos_angle']
+# A database built before Pos_angle (Issue #468) is read with it empty
+LEGACY_FIELDS = FIELDS[:-1]
 CLOSED_CATALOGUES = ['Messier', 'Caldwell']
 SUMMARY_LIST_LIMIT = 25
 
 
-def load(path):
+def load(path, legacy=False):
     with open(path, newline='', encoding='utf-8') as f:
         reader = csv.DictReader(f)
-        if reader.fieldnames != FIELDS:
+        if reader.fieldnames != FIELDS and not (legacy and reader.fieldnames == LEGACY_FIELDS):
             return None, [f"{path}: header is {reader.fieldnames}, expected {FIELDS}"]
         rows, errors, seen = {}, [], set()
         for line, row in enumerate(reader, start=2):
@@ -46,6 +49,7 @@ def load(path):
             if obj in seen:
                 errors.append(f"{path}:{line}: duplicate Object '{obj}'")
             seen.add(obj)
+            row.setdefault('Pos_angle', '')
             rows[obj] = row
     if not rows:
         errors.append(f"{path}: no records")
@@ -62,6 +66,9 @@ def coordinate_errors(rows):
                 errors.append(f"{obj}: Dec {r['Dec']} outside -90..+90")
         except ValueError:
             errors.append(f"{obj}: RA/Dec not a number ({r['RA']!r}, {r['Dec']!r})")
+        pa = r['Pos_angle']
+        if pa != '' and not (pa.isdigit() and int(pa) <= 180):
+            errors.append(f"{obj}: Pos_angle {pa!r} not whole degrees 0-180")
     return errors
 
 
@@ -105,7 +112,7 @@ def main():
         summary.append(f"No previous database to compare with. New total: {len(new)}")
         summary += count_table('Catalogue', {}, new_cat)
     else:
-        old, old_errors = load(args.previous)
+        old, old_errors = load(args.previous, legacy=True)
         if old is None:
             print('\n'.join(old_errors), file=sys.stderr)
             return 1

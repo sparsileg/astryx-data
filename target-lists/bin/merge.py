@@ -3,7 +3,8 @@
 """
 Merge multiple astronomical datasets.
 Primary (-p) is base; augment Common and Other from secondary (-s) files.
-For numeric fields (Size_max, Size_min, Mag, Subr), preserve non-empty primary values.
+For numeric fields (Size_max, Size_min, Mag, Subr, Pos_angle), preserve non-empty primary values.
+Pos_angle is optional in the inputs: a file without it (SAC, the manual lists) leaves it empty.
 Outputs comma-separated values with double-quote delimiters.
 """
 
@@ -57,6 +58,8 @@ def merge_numeric_field(p_value, s_value):
 
 REQUIRED_FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
                    'Size_max', 'Size_min', 'Common', 'Other']
+# Optional in the inputs, last in the output (Issue #468)
+OPTIONAL_FIELDS = ['Pos_angle']
 
 
 def read_as_dict(filename):
@@ -118,6 +121,10 @@ def main():
                         primary_dict[obj].get('Subr', ''),
                         s_row.get('Subr', '')
                     )
+                    primary_dict[obj]['Pos_angle'] = merge_numeric_field(
+                        primary_dict[obj].get('Pos_angle', ''),
+                        s_row.get('Pos_angle', '')
+                    )
 
             # Add any new objects from this secondary file
             for obj in secondary_dict.keys():
@@ -131,8 +138,7 @@ def main():
         print(f"Error: Missing required column - {e}", file=sys.stderr)
         sys.exit(1)
 
-    # Updated fields list with all 12 fields (added Catalogue)
-    fields = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr', 'Size_max', 'Size_min', 'Common', 'Other']
+    fields = REQUIRED_FIELDS + OPTIONAL_FIELDS
 
     # Create merged rows from the final primary_dict
     merged_rows = []

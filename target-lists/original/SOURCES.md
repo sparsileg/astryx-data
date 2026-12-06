@@ -9,9 +9,15 @@ downloads. `build.sh` checks them against the SHA-256 checksums in
 |---|---|---|---|
 | `openngc.txt` | OpenNGC by Mattia Verga, `database_files/NGC.csv` | v20231203 | Identical to v20260307's NGC.csv. Licence CC-BY-SA 4.0 |
 | `openngc_addendum.txt` | OpenNGC, `database_files/addendum.csv` | v20231203 | Messier, Caldwell and other objects outside NGC/IC |
+| `vdb_VII_21.tsv` | van den Bergh, Catalogue of Reflection Nebulae (1966), VizieR VII/21, as TSV with VizieR's J2000 positions | VizieR 2022-11-13 (corrected version) | The query URL is in `sources.json` and in the file's header |
+| `magakian_J_AA_399_141.tsv` | Magakian, Merged catalogue of reflection nebulae (2003), VizieR J/A+A/399/141, TSV | VizieR 2006-02-20 | Cross-references for vdB (NGC/IC, Ced, DG). Saved as `J_AA`: no `+` in the name |
+| `constellation_bounds_VI_42.tsv` | Roman, Identification of a Constellation From Position (1987), VizieR VI/42, TSV | VizieR 2026-06-05 | Constellation boundaries, for vdB's `Const` |
 | `SAC_DeepSky_Ver81_Fence.TXT` | Saguaro Astronomy Club Deep Sky Database | 8.1, dated 2010-03-22 | Pipe-delimited ("fence") export. Documentation: `../../docs/Sacdoc.txt`. No download URL recorded |
 
 OpenNGC releases: <https://github.com/mattiaverga/OpenNGC/releases>.
+The VizieR files were downloaded on 2026-12-06 from the mirror at
+vizier.cfa.harvard.edu (the CDS servers returned 404 that day); each TSV
+keeps VizieR's header, with the query date and URL.
 Column documentation: `../../docs/openngc_guide.txt`.
 
 ## How the versions were identified

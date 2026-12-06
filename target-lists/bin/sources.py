@@ -56,7 +56,8 @@ def check(sources_path):
 # The CSV layout the app expects. Raise it only when the columns change in a
 # way an older app can't read; older apps then ignore the database
 # (APP_CONFIG.TARGET_DATA_FORMAT in astryx).
-FORMAT = 1
+# 2: Pos_angle, which the desktop app stores from Astryx 1.113.0 (astryx #467).
+FORMAT = 2
 
 
 def meta(sources_path, targets_path, version):
