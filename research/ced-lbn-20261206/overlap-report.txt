@@ -1,0 +1,495 @@
+Constellation check: 14009 of 14014 database targets agree (99.96%)
+
+== vdb.csv: 158 objects; types {'REFNB': 158}; no size 1; no Const 0
+   in database 28, names 35, near 12, new 83
+   vdB 1      REFNB     8.6'  in database vdB 1
+   vdB 2      REFNB     3.4'  new 
+   vdB 3      REFNB     1.8'  new 
+   vdB 4      REFNB     8.4'  new 
+   vdB 5      REFNB     120'  names IC 59, IC 63
+   vdB 6      REFNB     1.8'  near NGC 654 (3.4')
+   vdB 7      REFNB     6.2'  new 
+   vdB 8      REFNB     4.6'  in database vdB 8
+   vdB 9      REFNB     7.4'  new 
+   vdB 10     REFNB      16'  new 
+   vdB 11     REFNB     6.2'  new 
+   vdB 12     REFNB     4.6'  new 
+   vdB 13     REFNB     4.6'  new 
+   vdB 14     REFNB      46'  in database vdB 14
+   vdB 15     REFNB      54'  in database vdB 15
+   vdB 16     REFNB       9'  in database vdB 16
+   vdB 17     REFNB       8'  names NGC 1333
+   vdB 18     REFNB    14.2'  new 
+   vdB 19     REFNB     5.6'  names IC 348
+   vdB 20     REFNB      22'  in database vdB 20
+   vdB 21     REFNB      52'  names NGC 1432
+   vdB 22     REFNB      52'  in database vdB 22
+   vdB 23     REFNB      34'  in database vdB 23
+   vdB 24     REFNB       9'  in database vdB 24
+   vdB 25     REFNB     8.6'  new 
+   vdB 26     REFNB    11.4'  in database vdB 26
+   vdB 27     REFNB     8.6'  new 
+   vdB 28     REFNB    12.4'  names NGC 1555
+   vdB 29     REFNB    13.6'  in database vdB 29
+   vdB 30     REFNB      46'  new 
+   vdB 31     REFNB       9'  in database vdB 31
+   vdB 32     REFNB     1.8'  new 
+   vdB 33     REFNB     1.8'  names NGC 1788
+   vdB 34     REFNB      20'  names IC 405
+   vdB 35     REFNB       4'  new 
+   vdB 36     REFNB     820'  names IC 2118
+   vdB 37     REFNB    15.4'  in database vdB 37
+   vdB 38     REFNB      28'  in database vdB 38
+   vdB 39     REFNB     0.6'  new 
+   vdB 40     REFNB     0.6'  new 
+   vdB 41     REFNB     1.2'  new 
+   vdB 42     REFNB     5.6'  new 
+   vdB 43     REFNB     2.2'  new 
+   vdB 44     REFNB     8.6'  names IC 420
+   vdB 45     REFNB     0.6'  new 
+   vdB 46     REFNB     1.8'  names NGC 1999
+   vdB 47     REFNB    10.2'  near Sh 2-243 (2.6')
+   vdB 48     REFNB      28'  new 
+   vdB 49     REFNB      42'  in database vdB 49
+   vdB 50     REFNB     6.2'  names IC 431
+   vdB 51     REFNB    10.2'  names IC 432
+   vdB 52     REFNB     8.6'  names NGC 2023
+   vdB 53     REFNB     1.8'  new 
+   vdB 54     REFNB     1.2'  new 
+   vdB 55     REFNB     1.8'  new 
+   vdB 56     REFNB     1.2'  new 
+   vdB 57     REFNB     5.2'  names IC 435
+   vdB 58     REFNB     1.2'  new 
+   vdB 59     REFNB    13.6'  names NGC 2068
+   vdB 60     REFNB     8.6'  names NGC 2071
+   vdB 61     REFNB     1.2'  new 
+   vdB 62     REFNB     2.8'  new 
+   vdB 63     REFNB     0.6'  new 
+   vdB 64     REFNB     1.2'  new 
+   vdB 65     REFNB     4.6'  new 
+   vdB 66     REFNB     1.8'  names NGC 2149
+   vdB 67     REFNB     2.2'  names NGC 2170
+   vdB 68     REFNB     6.8'  new 
+   vdB 69     REFNB     6.2'  new 
+   vdB 70     REFNB      12'  new 
+   vdB 71     REFNB     3.4'  new 
+   vdB 72     REFNB     4.6'  names NGC 2182
+   vdB 73     REFNB     2.8'  names NGC 2185
+   vdB 74     REFNB     1.2'  new 
+   vdB 75     REFNB     6.8'  names IC 444
+   vdB 76     REFNB       -'  new 
+   vdB 77     REFNB     1.8'  new 
+   vdB 78     REFNB     5.6'  new 
+   vdB 79     REFNB     5.2'  new 
+   vdB 80     REFNB    11.4'  in database vdB 80
+   vdB 81     REFNB      36'  names IC 448
+   vdB 82     REFNB     6.2'  names NGC 2247
+   vdB 83     REFNB     0.6'  new 
+   vdB 84     REFNB     2.8'  new 
+   vdB 85     REFNB     2.2'  names NGC 2282
+   vdB 86     REFNB       4'  new 
+   vdB 87     REFNB     2.8'  new 
+   vdB 88     REFNB    14.2'  near Sh 2-293 (0.7')
+   vdB 89     REFNB     2.2'  new 
+   vdB 90     REFNB       8'  near Sh 2-295 (0.6')
+   vdB 91     REFNB     1.8'  new 
+   vdB 92     REFNB       4'  new 
+   vdB 93     REFNB      20'  near Sh 2-292 (0.3')
+   vdB 94     REFNB    11.2'  near Sh 2-297 (0.6')
+   vdB 95     REFNB     5.6'  new 
+   vdB 96     REFNB     5.6'  in database vdB 96
+   vdB 97     REFNB     2.2'  in database vdB 97
+   vdB 98     REFNB      16'  in database vdB 98
+   vdB 99     REFNB     200'  near Sh 2-1 (50.5')
+   vdB 100    REFNB    11.4'  names IC 4592
+   vdB 101    REFNB    11.4'  new 
+   vdB 102    REFNB    14.2'  near IC 4601 (4.0')
+   vdB 103    REFNB       9'  near IC 4601 (3.6')
+   vdB 104    REFNB      56'  near Sh 2-9 (18.8')
+   vdB 105    REFNB      28'  names IC 4603
+   vdB 106    REFNB      62'  names IC 4604
+   vdB 107    REFNB     234'  in database vdB 107
+   vdB 108    REFNB      28'  names IC 4605
+   vdB 109    REFNB      36'  new 
+   vdB 110    REFNB     1.2'  new 
+   vdB 111    REFNB    12.4'  in database vdB 111
+   vdB 112    REFNB     1.2'  new 
+   vdB 113    REFNB      17'  new 
+   vdB 114    REFNB     1.2'  new 
+   vdB 115    REFNB     1.8'  names IC 4684
+   vdB 116    REFNB     0.6'  new 
+   vdB 117    REFNB     2.2'  new 
+   vdB 118    REFNB     5.2'  names NGC 6589
+   vdB 119    REFNB     5.6'  names NGC 6590
+   vdB 120    REFNB     1.2'  new 
+   vdB 121    REFNB     0.6'  new 
+   vdB 122    REFNB     1.2'  new 
+   vdB 123    REFNB     3.4'  in database vdB 123
+   vdB 124    REFNB      36'  names IC 1287
+   vdB 125    REFNB     1.2'  new 
+   vdB 126    REFNB       8'  in database vdB 126
+   vdB 127    REFNB      66'  near Sh 2-84 (24.6')
+   vdB 128    REFNB       8'  in database vdB 128
+   vdB 129    REFNB      96'  new 
+   vdB 130    REFNB     1.2'  new 
+   vdB 131    REFNB     5.6'  new 
+   vdB 132    REFNB     5.6'  new 
+   vdB 133    REFNB    11.4'  in database vdB 133
+   vdB 134    REFNB      22'  new 
+   vdB 135    REFNB     2.8'  new 
+   vdB 136    REFNB     8.6'  new 
+   vdB 137    REFNB    13.6'  names IC 5076
+   vdB 138    REFNB     7.4'  new 
+   vdB 139    REFNB      17'  names NGC 7023
+   vdB 140    REFNB      20'  in database vdB 140
+   vdB 141    REFNB     8.4'  near Sh 2-136 (0.5')
+   vdB 142    REFNB     1.2'  new 
+   vdB 143    REFNB     9.6'  in database vdB 143
+   vdB 144    REFNB     3.4'  new 
+   vdB 145    REFNB     8.6'  in database vdB 145
+   vdB 146    REFNB       9'  names NGC 7129
+   vdB 147    REFNB     1.8'  new 
+   vdB 148    REFNB     3.4'  new 
+   vdB 149    REFNB     5.2'  new 
+   vdB 150    REFNB    11.4'  new 
+   vdB 151    REFNB    10.8'  new 
+   vdB 152    REFNB    13.6'  new 
+   vdB 153    REFNB     2.8'  new 
+   vdB 154    REFNB    10.2'  new 
+   vdB 155    REFNB     6.2'  new 
+   vdB 156    REFNB     188'  new 
+   vdB 157    REFNB     4.6'  new 
+   vdB 158    REFNB     3.4'  new 
+
+== ced.csv: 330 objects; types {'REFNB': 141, 'BRTNB': 141, 'CL+NB': 37, 'PLNNB': 11}; no size 75; no Const 0
+   named by 10, names 159, near 37, new 124
+   Ced 1      REFNB       3'  new 
+   Ced 2      BRTNB    35.0'  names IC 11
+   Ced 3      BRTNB      27'  names NGC 281, Sh 2-184
+   Ced 4a     BRTNB      18'  names IC 59
+   Ced 4b     BRTNB      11'  names IC 63
+   Ced 5      BRTNB      12'  new 
+   Ced 6a     BRTNB       6'  near IC 1795 (2.8')
+   Ced 6b     BRTNB       1'  new 
+   Ced 6c     BRTNB      27'  near IC 1795 (2.8')
+   Ced 7      CL+NB      50'  names IC 1805
+   Ced 8      BRTNB     120'  names IC 1831
+   Ced 9a     BRTNB      60'  names IC 1848
+   Ced 10     BRTNB       6'  new 
+   Ced 9b     BRTNB       -'  new 
+   Ced 9c     REFNB       4'  new 
+   Ced 9d     BRTNB       -'  new 
+   Ced 11     REFNB       1'  names IC 1871
+   Ced 12     REFNB       5'  new 
+   Ced 13     BRTNB       4'  new 
+   Ced 14     REFNB      30'  names vdB 15
+   Ced 15     REFNB      11'  names vdB 16
+   Ced 16     REFNB       9'  named by vdB 126
+   Ced 17     PLNNB       -'  new 
+   Ced 18a    BRTNB       -'  new 
+   Ced 19a    REFNB     120'  names IC 336
+   Ced 19b    REFNB     135'  names IC 341
+   Ced 18b    BRTNB     150'  near IC 348 (8.2')
+   Ced 20     REFNB      10'  names IC 348
+   Ced 21     BRTNB       6'  new 
+   Ced 19c    REFNB      16'  new 
+   Ced 19d    REFNB      20'  names vdB 20
+   Ced 19e    REFNB      21'  new 
+   Ced 19f    REFNB      30'  names NGC 1432
+   Ced 19g    CL+NB     400'  near IC 349 (9.0')
+   Ced 19h    REFNB      15'  new 
+   Ced 19i    REFNB     0.5'  names IC 349, vdB 22
+   Ced 19j    REFNB      30'  names NGC 1435
+   Ced 19k    REFNB       5'  new 
+   Ced 19l    REFNB      27'  names vdB 23
+   Ced 19m    REFNB    0.25'  names IC 1990
+   Ced 19n    REFNB       -'  new 
+   Ced 19o    REFNB      11'  new 
+   Ced 19p    REFNB       -'  new 
+   Ced 22     REFNB       2'  names IC 1995
+   Ced 19q    REFNB  128.82'  names IC 354
+   Ced 23     BRTNB    2.01'  names NGC 1465
+   Ced 24     REFNB  181.97'  names IC 353
+   Ced 25     CL+NB       3'  names NGC 1491, Sh 2-206
+   Ced 26     BRTNB     157'  names NGC 1499
+   Ced 27     REFNB       -'  new 
+   Ced 28     PLNNB       4'  names NGC 1514
+   Ced 29     BRTNB     180'  names IC 360
+   Ced 30     REFNB       1'  near B 10 (4.3')
+   Ced 31     BRTNB     5.5'  new 
+   Ced 32a    REFNB       -'  near Sh 2-238 (1.7')
+   Ced 32b    REFNB    1.82'  names NGC 1555, Sh 2-238
+   Ced 32c    REFNB       -'  near NGC 1555 (0.2')
+   Ced 33     REFNB       8'  new 
+   Ced 34     REFNB       8'  new 
+   Ced 35     CL+NB      12'  names NGC 1579, Sh 2-222
+   Ced 36     BRTNB       2'  new 
+   Ced 37     CL+NB     3.5'  names NGC 1624
+   Ced 38     REFNB      28'  names IC 2087
+   Ced 39     BRTNB       -'  new 
+   Ced 40     REFNB       8'  names NGC 1788
+   Ced 41a    REFNB     149'  near IC 2118 (28.7')
+   Ced 41b    REFNB       -'  new 
+   Ced 42     BRTNB      30'  names IC 405
+   Ced 43     CL+NB      23'  names IC 410
+   Ced 44     REFNB      39'  named by vdB 38
+   Ced 45     REFNB      40'  new 
+   Ced 46     CL+NB      13'  near IC 417 (1.8')
+   Ced 47     BRTNB       8'  new 
+   Ced 48     BRTNB       -'  new 
+   Ced 49     CL+NB       3'  names NGC 1931, Sh 2-237
+   Ced 50     PLNNB       -'  new 
+   Ced 51     BRTNB       -'  new 
+   Ced 52     BRTNB       6'  names IC 423
+   Ced 53     PLNNB       6'  names NGC 1952
+   Ced 54     BRTNB      30'  new 
+   Ced 55a    REFNB       -'  new 
+   Ced 55b    REFNB     5.0'  names NGC 1973
+   Ced 55c    BRTNB    10.0'  names NGC 1975
+   Ced 55d    CL+NB      66'  names NGC 1976
+   Ced 55e    BRTNB      42'  names NGC 1977
+   Ced 55f    CL+NB      14'  names NGC 1980
+   Ced 55g    BRTNB    20.0'  names NGC 1982
+   Ced 56     BRTNB      30'  new 
+   Ced 55h    BRTNB      50'  names NGC 1990
+   Ced 57     BRTNB     0.7'  names NGC 1985
+   Ced 55i    BRTNB      16'  names NGC 1999
+   Ced 55j    REFNB       5'  names IC 426
+   Ced 55k    REFNB      11'  names IC 430
+   Ced 55l    REFNB       5'  names IC 431
+   Ced 55m    REFNB       8'  names IC 432
+   Ced 55n    BRTNB      60'  names IC 434
+   Ced 55o    BRTNB      10'  names NGC 2023
+   Ced 55p    BRTNB      31'  names NGC 2024
+   Ced 55q    REFNB     4.5'  names IC 435
+   Ced 58     REFNB       -'  new 
+   Ced 59     BRTNB       3'  near B 35 (2.2')
+   Ced 55r    REFNB       -'  new 
+   Ced 55s    BRTNB    11.5'  names NGC 2064
+   Ced 55t    REFNB     7.5'  names NGC 2067
+   Ced 55u    REFNB       8'  names NGC 2068, M 78
+   Ced 55v    REFNB     4.5'  names NGC 2071
+   Ced 60     BRTNB      60'  new 
+   Ced 61     BRTNB       3'  new 
+   Ced 62     REFNB       2'  named by NGC 2163
+   Ced 63     REFNB       1'  names NGC 2170
+   Ced 64     BRTNB       -'  near Sh 2-261 (2.8')
+   Ced 65     REFNB       6'  new 
+   Ced 66     REFNB       3'  new 
+   Ced 67a    BRTNB      29'  names NGC 2175
+   Ced 67b    BRTNB       -'  new 
+   Ced 68     REFNB       3'  names NGC 2182
+   Ced 67c    REFNB       4'  near NGC 2175S (1.2')
+   Ced 69     REFNB       1'  names NGC 2183
+   Ced 70     REFNB     2.5'  names NGC 2185
+   Ced 71     REFNB       1'  new 
+   Ced 72     BRTNB       1'  names IC 2162
+   Ced 73     BRTNB    27.5'  names IC 443
+   Ced 74     REFNB     5.5'  names IC 444
+   Ced 75     REFNB       3'  new 
+   Ced 76a    BRTNB    80.0'  names NGC 2238
+   Ced 77     REFNB       5'  names IC 446, IC 2167
+   Ced 78     CL+NB    22.5'  names IC 2169, IC 447
+   Ced 76b    CL+NB      64'  names NGC 2244
+   Ced 79     REFNB      15'  names IC 448
+   Ced 80     REFNB       5'  names NGC 2245
+   Ced 81     REFNB       4'  names NGC 2247
+   Ced 82     BRTNB       -'  new 
+   Ced 83     BRTNB       2'  names NGC 2261
+   Ced 84a    BRTNB       -'  new 
+   Ced 84b    CL+NB      60'  names NGC 2264
+   Ced 85     BRTNB       -'  new 
+   Ced 84c    BRTNB       -'  new 
+   Ced 86     BRTNB     3.3'  names NGC 2283
+   Ced 87     REFNB       3'  names NGC 2282, IC 2172
+   Ced 88     BRTNB    1.69'  names IC 454
+   Ced 89a    BRTNB       -'  new 
+   Ced 89b    BRTNB     1.0'  names NGC 2327
+   Ced 89c    BRTNB    16.5'  names IC 2177
+   Ced 90     REFNB    10.5'  named by Sh 2-297
+   Ced 91     BRTNB       -'  new 
+   Ced 89d    BRTNB       -'  new 
+   Ced 92     BRTNB     1.0'  named by IC 466
+   Ced 89e    BRTNB       -'  new 
+   Ced 93     CL+NB       8'  new 
+   Ced 94a    BRTNB       -'  new 
+   Ced 94b    BRTNB       8'  names NGC 2359
+   Ced 95     BRTNB       -'  near C 64 (1.2')
+   Ced 96a    REFNB     5.5'  names vdB 96
+   Ced 96b    REFNB       5'  near vdB 96 (2.8')
+   Ced 96c    REFNB     5.5'  near vdB 96 (4.8')
+   Ced 97     BRTNB       -'  new 
+   Ced 98     BRTNB       -'  new 
+   Ced 99     BRTNB       -'  new 
+   Ced 100    REFNB      10'  new 
+   Ced 101    REFNB      15'  named by vdB 98
+   Ced 102    BRTNB       -'  new 
+   Ced 103    CL+NB     4.5'  names NGC 2467
+   Ced 104    BRTNB       -'  new 
+   Ced 105    BRTNB     2.0'  names NGC 2568
+   Ced 106a   REFNB      33'  new 
+   Ced 106b   REFNB       -'  new 
+   Ced 106c   REFNB      27'  new 
+   Ced 106d   REFNB    14.5'  new 
+   Ced 106e   REFNB       -'  new 
+   Ced 106f   REFNB       -'  new 
+   Ced 106g   BRTNB       -'  new 
+   Ced 106h   REFNB     5.0'  names NGC 2626
+   Ced 106i   REFNB      18'  new 
+   Ced 106j   REFNB    11.5'  new 
+   Ced 106k   REFNB       -'  new 
+   Ced 106l   REFNB      18'  new 
+   Ced 106m   CL+NB     6.0'  names IC 2395
+   Ced 106n   REFNB      16'  near RCW 32 (1.9')
+   Ced 106o   REFNB      22'  new 
+   Ced 107    REFNB    20.0'  names NGC 3199
+   Ced 108    BRTNB    15.5'  names NGC 3324, IC 2599
+   Ced 109a   CL+NB     120'  names NGC 3372
+   Ced 109b   BRTNB     3.0'  names NGC 3503
+   Ced 110    BRTNB       -'  new 
+   Ced 111    REFNB       -'  new 
+   Ced 112    REFNB       2'  names IC 2631
+   Ced 113a   CL+NB     3.0'  names NGC 3576
+   Ced 113b   CL+NB    20.0'  names NGC 3579
+   Ced 113c   CL+NB       -'  near NGC 3579 (4.0')
+   Ced 113d   CL+NB       -'  near NGC 3579 (2.3')
+   Ced 113e   CL+NB       -'  near NGC 3579 (2.7')
+   Ced 113f   CL+NB       -'  new 
+   Ced 114    BRTNB     0.7'  names NGC 3699
+   Ced 115    BRTNB       5'  names IC 2872
+   Ced 116    REFNB    15.5'  new 
+   Ced 117    BRTNB       8'  near RCW 61 (1.1')
+   Ced 118    REFNB      66'  names IC 2944
+   Ced 119    REFNB     0.3'  new 
+   Ced 120    REFNB    3.32'  names NGC 3882
+   Ced 121    BRTNB     0.5'  names IC 2966
+   Ced 122    REFNB     150'  near NGC 5120 (34.5')
+   Ced 123    PLNNB       3'  names NGC 5189
+   Ced 124    REFNB       -'  new 
+   Ced 125a   REFNB      67'  new 
+   Ced 125b   REFNB      34'  new 
+   Ced 125c   REFNB      47'  new 
+   Ced 126    BRTNB       -'  new 
+   Ced 125d   CL+NB      50'  new 
+   Ced 125e   CL+NB       -'  new 
+   Ced 127    REFNB      23'  names IC 4591
+   Ced 128    REFNB     195'  names IC 4592
+   Ced 129a   REFNB      15'  new 
+   Ced 129b   REFNB      22'  near IC 4601 (4.2')
+   Ced 129c   REFNB      22'  near IC 4601 (4.5')
+   Ced 130    REFNB     130'  near Sh 2-9 (18.6')
+   Ced 131a   REFNB      20'  names IC 4603
+   Ced 131b   REFNB     124'  names IC 4604
+   Ced 132    REFNB     126'  named by vdB 107
+   Ced 133    REFNB      30'  names IC 4605
+   Ced 134    REFNB      30'  names IC 4606
+   Ced 135a   BRTNB    1.41'  names NGC 6164, NGC 6165
+   Ced 135b   BRTNB     2.5'  names NGC 6165, NGC 6164
+   Ced 136a   BRTNB    20.0'  names NGC 6188
+   Ced 136b   BRTNB      19'  names NGC 6193
+   Ced 137a   BRTNB       -'  new 
+   Ced 137b   BRTNB      34'  names IC 4628
+   Ced 138    BRTNB       -'  new 
+   Ced 139    PLNNB       2'  names NGC 6302
+   Ced 140    REFNB     110'  names NGC 6334
+   Ced 141    BRTNB       -'  new 
+   Ced 142    BRTNB       4'  names NGC 6357
+   Ced 143    BRTNB     5.1'  names NGC 6360
+   Ced 144    BRTNB     3.3'  names IC 1257
+   Ced 145    REFNB      10'  new 
+   Ced 146    BRTNB       -'  new 
+   Ced 147    BRTNB       -'  near NGC 6374 (0.7')
+   Ced 148    BRTNB       -'  new 
+   Ced 149    BRTNB     1.5'  names NGC 6401
+   Ced 150    CL+NB       7'  new 
+   Ced 151    CL+NB      29'  names NGC 6514
+   Ced 152a   CL+NB      90'  names NGC 6523
+   Ced 152b   REFNB     4.5'  new 
+   Ced 153    BRTNB       -'  new 
+   Ced 154a   REFNB       3'  names IC 4681
+   Ced 154b   REFNB       3'  names IC 4684
+   Ced 154c   REFNB    15.0'  names IC 4685
+   Ced 154d   REFNB       9'  names IC 1274
+   Ced 154e   REFNB     9.5'  names IC 1275
+   Ced 154f   BRTNB       8'  names NGC 6559
+   Ced 155    PLNNB       -'  new 
+   Ced 156    BRTNB       -'  new 
+   Ced 157a   REFNB       5'  names NGC 6589
+   Ced 158    CL+NB    60.0'  names IC 4701
+   Ced 157b   REFNB     3.5'  names NGC 6590, Sh 2-37
+   Ced 157c   REFNB       4'  names IC 1283
+   Ced 157d   CL+NB    16.5'  names IC 1284
+   Ced 159    CL+NB      35'  names NGC 6611
+   Ced 160a   REFNB     6.5'  names IC 4706
+   Ced 160b   REFNB     6.5'  names IC 4707
+   Ced 161    CL+NB      46'  names NGC 6618
+   Ced 162    CL+NB   120.0'  names IC 4715
+   Ced 163    CL+NB      44'  names IC 1287
+   Ced 164    PLNNB       -'  new 
+   Ced 165a   REFNB    10.0'  names IC 4812
+   Ced 165b   REFNB       -'  near NGC 6726 (0.5')
+   Ced 165c   BRTNB    25.0'  names NGC 6729
+   Ced 166    BRTNB       1'  near NGC 6755 (4.9')
+   Ced 167    REFNB     6.5'  names vdB 126
+   Ced 168    BRTNB     6.5'  near Sh 2-82 (5.0')
+   Ced 169    BRTNB       2'  new 
+   Ced 170    BRTNB     0.5'  names NGC 6820
+   Ced 171    BRTNB       -'  new 
+   Ced 172    BRTNB       -'  new 
+   Ced 173    BRTNB    15.5'  names Sh 2-101
+   Ced 174    BRTNB       -'  new 
+   Ced 175a   REFNB       1'  near IC 4954 (0.3')
+   Ced 175b   REFNB       1'  near IC 4954 (0.3')
+   Ced 175c   REFNB     0.5'  near IC 4954 (0.3')
+   Ced 176a   BRTNB       -'  new 
+   Ced 177    BRTNB       -'  new 
+   Ced 178    BRTNB    15.0'  names IC 1310
+   Ced 179    BRTNB      18'  names NGC 6888
+   Ced 176b   BRTNB       -'  new 
+   Ced 176c   BRTNB    24.5'  new 
+   Ced 176d   REFNB       6'  new 
+   Ced 176e   REFNB       4'  new 
+   Ced 176f   BRTNB      10'  new 
+   Ced 180    BRTNB       -'  new 
+   Ced 181    BRTNB       9'  new 
+   Ced 182a   BRTNB      70'  names NGC 6960
+   Ced 183a   BRTNB       -'  new 
+   Ced 183b   BRTNB      43'  names IC 5068
+   Ced 183c   BRTNB      85'  names IC 5070
+   Ced 184    REFNB      10'  new 
+   Ced 182b   BRTNB      73'  names NGC 6992
+   Ced 185    REFNB       9'  names IC 5076
+   Ced 182c   BRTNB    12.0'  names NGC 6995
+   Ced 183d   BRTNB     120'  names NGC 7000
+   Ced 186    PLNNB      15'  names NGC 7008
+   Ced 187    REFNB      18'  names NGC 7023
+   Ced 188    BRTNB       -'  new 
+   Ced 189    CL+NB       2'  names IC 1369
+   Ced 190    BRTNB     100'  near Sh 2-134 (41.0')
+   Ced 191    REFNB    15.5'  named by vdB 140
+   Ced 192    BRTNB       -'  new 
+   Ced 193    BRTNB      75'  new 
+   Ced 194    REFNB       8'  named by vdB 143
+   Ced 195a   BRTNB     180'  near Sh 2-139 (56.7')
+   Ced 195b   BRTNB     150'  near NGC 7380 (38.0')
+   Ced 196    REFNB     7.5'  names NGC 7129
+   Ced 197    BRTNB       -'  new 
+   Ced 198    REFNB      12'  names IC 5146
+   Ced 199    BRTNB       -'  near Sh 2-134 (1.0')
+   Ced 200    BRTNB       -'  new 
+   Ced 201    REFNB    11.5'  new 
+   Ced 202    CL+NB     4.2'  names IC 1442
+   Ced 203    BRTNB      30'  new 
+   Ced 204    BRTNB       -'  new 
+   Ced 205    BRTNB       -'  new 
+   Ced 206    BRTNB      18'  names NGC 7380
+   Ced 207    BRTNB       -'  new 
+   Ced 208    PLNNB      15'  named by IC 1470
+   Ced 209    BRTNB      10'  names NGC 7538, Sh 2-158
+   Ced 210    PLNNB    15.5'  names NGC 7635
+   Ced 211    BRTNB     1.5'  new 
+   Ced 212    REFNB       3'  new 
+   Ced 213    BRTNB      30'  new 
+   Ced 214a   REFNB      16'  near NGC 7822 (6.9')
+   Ced 214b   REFNB      25'  near NGC 7822 (6.3')
+   Ced 215    CL+NB      60'  names NGC 7822

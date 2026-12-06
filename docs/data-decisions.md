@@ -222,7 +222,8 @@ Extra, typed emission nebulae, and the rest were missing. Why each choice:
 
 Ced (Cederblad 1946) and LBN were looked at at the same time and left out:
 75 of Ced's 330 objects have no size anywhere, and LBN's 1,125 overlap
-Sharpless and NGC/IC heavily.
+Sharpless and NGC/IC heavily. The trial's downloads, converter and reports are
+parked in `research/ced-lbn-20261206/`.
 
 **Stars.** Single stars, double stars and asterisms (types 1STAR, 2STAR,
 ASTER) are given type `Stars` by `--to-stars`, with Common names "Single

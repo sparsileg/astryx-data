@@ -1,0 +1,45 @@
+# Downloaded 2026-12-06 from the VizieR mirror at vizier.cfa.harvard.edu
+# (vizier.cds.unistra.fr and cdsarc were returning 404 that day).
+# TSV: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=<table>&-out.max=unlimited&-out.all&-out.add=_RAJ,_DEJ&-oc.form=d
+# Originals: https://vizier.cfa.harvard.edu/ftp/cats/<catalogue>/
+#
+# magakian_J_A+A_399_141.tsv: Magakian 2003, merged catalogue of reflection
+#   nebulae (J/A+A/399/141), TSV only. vdB -> NGC/IC, Ced, DG cross-references.
+#
+# SIMBAD, through the TAP mirror https://simbad.cfa.harvard.edu/simbad/sim-tap/sync
+# (ADQL, FORMAT=tsv), 2026-12-06:
+# simbad_ced_identifiers.tsv: every identifier of every Ced object, with otype and galdim
+#   SELECT c.id AS ced, b.main_id, b.otype, b.ra, b.dec, b.galdim_majaxis, b.galdim_minaxis,
+#   b.galdim_angle, n.id AS alt FROM ident AS c JOIN basic AS b ON b.oid=c.oidref
+#   JOIN ident AS n ON n.oidref=c.oidref WHERE c.id LIKE 'Ced %'
+# simbad_nebula_names.tsv: NAME identifiers of nebulae and clusters
+#   SELECT b.main_id, b.otype, b.ra, b.dec, b.galdim_majaxis, b.galdim_minaxis, b.galdim_angle,
+#   n.id AS name FROM basic AS b JOIN ident AS n ON n.oidref=b.oid WHERE b.otype IN
+#   ('RNe','GNe','HII','ISM','SFR','Cld','EmO','Cl*','OpC') AND n.id LIKE 'NAME %'
+# SIMBAD's "VDB n" identifiers are the illuminating stars, not the nebulae.
+
+5150fc8dfe6da1c910b6e2b3c2f2d29c63ec5921c89bb1be5b87589d5f04a875  ./ced_VII_231_notes.tsv
+97f9b81ee0233ff1e9901378e81d0b2137273a535817c5efcc8d5bd5ed0f8cbf  ./ced_VII_231.tsv
+875a1d2c951768c5aab6cb7e910be89f3c2acead02d38a77d2ba0292d9516864  ./constellation_bounds_VI_42.tsv
+ee8034772cffa80f94054a2cb3665596239a3a127266a2a24aefe6f4eac2e7fe  ./lbn_VII_9.tsv
+22ddb6b5ff8e74ef3900006b796f1dd3aa09ba9634214553e0de2fcff2dee659  ./magakian_J_A+A_399_141.tsv
+fca0f3a6b0a87f870aecce62c7d2985eb58529027759f77b64ed06c60c92b68e  ./original_VI_42/constel.c
+13c7c7abb1749742b23a074cf911d2e2b658218759136057dfc6863296b2f5d6  ./original_VI_42/const.sh
+daf9e2b39ec57446d862a445276ae2ea50490ee455540972906098f5f9187957  ./original_VI_42/data.dat
+f3010dc643ca6fa5d4e115b6f1486d17767d975a5aba17e55fa36a16dddebd7d  ./original_VI_42/out.dat
+d73f51bc51b102bf319d699bb764f0879e356205a31d22896bc2361e3162de76  ./original_VI_42/program.c
+35d82b5e3c9c4bf7e74bf762fe91c380df4bea9dd8831bd3cf119fbc06d9d11a  ./original_VI_42/program.f
+b6a3e9ec21f902df084406e97d71754671c5787bee1cf49c109b3bc8cfc50ab9  ./original_VI_42/ReadMe
+0c9dc565d59655b803a256e02c2bc808b64a5d87ff0d2cc60ffc3a8c312661fb  ./original_VI_42/test.in
+8d8fd85e18b77666275fdcb4e6d47dc7fd03581fbe216683f266170b14feab6d  ./original_VII_21/catalog.dat
+ae0aec93790a7ea40d92767b0c08f7c76cc234456275a685e1be52fac2fedd1e  ./original_VII_21/errata.txt
+0ce6bb16ec51538c18b9f53a91fa008883d424e18b411ef3014f7a79173c1527  ./original_VII_21/ReadMe
+c79f04862369fbaafeffb07768fb53215aab40e651d57dd62d6d7b3c504e5fec  ./original_VII_231/catalog.dat
+1c4ab0b8d6c34908f96617ec2657cf615c9d4636e495b795769331e3887bb004  ./original_VII_231/notes.dat
+efb147ffbbdcebc3d766e16ff44b16e280c4a3aff2023f524f34937b6ded9f79  ./original_VII_231/ReadMe
+064ef3af490f59af096ef2b010172b4465f5d200d23e805e8eac6cf25289d9eb  ./original_VII_231/refs.dat
+ba501b6d0479bfecf3de55e66bc7aec61aabacce48fafecf480bf0fa31a16c1b  ./original_VII_9/catalog.dat
+f63e54eab663e1e21b553b56caca99f497dd5903912d2162f95e3edff6347071  ./original_VII_9/ReadMe
+be21b826dae902b7869e33cdc32b6fc56ac291a9f9f10011e8a8d2d1a7534f63  ./simbad_ced_identifiers.tsv
+08fc59c0cc1e4ce72a4a90548fbb5709df52765777ec99b6453db3893dae9044  ./simbad_nebula_names.tsv
+384510a6d03a26e962c1409cb8cb1d0765ea8d01b2ae42f28cf15539859bea4c  ./vdb_VII_21.tsv
