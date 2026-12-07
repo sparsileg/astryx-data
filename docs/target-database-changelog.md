@@ -10,7 +10,7 @@ tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
 ## 1796614669 (2026-12-06)
 
-14,233 targets (+0), format 3 (needs Astryx 1.114.0). Same sources as
+14,233 targets (+0), format 3 (needs Astryx 1.116.0). Same sources as
 1796608109, compared with it: added 0, removed 0, changed 2,399.
 
 - New column `Group`: 2,395 targets in 1,161 groups of twins (the same

@@ -295,7 +295,7 @@ twins once by following `Other`, which also joined objects that only
 share a name (two galaxies of a pair listed under one MCG number) and
 missed twins linked through a third record. `format` 3: an older app would
 not read the column, so it keeps its database; format 3 needs Astryx
-1.114.0 or later, whose desktop database stores the column (schema 4).
+1.116.0 or later, whose desktop database stores the column (schema 4).
 The scrubber creates records from `Other` only for kept catalogues
 (`--catalogues`); before, it created one for every name and `--keep`
 dropped most of them again, and a shared UGC or MCG name made two
