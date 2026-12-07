@@ -10,3 +10,9 @@ target-lists/scrubber.log
 
 __pycache__/
 *.pyc
+
+# arXiv paper sources behind the Wolf-Rayet research (35 MB+): SOURCES.txt
+# names each and its checksum, so they can be fetched again
+research/wr-20261206/raw/toala2015/
+research/wr-20261206/raw/stock2010/
+research/wr-20261206/raw/gruendl2000/

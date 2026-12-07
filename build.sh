@@ -7,10 +7,12 @@
 #   ./build.sh --force    install even if the comparison checks fail
 #
 # Steps:
-#   1. Check original/ against sources.json; convert OpenNGC, vdB and SAC to
-#      CSV; apply manual/overrides.csv; drop SAC cross-references OpenNGC
-#      contradicts (bin/check_sac_links.py); validate every input
-#   2. Merge: openngc.csv is the primary, the rest fill gaps in list order;
+#   1. Check original/ against sources.json; convert each source sources.json
+#      gives a converter (OpenNGC, vdB, SAC, Green's SNRs) to CSV; apply
+#      manual/overrides.csv; drop SAC cross-references OpenNGC contradicts
+#      (bin/check_sac_links.py); validate every input
+#   2. Merge: the converted sources in sources.json's merge order (the first
+#      is the primary), then the manual lists, each filling gaps;
 #      fill galaxies' empty Mag from OpenNGC's B-Mag (bin/fill_bmag.py);
 #      apply the "merged" overrides
 #   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py)
@@ -43,14 +45,10 @@ for arg in "$@"; do
     esac
 done
 
-# Secondary inputs, merged in this order. Each only fills fields the earlier
-# files left empty. Keep misc_addendum.csv late so its additions apply.
-# vdb.csv comes before sac.csv so the vdB catalogue's own position, type and
-# size win over SAC's for the vdB objects SAC has.
-SECONDARY=(
-    "$OUT/openngc_addendum.csv"
-    "$OUT/vdb.csv"
-    "$OUT/sac.csv"
+# The manual lists, merged after the converted sources in this order. Each
+# only fills fields the earlier files left empty. Keep misc_addendum.csv
+# late so its additions apply.
+MANUAL=(
     "$TL/manual/ic_addendum.csv"
     "$TL/manual/messier_addendum.csv"
     "$TL/manual/caldwell.csv"
@@ -83,14 +81,17 @@ step "1. Check, convert and validate sources"
 "$PY" bin/sources.py check original/sources.json
 echo "   original/ files match sources.json"
 
-"$PY" bin/process_raw_openngc.py original/openngc.txt          > "$OUT/openngc.raw.csv"          2>>"$OUT/convert.log"
-"$PY" bin/process_raw_openngc.py original/openngc_addendum.txt > "$OUT/openngc_addendum.raw.csv" 2>>"$OUT/convert.log"
-"$PY" bin/process_raw_sac.py original/SAC_DeepSky_Ver81_Fence.TXT > "$OUT/sac.raw.csv"          2>>"$OUT/convert.log"
-"$PY" bin/process_raw_vdb.py original/vdb_VII_21.tsv original/magakian_J_AA_399_141.tsv \
-    original/constellation_bounds_VI_42.tsv > "$OUT/vdb.raw.csv" 2>>"$OUT/convert.log"
+# The converted sources, in merge order (sources.json "merge"). vdb comes
+# before sac so the vdB catalogue's own position, type and size win over
+# SAC's for the vdB objects SAC has.
+STAGES_TEXT=$("$PY" bin/sources.py stages original/sources.json)
+mapfile -t STAGES <<< "$STAGES_TEXT"
+for stage in "${STAGES[@]}"; do
+    "$PY" bin/sources.py convert original/sources.json "$stage" > "$OUT/$stage.raw.csv" 2>>"$OUT/convert.log"
+done
 { grep -h '^Processed' "$OUT/convert.log" || true; } | sed 's/^/   /'
 
-for stage in openngc openngc_addendum sac vdb; do
+for stage in "${STAGES[@]}"; do
     "$PY" bin/apply_overrides.py --stage "$stage" --overrides manual/overrides.csv \
         "$OUT/$stage.raw.csv" > "$OUT/$stage.csv" 2>>"$OUT/overrides.log"
 done
@@ -100,13 +101,15 @@ mv "$OUT/sac.csv" "$OUT/sac.overrides.csv"
     > "$OUT/sac.csv" 2>"$OUT/links.log"
 tail -1 "$OUT/links.log" | sed 's/^check_sac_links: /   /'
 
-for f in "$OUT/openngc.csv" "${SECONDARY[@]}"; do
+CONVERTED=()
+for stage in "${STAGES[@]}"; do CONVERTED+=("$OUT/$stage.csv"); done
+for f in "${CONVERTED[@]}" "${MANUAL[@]}"; do
     "$PY" bin/validate.py "$f" >> "$OUT/validate.log" 2>&1
 done
-echo "   validated $(( ${#SECONDARY[@]} + 1 )) files (details: build/validate.log)"
+echo "   validated $(( ${#CONVERTED[@]} + ${#MANUAL[@]} )) files (details: build/validate.log)"
 
 step "2. Merge"
-"$PY" bin/merge.py -p "$OUT/openngc.csv" -s "${SECONDARY[@]}" > "$OUT/merged.raw.csv" 2>"$OUT/merge.log"
+"$PY" bin/merge.py -p "${CONVERTED[0]}" -s "${CONVERTED[@]:1}" "${MANUAL[@]}" > "$OUT/merged.raw.csv" 2>"$OUT/merge.log"
 # Galaxies still without a magnitude take OpenNGC's B-Mag, on the V scale
 "$PY" bin/fill_bmag.py "$OUT/merged.raw.csv" original/openngc.txt original/openngc_addendum.txt \
     > "$OUT/merged.bmag.csv" 2>"$OUT/fill_bmag.log"
@@ -119,20 +122,25 @@ echo "   $(grep -c '^override:' "$OUT/overrides.log" || true) overrides applied 
 step "3. Scrub"
 EPOCH=$(date +%s)
 TARGET_FILE="astryx-targets-${EPOCH}.csv"
+# Which catalogues to keep, prefer and turn into Extra: manual/catalogues.csv (astryx #477)
+KEEP=$("$PY" bin/catalogues.py option manual/catalogues.csv keep)
+PREFER=$("$PY" bin/catalogues.py option manual/catalogues.csv prefer)
+TO_EXTRA=$("$PY" bin/catalogues.py option manual/catalogues.csv to-extra)
 "$PY" bin/scrubber.py \
     --in "$OUT/merged.csv" \
     --out "$OUT/$TARGET_FILE" \
     --log "$OUT/scrubber.log" \
     --create-missing \
     --fill \
-    --prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,LDN,Abell,Arp,Caldwell,Barnard,Messier" \
+    --prefer "$PREFER" \
     --dupe-size \
-    --to-extra "Pal,RCW" \
+    --to-extra "$TO_EXTRA" \
     --null-sentinels \
     --rm-no-size \
     --rm-unknown \
     --to-stars \
-    --keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless,vdB" \
+    --keep "$KEEP" \
+    --catalogues manual/catalogues.csv \
     > "$OUT/scrubber-stdout.log" 2>&1
 COUNT=$(( $(wc -l < "$OUT/$TARGET_FILE") - 1 ))
 echo "   $COUNT records -> build/$TARGET_FILE"
@@ -150,7 +158,7 @@ fi
 trap - ERR
 set +e
 "$PY" bin/compare.py "$OUT/$TARGET_FILE" "${PREV_ARGS[@]}" --report "$OUT/compare-report.txt" \
-    --expect "${SECONDARY[@]:3}"
+    --expect "${MANUAL[@]}"
 CMP=$?
 set -e
 trap 'on_error $LINENO' ERR
@@ -168,7 +176,7 @@ fi
 step "5. Install into src/data/"
 mkdir -p "$DATA"
 cp "$OUT/$TARGET_FILE" "$DATA/"
-"$PY" bin/sources.py meta original/sources.json "$OUT/$TARGET_FILE" "$EPOCH" > "$OUT/targets-meta.json"
+"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv "$OUT/$TARGET_FILE" "$EPOCH" > "$OUT/targets-meta.json"
 cp "$OUT/targets-meta.json" "$DATA/targets-meta.json"
 for old in "$DATA"/astryx-targets-*.csv; do
     [[ "$(basename "$old")" == "$TARGET_FILE" ]] || { rm -- "$old"; echo "   removed $(basename "$old")"; }

@@ -12,6 +12,7 @@ downloads. `build.sh` checks them against the SHA-256 checksums in
 | `vdb_VII_21.tsv` | van den Bergh, Catalogue of Reflection Nebulae (1966), VizieR VII/21, as TSV with VizieR's J2000 positions | VizieR 2022-11-13 (corrected version) | The query URL is in `sources.json` and in the file's header |
 | `magakian_J_AA_399_141.tsv` | Magakian, Merged catalogue of reflection nebulae (2003), VizieR J/A+A/399/141, TSV | VizieR 2006-02-20 | Cross-references for vdB (NGC/IC, Ced, DG). Saved as `J_AA`: no `+` in the name |
 | `constellation_bounds_VI_42.tsv` | Roman, Identification of a Constellation From Position (1987), VizieR VI/42, TSV | VizieR 2026-06-05 | Constellation boundaries, for vdB's `Const` |
+| `green_VII_297.dat` | Green, A catalogue of Galactic supernova remnants (Green 2025, JApA 46, 14), VizieR VII/297 `snrs.dat` | 2024 October version | Fixed-width; columns in VizieR's ReadMe. Which remnants are kept is in `../manual/snr_optical.csv` |
 | `SAC_DeepSky_Ver81_Fence.TXT` | Saguaro Astronomy Club Deep Sky Database | 8.1, dated 2010-03-22 | Pipe-delimited ("fence") export. Documentation: `../../docs/Sacdoc.txt`. No download URL recorded |
 
 OpenNGC releases: <https://github.com/mattiaverga/OpenNGC/releases>.

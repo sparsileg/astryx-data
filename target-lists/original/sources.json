@@ -4,28 +4,50 @@
         "name": "OpenNGC NGC.csv",
         "version": "v20231203",
         "url": "https://github.com/mattiaverga/OpenNGC/blob/v20231203/database_files/NGC.csv",
-        "sha256": "d3a7aa38796a33c9fbd4966b392e02fd59b6fd04175c2a69f152a8097df2d535"
+        "sha256": "d3a7aa38796a33c9fbd4966b392e02fd59b6fd04175c2a69f152a8097df2d535",
+        "convert": [
+            "process_raw_openngc.py",
+            "{openngc}"
+        ],
+        "merge": 1
     },
     "openngc_addendum": {
         "file": "openngc_addendum.txt",
         "name": "OpenNGC addendum.csv",
         "version": "v20231203",
         "url": "https://github.com/mattiaverga/OpenNGC/blob/v20231203/database_files/addendum.csv",
-        "sha256": "6ba07156f3b39697badeeede1defc39e51064061f5cc17a9cb02655558481c6d"
+        "sha256": "6ba07156f3b39697badeeede1defc39e51064061f5cc17a9cb02655558481c6d",
+        "convert": [
+            "process_raw_openngc.py",
+            "{openngc_addendum}"
+        ],
+        "merge": 2
     },
     "sac": {
         "file": "SAC_DeepSky_Ver81_Fence.TXT",
         "name": "Saguaro Astronomy Club Deep Sky Database",
         "version": "8.1 (2010-03-22)",
         "url": "",
-        "sha256": "9ca954d4ffa4edc0c9777fea4f719e58b61724f3e4ea8fc36ba3eaa314f4638c"
+        "sha256": "9ca954d4ffa4edc0c9777fea4f719e58b61724f3e4ea8fc36ba3eaa314f4638c",
+        "convert": [
+            "process_raw_sac.py",
+            "{sac}"
+        ],
+        "merge": 4
     },
     "vdb": {
         "file": "vdb_VII_21.tsv",
         "name": "van den Bergh, Catalogue of Reflection Nebulae (1966), VizieR VII/21",
         "version": "VizieR 2022-11-13",
         "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-out.max=unlimited&-out.all&-out.add=_RAJ,_DEJ&-oc.form=d&-source=VII/21/catalog",
-        "sha256": "384510a6d03a26e962c1409cb8cb1d0765ea8d01b2ae42f28cf15539859bea4c"
+        "sha256": "384510a6d03a26e962c1409cb8cb1d0765ea8d01b2ae42f28cf15539859bea4c",
+        "convert": [
+            "process_raw_vdb.py",
+            "{vdb}",
+            "{magakian}",
+            "{constellation_bounds}"
+        ],
+        "merge": 3
     },
     "magakian": {
         "file": "magakian_J_AA_399_141.tsv",
@@ -40,5 +62,19 @@
         "version": "VizieR 2026-06-05",
         "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-out.max=unlimited&-out.all&-source=VI/42/data",
         "sha256": "875a1d2c951768c5aab6cb7e910be89f3c2acead02d38a77d2ba0292d9516864"
+    },
+    "green": {
+        "file": "green_VII_297.dat",
+        "name": "Green, A catalogue of Galactic supernova remnants (2024 October version), VizieR VII/297",
+        "version": "2024 October version",
+        "url": "https://vizier.cfa.harvard.edu/ftp/cats/VII/297/snrs.dat",
+        "sha256": "35272dfd445405c796bc2f3adbead14b77ec447edc0cbafca2402fbd7d6b8ad0",
+        "convert": [
+            "process_raw_green.py",
+            "{green}",
+            "manual/snr_optical.csv",
+            "{constellation_bounds}"
+        ],
+        "merge": 5
     }
 }

@@ -12,6 +12,8 @@ purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
 | Add a common name or other designation to an existing object | `misc_addendum.csv` (or `ic_addendum.csv` for IC objects) |
 | Add a size to an object that has none | `no-size-nebulae.csv` |
 | **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
+| Add a supernova remnant from Green's catalogue | `snr_optical.csv` (its G name and why) |
+| Add a catalogue, keep or drop one, or change which twin is trusted or shown first | `catalogues.csv` (see [The catalogue table](../../docs/Creating-Target-Database.md#the-catalogue-table)) |
 | Add to a catalogue that has its own file | `sharpless.csv`, `caldwell.csv`, `messier_addendum.csv`, `exotic.csv`, `minor_planets.csv`, `planets.csv` |
 
 An addendum can only **add**: names are appended, and Mag, Subr and sizes
@@ -19,7 +21,7 @@ are filled only where empty. Type, RA, Dec and Const are taken from the
 first file that has the object, normally OpenNGC. That's why changing a
 value needs `overrides.csv`.
 
-## Row format (all files except overrides.csv)
+## Row format (all files except overrides.csv, catalogues.csv, renames.csv and snr_optical.csv)
 
 ```
 Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
@@ -47,14 +49,16 @@ Stage,Object,Field,Value,Reason
 openngc,NGC 6994,Type,OPNCL,"Why, specifically"
 ```
 
-- **Stage**: where to apply it. `openngc`, `openngc_addendum` or `sac`
-  changes that converted source before the merge; `merged` changes the
-  merged data before the scrubber. For a value that comes from OpenNGC,
+- **Stage**: where to apply it. A converted source's key in
+  `original/sources.json` (`openngc`, `openngc_addendum`, `sac`, `vdb`,
+  `green`) changes that source before the merge; `merged`
+  changes the merged data before the scrubber. For a value that comes from OpenNGC,
   use `openngc`.
 - **Object**: the name as it appears at that stage (look in
   `target-lists/build/<stage>.csv` after a build).
 - **Field**: any database field, or `DELETE` to remove the record. Setting
-  `Object` renames it; later rows use the new name.
+  `Object` renames it; later rows use the new name. A target renamed after
+  it has shipped also goes in `renames.csv`.
 - **Reason**: required. It's the only record of why.
 
 An override that matches nothing stops the build, so a fix that a newer
@@ -70,7 +74,9 @@ source release made unnecessary gets noticed.
 | `caldwell.csv` | All 109 Caldwell objects |
 | `sharpless.csv` | Sharpless (Sh 2) H II regions |
 | `no-size-nebulae.csv` | Sizes for nebulae the sources give none, so the scrubber keeps them |
-| `exotic.csv` | Quasars, X-ray binaries, unusual supernova remnants (catalogue Exotic) |
+| `renames.csv` | Targets renamed since a database shipped: `Old,New,Database,Why`, Database the first with the new name. Never remove a row: Astryx follows it to data saved under the old name (astryx #477) |
+| `exotic.csv` | Quasars, X-ray binaries and similar (catalogue Exotic) |
+| `snr_optical.csv` | The supernova remnants from Green's catalogue that become targets (catalogue SNR): those Green's detailed listing says are seen optically, with its note |
 | `minor_planets.csv` | Bright asteroids and the dwarf planets down to Eris (catalogue Minor Planet); positions are 0 because they move |
 | `planets.csv` | The major planets, Mercury to Neptune (catalogue Planet, type PLNET); positions are 0 because they move |
 | `overrides.csv` | Corrections that replace source values |

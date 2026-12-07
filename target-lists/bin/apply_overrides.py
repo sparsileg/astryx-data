@@ -12,8 +12,9 @@ original/ (which stay identical to the published downloads; see
 original/SOURCES.md).
 
 overrides.csv columns:
-    Stage   openngc, openngc_addendum, sac or vdb (a converted source, before the
-            merge) or merged (the merged file, before the scrubber)
+    Stage   a converted source's key in original/sources.json (openngc,
+            sac, green, ...), applied before the merge, or merged (the
+            merged file, before the scrubber)
     Object  the Object name as it appears at that stage
     Field   one of the database fields (Object renames the record), or
             DELETE to remove the record
@@ -29,11 +30,14 @@ import argparse
 import csv
 import sys
 
+import sources
+
 FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
           'Size_max', 'Size_min', 'Common', 'Other', 'Pos_angle']
 # A source with no position angle (SAC, vdB) has the first 12 (Issue #468)
 HEADERS = (FIELDS, FIELDS[:-1])
-STAGES = {'openngc', 'openngc_addendum', 'sac', 'vdb', 'merged'}
+# The converted sources of sources.json, and the merged file (astryx #477)
+STAGES = {*sources.stages(sources.load_sources()), 'merged'}
 
 
 def load_overrides(path, stage):

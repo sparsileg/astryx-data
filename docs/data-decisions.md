@@ -68,8 +68,12 @@ included) the median difference is 0.77, so the two scales agree.
 
 Every name in `Other` is treated as the same object: the scrubber copies
 empty fields across and merges the `Other` lists, and the app shows linked
-targets once. So one wrong name joins two real objects, and the app hides
-one of them behind the other. In 1796533372, 2,625 targets shared an object
+targets once (since 1796614669 through the `Group` column the scrubber
+writes, astryx #477). So one wrong name joins two real objects, and the app
+hides one of them behind the other. A name from a catalogue the build drops
+(UGC, MCG) no longer joins two records that both list it: the scrubber
+creates no record for it, so NGC 1741A and NGC 1741B, one MCG pair, are two
+objects again. In 1796533372, 2,625 targets shared an object
 with another entry; 124 linked pairs lay farther apart than half the larger
 one's size. They came from three places.
 
@@ -151,6 +155,13 @@ together.)
 IC position, about 35' from Antares, where there is nothing. The overrides
 make it a reflection nebula centred on Antares, 30' across (approximate).
 
+**Supernova remnants typed as such** (December 2026). OpenNGC and SAC
+call NGC 2736 (the Pencil Nebula, RCW 37), a shock front of the Vela
+remnant, a bright nebula; overrides type it `SNREM`. OpenNGC types
+NGC 6334 (the Cat's Paw Nebula), an H II region, `SNREM`; an override
+makes it `BRTNB`, as SAC has it. In `sharpless.csv`, Sh 2-103 (the Cygnus
+Loop), Sh 2-244 (the Crab) and Sh 2-248 (IC 443) are `SNREM`.
+
 **Collinder 399 renamed.** OpenNGC names Brocchi's Cluster (the Coathanger)
 `Cl399`; it is renamed to `Cr 399`, catalogue `Cr`, the prefix the converter
 uses for Collinder objects.
@@ -158,13 +169,62 @@ uses for Collinder objects.
 ## Catalogues
 
 **Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, vdB, LDN, Abell,
-Arp, Exotic, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
+Arp, Exotic, SNR, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
 is used only to cross-fill data and then dropped by `--keep`.
 
 **Extra.** A virtual catalogue for small catalogues that would clutter the
 catalogue filter: Pal and RCW are folded into it by `--to-extra`, and
 one-off objects such as Ou 4 (Squid Nebula) and WPS 46 (Vulcan Nebula) are
 entered directly as `Extra` in `misc_addendum.csv`.
+
+**Wolf-Rayet ring nebulae** (December 2026). A nebula blown by a
+Wolf-Rayet star that is already in the database has the star's WR number
+in `Other` (van der Hucht's 7th catalogue, VizieR III/215, table 14): NGC
+2359 (WR 7), NGC 3199 (WR 18), NGC 6888 (WR 136), RCW 58 (WR 40), RCW 104
+(WR 75), Sh 2-80 (M1-67, WR 124), Sh 2-132 (WR 152, WR 153), Sh 2-157
+(WR 157) and Sh 2-308 (WR 6). WR is not a kept catalogue, so the name
+only makes the nebula findable by its star. Five rings that weren't in the
+database are `Extra` rows named after the star, type `BRTNB`, at the star's
+position (Toalá et al. 2015), with a circle for the ring: WR 134 (21.6′)
+and WR 128 (10.7′) from Gruendl et al. (2000), twice the ring's radius
+in pc at the star's distance; WR 16 (7.4′), WR 102 (6.2′, also G2.4+1.4) and WR 8
+(3.8′) from Stock & Barlow (2010), twice their radius. Downloads and
+working in `research/wr-20261206/`. RCW 78 (WR 55) was left out: no size
+found.
+
+**SNR** (December 2026). Green's catalogue of Galactic supernova remnants
+(2024 October version, VizieR VII/297), kept to the 96 remnants listed in
+`manual/snr_optical.csv`: the 95 whose entry in Green's detailed listing
+(<https://www.mrao.cam.ac.uk/surveys/snrs/>) reports an optical detection
+("possible" doesn't count), plus G181.1+09.5, which was in Exotic as an
+imaging target. The other 214 are seen only in radio or X-rays.
+`process_raw_green.py` converts them:
+
+- *Names.* `SNR G206.9+02.3`, Green's designation, as SIMBAD writes it.
+  The short form (G206.9+2.3) isn't put in `Other`: the scrubber would
+  split it into `G 206.9+2.3`.
+- *Position and size.* Green's: a point inside the remnant from radio
+  maps, and its extent in arcminutes (a circle when Green gives one size).
+  No position angle. Mag empty.
+- *Other and Common.* Green's other names with a digit go to `Other`
+  (W28, 3C 461), word names to `Common` (Cygnus Loop, Puppis A); a name in
+  parentheses, a larger source the remnant is part of, is left out.
+  `green` overrides tidy them: fuller common names (Kepler's Supernova
+  Remnant, Vela Supernova Remnant, Monoceros Loop, Manatee Nebula for
+  W50), the database's names of the same object (M 1, NGC 1952 and Sh
+  2-244 for the Crab; IC 443 and Sh 2-248; Sh 2-103 for the Cygnus Loop;
+  Sh 2-240 for Simeis 147; Abell 85 for CTB 1), and no RCW name that isn't
+  already an RCW record (RCW 86, 89, 114): the scrubber would make it an
+  Extra record, a second copy of the remnant. RCW 103 is in SAC and stays
+  linked. SS433 (the star in W50) is left out of W50's names.
+- *Twins.* A remnant that is also an NGC, IC, Messier or Sharpless object
+  takes that record's values through `--fill` (SNR is not in `--prefer`),
+  so the Crab is 8′ × 4′ and IC 443 50′ × 40′. M 1, whose own size is
+  empty, takes the last twin's (Green's 7′ × 5′; see "Sizes it would have
+  changed" under vdB). Pieces of a larger remnant (the Veil NGCs, NGC 2736)
+  are not linked to it.
+- The two remnants that were in Exotic (SNR G179.+02.6 and SNR
+  G181.1+09.5) are now SNR records; G179.+02.6 is SNR G179.0+02.6.
 
 **vdB.** Van den Bergh's Catalogue of Reflection Nebulae (1966, 158
 nebulae around stars north of −33°) is a catalogue of its own since

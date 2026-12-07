@@ -1,0 +1,21 @@
+# Downloaded 2026-12-06.
+# original_III_215/: van der Hucht, The VIIth catalogue of Galactic Wolf-Rayet
+#   stars (2001, New Astron. Rev. 45, 135), VizieR III/215, from
+#   https://vizier.cfa.harvard.edu/ftp/cats/III/215/ . table14 bytes 89-147
+#   hold each star's ring-nebula identification.
+# toala2015/: Toala et al. 2015, A&A 578, A66, "WISE morphological study of
+#   Wolf-Rayet nebulae", arXiv 1503.06878 source. J2000 positions of the stars.
+# stock2010/: Stock & Barlow 2010, MNRAS 409, 1429, "Discovery of new
+#   Wolf-Rayet ring nebulae with Spitzer", arXiv 1006.0625 source. Ring radii.
+# gruendl2000/: Gruendl et al. 2000, AJ 120, 2670, "Morphologies of WR ring
+#   nebulae", arXiv astro-ph/0007385 source. Ring sizes in pc and distances.
+
+c9a57367764cb64a59fbd2e54bba8e3ee373f6641320866d1b91c26b684fc263  raw/gruendl2000/arxiv-astro-ph-0007385.gz
+a47d24cfda5b68904c3246a9787ac370bed504aa35bb7436928a23ab0aeee3b1  raw/original_III_215/ReadMe
+1b6dc2e1ef6c99c879bd945c3b8d11379d1412e1545d65bc560a5389d398bda5  raw/original_III_215/refs.dat
+cfccd1b8a391ca8de29d7562e738918345a4c63feceb0c8ea09c6b92885a3ae0  raw/original_III_215/table13.dat
+47c823156eb801375ea258d929d9be1d5691cbde257cbf380e7df858ebaa0ad3  raw/original_III_215/table14.dat
+fc8a654d52436361ecab8aec9fe110756d48561466f4b2b6a71e4527435790fc  raw/original_III_215/table15.dat
+07af0d1fa5f9245e58d698c433e5871e009a9604fed348cb35a393bf78df5bdc  raw/SOURCES.txt
+43c65a59bacec79e08775dbcdf6223adaabe02177148f2bcbe2ac9660afbd653  raw/stock2010/arxiv-1006.0625.tar.gz
+f89fd5b293d77424acb2721e2dd1488a5a0c98d194a8d596b84fb95ddd11ef4a  raw/toala2015/arxiv-1503.06878.tar.gz

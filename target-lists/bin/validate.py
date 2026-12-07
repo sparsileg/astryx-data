@@ -22,6 +22,8 @@ import sys
 import re
 import csv
 
+import catalogues
+
 # Approved Type field values (Field 2)
 VALID_TYPES = {
  'ASTER', 'BRTNB', 'CL+NB', 'DRKNB', 'GALCL', 'GALXY', 'GLOCL', 'GX+DN', 'GX+GC', 'G+C+N',
@@ -40,31 +42,23 @@ VALID_CONSTELLATIONS = {
  'TEL', 'TRA', 'TRI', 'TUC', 'UMA', 'UMI', 'VEL', 'VIR', 'VOL', 'VUL'
 }
 
-# Recognized astronomical catalog abbreviations
-RECOGNIZED_CATALOGS = {
- '3C', 'Abell', 'ADS', 'AM', 'Antalova', 'Ap', 'Arp', 'Bark', 'Barnard', 'Basel', 'BD',
- 'Berk', 'Be', 'Biur', 'Blanco', 'Bochum', 'Caldwell', 'Ced', 'CGCG', 'Cr', 'Czernik', 'DDO',
- 'Do', 'DoDz', 'Dun', 'ESO', 'Fein', 'Frolov', 'Gum', 'H', 'Haffner', 'Harvard',
- 'Hav-Moffat', 'HCG', 'He', 'Hogg', 'Ho', 'HP', 'Hu', 'IC', 'Isk', 'J', 'K', 'Kemble',
- 'King', 'Kr', 'Lac', 'Loden', 'LBN', 'LDN', 'NPM1G', 'Lynga', 'MCG', 'Me', 'Messier',
- 'Mrk', 'Mel', 'MWSC', 'M1', 'M2', 'M3', 'M4', 'New', 'NGC', 'Pal', 'PB', 'PC', 'PGC', 'Pismis',
- 'PK', 'RCW', 'Roslund', 'Ru', 'Sa', 'Sher', 'Sharpless', 'SL', 'Steph', 'Stock', 'Ter',
- 'Tombaugh', 'Ton', 'Tr', 'UGC', 'UGCA', 'UKS', 'Upgren', 'V V', 'vdB', 'vdBH',
- 'vdB-Ha', 'Vy', 'Waterloo', 'Winnecke', 'ZwG'
+# Catalogues the sources use that the build doesn't act on, named by their
+# designation prefix; the ones it acts on come from manual/catalogues.csv
+# (astryx #477)
+SOURCE_CATALOGS = {
+ '3C', 'ADS', 'AM', 'Antalova', 'Ap', 'Bark', 'Basel', 'BD', 'Berk', 'Be', 'Biur',
+ 'Blanco', 'Bochum', 'Ced', 'CGCG', 'Cr', 'Czernik', 'DDO', 'Do', 'DoDz', 'Dun', 'ESO',
+ 'Fein', 'Frolov', 'Gum', 'H', 'Haffner', 'Harvard', 'Hav-Moffat', 'HCG', 'He', 'Hogg',
+ 'Ho', 'HP', 'Hu', 'Isk', 'J', 'K', 'Kemble', 'King', 'Kr', 'Lac', 'Loden', 'LBN', 'NPM1G',
+ 'Lynga', 'MCG', 'Me', 'Mrk', 'Mel', 'MWSC', 'M1', 'M2', 'M3', 'M4', 'New', 'PB', 'PC',
+ 'PGC', 'Pismis', 'Roslund', 'Ru', 'Sa', 'Sher', 'SL', 'Steph', 'Stock', 'Ter', 'Tombaugh',
+ 'Ton', 'Tr', 'UGCA', 'UKS', 'Upgren', 'V V', 'vdBH', 'vdB-Ha', 'Vy', 'Waterloo',
+ 'Winnecke', 'WR', 'ZwG'
 }
 
-# Recognized astronomical catalog abbreviations
-RECOGNIZED_CATALOG_ABBREVS = {
- '3C', 'Abell', 'ADS', 'AM', 'Antalova', 'Ap', 'Arp', 'Bark', 'B', 'Basel', 'BD',
- 'Berk', 'Be', 'Biur', 'Blanco', 'Bochum', 'C', 'Ced', 'CGCG', 'Cr', 'Czernik', 'DDO',
- 'Do', 'DoDz', 'Dun', 'ESO', 'Fein', 'Frolov', 'Gum', 'H', 'Haffner', 'Harvard',
- 'Hav-Moffat', 'HCG', 'He', 'Hogg', 'Ho', 'HP', 'Hu', 'IC', 'Isk', 'J', 'K', 'Kemble',
- 'King', 'Kr', 'Lac', 'Loden', 'LBN', 'LDN', 'NPM1G', 'Lynga', 'M', 'MCG', 'Me',
- 'Mrk', 'Mel', 'MWSC', 'M1', 'M2', 'M3', 'M4', 'New', 'NGC', 'Pal', 'PB', 'PC', 'PGC', 'Pismis',
- 'PK', 'RCW', 'Roslund', 'Ru', 'Sa', 'Sher', 'Sh', 'SL', 'Steph', 'Stock', 'Ter',
- 'Tombaugh', 'Ton', 'Tr', 'UGC', 'UGCA', 'UKS', 'Upgren', 'V V', 'vdB', 'vdBH',
- 'vdB-Ha', 'Vy', 'Waterloo', 'Winnecke', 'ZwG'
-}
+TABLE = catalogues.load()
+RECOGNIZED_CATALOGS = SOURCE_CATALOGS | {r['Catalogue'] for r in TABLE}
+RECOGNIZED_CATALOG_ABBREVS = SOURCE_CATALOGS | {p for r in TABLE for p in r['Prefixes']}
 
 def natural_sort_key(text):
  """Generate a sort key for natural/human-readable sorting."""

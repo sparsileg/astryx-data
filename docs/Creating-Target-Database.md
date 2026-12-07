@@ -38,7 +38,9 @@ original/openngc.txt ──convert──┐
 original/openngc_addendum.txt ──┤
 original/vdb_VII_21.tsv ────────┤ apply overrides     manual/*.csv
   (+ magakian, boundaries)      │  (per source)            │
-original/SAC_...Fence.TXT ──────┘                          │
+original/SAC_...Fence.TXT ──────┤                          │
+original/green_VII_297.dat ─────┘                          │
+  (+ snr_optical, boundaries)                              │
                                         │ check SAC links  │
                                         │  (OpenNGC)       │
                                         └──── merge ───────┘
@@ -54,15 +56,19 @@ original/SAC_...Fence.TXT ──────┘                          │
 **1. Check, convert, override, validate.**
 `bin/sources.py check` confirms the files in `original/` match the
 checksums in `original/sources.json`, so an accidental edit can't slip in.
-`process_raw_openngc.py`, `process_raw_vdb.py` and `process_raw_sac.py`
-convert the source formats to the database's CSV format (names like
+`process_raw_openngc.py`, `process_raw_vdb.py`, `process_raw_sac.py` and
+`process_raw_green.py`, run in turn by `sources.py convert` from each
+source's `convert` entry in `sources.json`, convert the source formats to the database's CSV format (names like
 `NGC0224` become `NGC 224`, coordinates become decimal, types are mapped to
 SAC codes, OpenNGC `NonEx` and `Nova` records are dropped).
 `process_raw_vdb.py` reads three VizieR downloads: the vdB catalogue, with
 VizieR's J2000 position of each illuminating star; Magakian's 2003 merged
 catalogue of reflection nebulae, for each vdB's NGC/IC, Ced and DG numbers;
-and the constellation boundaries, to work out `Const` (see "vdB" in
-[data-decisions.md](data-decisions.md)). `apply_overrides.py` then applies the rows
+and the constellation boundaries, to work out `Const` (code shared with
+the other converters in `bin/common.py`; see "vdB" in
+[data-decisions.md](data-decisions.md)). `process_raw_green.py` keeps the
+supernova remnants listed in `manual/snr_optical.csv` and works out `Const`
+the same way (see "SNR" there). `apply_overrides.py` then applies the rows
 of `manual/overrides.csv` for that source. `check_sac_links.py` then drops
 names from SAC's `Other` that would join two different objects: an M, NGC
 or IC name OpenNGC calls another object, and any other name (UGC, OCL,
@@ -72,11 +78,13 @@ half the larger one's size. Each drop is in `links.log` (see "False
 cross-references" in [data-decisions.md](data-decisions.md)). `validate.py` checks every input
 and writes warnings to `validate.log`; it doesn't stop the build.
 
-**2. Merge** (`merge.py`). `openngc.csv` is the primary file. The secondary
-files are merged in this order, set in `build.sh`:
+**2. Merge** (`merge.py`). The converted sources come first, in the order
+of their `merge` numbers in `sources.json`; the first, `openngc.csv`, is
+the primary file. Then the manual lists, in the order `build.sh` gives:
 
-1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv` (vdB before SAC, so the
-   vdB catalogue's position, type and size win for the vdB objects SAC has)
+1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv`, `green.csv` (vdB before
+   SAC, so the vdB catalogue's position, type and size win for the vdB
+   objects SAC has)
 2. `manual/ic_addendum.csv`, `messier_addendum.csv`, `caldwell.csv`,
    `misc_addendum.csv`, `minor_planets.csv`, `no-size-nebulae.csv`,
    `exotic.csv`, `sharpless.csv`
@@ -94,19 +102,23 @@ whose twins have none, OpenNGC's `B-Mag` minus the galaxies' median B − V
 overrides with stage `merged` are applied.
 
 **3. Scrub** (`scrubber.py`, full reference in [scrubber.md](scrubber.md)).
-The options `build.sh` uses, in the order the scrubber runs them:
+The options `build.sh` uses, in the order the scrubber runs them. The
+catalogue lists of `--prefer`, `--to-extra` and `--keep` come from the
+catalogue table, `manual/catalogues.csv` (see [The catalogue
+table](#the-catalogue-table)):
 
 | Option | Effect |
 |---|---|
-| `--create-missing` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way |
-| `--fill` with `--prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,LDN,Abell,Arp,Caldwell,Barnard,Messier"` | Fill empty fields from cross-referenced records, trusting catalogues in that order |
+| `--create-missing` with `--catalogues manual/catalogues.csv` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way. Only a name whose first word is a kept catalogue's name (NGC, IC, LDN, Abell, Arp, SNR, Pal, RCW, ...) gets a record: a UGC or PGC name stays a name, and `M 1-6` (Minkowski's) never becomes Messier |
+| `--fill` with `--prefer` (the table's `Fill_rank` order: NGC, IC, PK, UGC, Pal, Sharpless, RCW, vdB, LDN, Abell, Arp, Caldwell, Barnard, Messier) | Fill empty fields from cross-referenced records, trusting catalogues in that order |
 | `--dupe-size` | If only one size is known, copy it to the other. (The scrubber then always swaps sizes where min > max.) |
-| `--to-extra "Pal,RCW"` | Fold these small catalogues into a virtual catalogue named Extra (vdB was folded in too until it became a catalogue of its own) |
+| `--to-extra` (`Keep` = Extra: Pal, RCW) | Fold these small catalogues into a virtual catalogue named Extra (vdB was folded in too until it became a catalogue of its own) |
 | `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
 | `--rm-no-size` | Remove records with neither size. **This also removes manual entries without a size**; see [data decisions](data-decisions.md#known-gaps) |
-| `--keep "Abell,Arp,Barnard,Caldwell,Extra,Exotic,IC,LDN,Messier,Minor Planet,NGC,Planet,Sharpless,vdB"` | Drop every other catalogue (UGC, PGC, ESO, ...) |
+| `--keep` (`Keep` = yes) | Drop every other catalogue (UGC, PGC, ESO, ...) |
 | `--to-stars` | Change types 1STAR, 2STAR, ASTER to `Stars`, with Common "Single Star", "Double Star", "Asterism" |
 | `--null-sentinels` | Blank the placeholder magnitudes 79.9 and 99.9 |
+| `--catalogues` | Also add the `Group` column: twins (records joined through `Other`, taken after `--fill`) share the name of the member still in the database that ranks first in `Fill_rank` |
 
 **4. Compare** (`compare.py`). The new database is compared with the one
 named in `src/data/targets-meta.json`. It prints totals, counts by catalogue
@@ -114,7 +126,7 @@ and type, and the objects added, removed and changed. These checks stop the
 build unless `--force` is given:
 
 - wrong header, no records, duplicate names, RA outside 0–24 h or Dec
-  outside ±90°
+  outside ±90°, a `Group` that names no target or one outside its group
 - Messier or Caldwell lost any object
 - the total, or any catalogue, shrank more than 2%, or a catalogue vanished
 - a Type value appeared that the previous database didn't have (usually an
@@ -139,18 +151,36 @@ the astryx `git status`. It doesn't commit.
   when it starts and asks whether to update, so it needs no new release.
   Older desktop versions only get it with a new installer.
 
+## The catalogue table
+
+`target-lists/manual/catalogues.csv` has one row for each catalogue the
+build acts on (astryx #477):
+
+| Column | Meaning |
+|---|---|
+| Catalogue | The value of the database's Catalogue column |
+| Prefixes | Its designation prefixes, space-separated (`M` for Messier, `Sh` for Sharpless) |
+| Keep | `yes`: kept; `no`: dropped by the scrubber; `Extra`: its targets join the Extra catalogue, which takes its prefixes |
+| Fill_rank | When twins fill each other's empty fields, the order they're trusted in (`--prefer`); blank ranks last |
+| Display_rank | Which twin the app's filter shows when several are in the results; blank ranks last |
+
+`bin/catalogues.py` reads it: `build.sh` takes the scrubber's lists from it,
+`validate.py` recognises its names and prefixes (on top of the catalogues
+only the sources use), and `sources.py meta` writes the kept rows into
+`targets-meta.json`. A new catalogue needs a row here and no code change.
+
 ## Database format
 
 Comma-separated, every field double-quoted, header row:
 
 ```
-Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_angle
+Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_angle,Group
 ```
 
 | Field | Contents |
 |---|---|
 | Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
-| Catalogue | Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, Abell, Arp, Extra, Exotic, Minor Planet, Planet |
+| Catalogue | A kept catalogue of `manual/catalogues.csv`: Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, Abell, Arp, SNR, Extra, Exotic, Minor Planet, Planet |
 | Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
 | RA | Right ascension, decimal hours, J2000 |
 | Dec | Declination, decimal degrees, J2000 |
@@ -161,10 +191,15 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_a
 | Common | Common names, comma-separated |
 | Other | Other designations, comma-separated |
 | Pos_angle | Position angle of the major axis, whole degrees 0–180, north through east (OpenNGC's `PosAng`); empty when unknown. A Messier or Caldwell record takes its NGC/IC twin's through `--fill` |
+| Group | The target's group of twins, the same object under several names (M 1, NGC 1952, Sh 2-244, SNR G184.6-05.8): the name of its member that ranks first in `Fill_rank` (NGC 1952). Empty for a target with no twin. The app shows a group as one object |
 
 `targets-meta.json` holds `format`, `filename`, `version` and `count`, which
-the app reads, plus `generated`, `catalogues` (count per catalogue) and `sources`
-(source versions) for people. `format` (set in `bin/sources.py`) is
+the app reads; `catalogues`, the kept catalogues of the catalogue table in
+display order, each with its `name`, designation `prefixes`, display `rank`
+and `count`; `renames`, each former target name with the name it has now
+(from `manual/renames.csv`), so the app finds data saved under the old
+one; and `generated` and `sources` (source versions) for people. `format`
+(set in `bin/sources.py`) is
 raised only when the CSV changes in a way older apps can't read; they then
 ignore the new database instead of breaking. A file without it is format 1.
 
@@ -187,6 +222,23 @@ newer OpenNGC release:
    large removals or new types are not. Use `--force` once you're satisfied.
 5. Record the update in the [changelog](target-database-changelog.md),
    including the new source versions.
+
+## Adding a source catalogue
+
+1. Save the download in `original/` and add an entry to
+   `original/sources.json`: `file`, `name`, `version`, `url`, `sha256`.
+   A file a converter only reads (Magakian's cross-references, the
+   constellation boundaries) needs nothing more.
+2. Write `bin/process_raw_<key>.py`, printing the 12-field CSV
+   (`common.FIELDS`) to stdout and a `Processed ...` line to stderr. Use
+   `bin/common.py` for VizieR TSVs, number formatting and `Const`.
+3. Give the entry `convert`, the script and its arguments (`"{key}"` is
+   another entry's file), and `merge`, its place in the merge. The build
+   then converts it, applies `manual/overrides.csv` rows whose Stage is its
+   key, validates it and merges it.
+4. If it brings a new catalogue, add a row to `manual/catalogues.csv`.
+5. Note it in [SOURCES.md](../target-lists/original/SOURCES.md),
+   [data-decisions.md](data-decisions.md) and the changelog.
 
 ## History of the format and tools
 
@@ -225,3 +277,26 @@ The vdB catalogue of reflection nebulae became a source of its own
 catalogue, no longer folded into Extra. Overrides can target stage `vdb`.
 `check_sac_links.py` drops SAC cross-references OpenNGC contradicts, after
 SAC's overrides and before the merge (`links.log`).
+
+**v8 (December 2026).** The catalogue table, `manual/catalogues.csv`
+(astryx #477), replaces the catalogue lists written into `build.sh` and
+`validate.py`, and `targets-meta.json`'s `catalogues` lists the kept
+catalogues with their prefixes and display rank instead of only counts.
+The CSV is unchanged, so `format` stays 2. `sources.json` names each
+source's converter and merge position, and `build.sh` and
+`apply_overrides.py` loop over it; the converters share `bin/common.py`.
+`manual/renames.csv` records each target renamed between databases, and
+`targets-meta.json`'s `renames` carries them (a later rename followed
+through); the build stops if a new name isn't a target or an old one
+still is.
+
+**v9 (December 2026).** Added `Group`, last (astryx #477): the app showed
+twins once by following `Other`, which also joined objects that only
+share a name (two galaxies of a pair listed under one MCG number) and
+missed twins linked through a third record. `format` 3: an older app would
+not read the column, so it keeps its database; format 3 needs Astryx
+1.114.0 or later, whose desktop database stores the column (schema 4).
+The scrubber creates records from `Other` only for kept catalogues
+(`--catalogues`); before, it created one for every name and `--keep`
+dropped most of them again, and a shared UGC or MCG name made two
+records twins.

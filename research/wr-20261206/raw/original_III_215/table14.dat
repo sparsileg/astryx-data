@@ -1,0 +1,226 @@
+   1  | HD 4004           |                  | Cas OB7:      | VI,LS84,GS92           |                                                             |
+   2  | HD 6327           |                  | Cas OB1:      | VI,LS84                | HI bubble, IRAS shell                                       | Ma96,AC99
+   3  | HD 9974           |                  |               |                        | HI bubble, IRAS shell                                       | Ar92,Ma96,AR97
+   4  | HD 16523          |                  |               |                        | HI bubble, IRAS shell                                       | Ar92,Ma96
+   5  | HD 17638          |                  |               |                        | HI bubble, IRAS shell                                       | Ar92,Ma96
+   6  | HD 50896          | Cr 121?          |               | VI,LS84,HS97,ZH99      | S 308 (r), HI bubble, RCW 11, IRAS shell                    | VI,CT83,EVS92,MC92,MC93,MC94,Sm95,AC96,Ma96,Ma97,GC00
+   7  | HD 56925          |                  |               |                        | NGC 2359 (r), HI bubble, S 29, IRAS shell                   | VI,CT83,EV90,MC93,Sm95,Ma96,Ma97,CG99,GC00
+   7a | PMLC 1            |                  |               |                        |                                                             |
+   8  | HD 62910          |                  | Anon.Pup a:   | VI,LS84                | in diff. HII, L 247.26-3.88, IRAS shell                     | VI,MC94,Ma96
+   9  | HD 63099          | HD 63077 group?  | Anon.Pup b?   | VI,LS84                | near diff. neb., Anon.                                      | VI,MC94
+  10  | HD 65865          | Ru 44:           | Pup OB2       | Tu81,VI,LS84,RF84      |                                                             |
+  11  | gamma^2 Vel       | Hipparcos par.   | Vel OB2?      | LS84,HS97,ZH99,PJ00    | Anon(WR 11)(r), HI bubble, IRAS shell, Gum nebula           | VI,HB82,MY94,Ma96,Ma97,DG98
+  12  | Ve 5-5            |                  | Bo 7?         | VI,LS84                | ext.diff.H-alpha, fil. [OIII], HI bubble, IRAS shell        | DG92,MC94,Ma96
+  13  | Ve 6-15           |                  |               |                        | maybe diff. neb., HI bubble                                 | DG92,MC94
+  14  | HD 76536          |                  | Anon.Vel a:   | VI,LS84                | Anon(WR 14)(r:), HI bubble, IRAS shell, Gum 21              | VI,DG92,MY94,Ma96,Ma97
+  15  | HD 79573          |                  | Anon.Vel b?   | LS84                   | v. diff. neb., HI bubble?, IRAS shell                       | DG92,MY94,Ma96
+  16  | HD 86161          |                  |               |                        | Anon(WR 16) (3r), 282.2-2.0                                 | VI,MY94,Ma97,MW99
+  17  | HD 88500          |                  |               | LS84                   | HI bubble, IRAS shell                                       | CN86,MY94,Ma95,Ma96,Ma96
+  18  | HD 89358          |                  | Car OB1?      | LS84                   | NGC 3199 (r), RCW 48, Gum 28                                | VI,CT83,EVS92,Sm95,MY94,Ma97
+  19  | LS 3              |                  |               |                        | v. diff. neb.                                               | MY94
+  19a | SMSP 1            |                  |               |                        | G 284.0-0.9                                                 | CH87,Ma97,SM99
+  20  | BS 1              |                  |               |                        | Anon(WR 20) (r)                                             | Ma97
+  20a | SMSP 2            | Westerlund 2     |               | MS91,BM94,PB98         | G 284.3-0.3, RCW 49                                         | CH87,BM94,Ma97,PB98,SM99
+  20b | SMSP 3            |                  |               |                        | G 284.3-0.3, RCW 49                                         | CH87,Ma97,SM99
+  21  | HD 90657          |                  |               | LS84                   | IRAS shell                                                  | MY94,Ma96
+  21a | Th35-42           |                  |               |                        |                                                             |
+  22  | HD 92740          |                  | Car OB1       | VI,LS84,MJ93           | Anon(WR 22) (r:), NGC 3372                                  | VI,HB82,CT83,MY94,Ma97
+  23  | HD 92809          |                  | Car OB1:      | VI,LS84,MJ93           | Anon(WR 23) (r), IRAS shell                                 | VI,CT83,EVS92,MC94,Sm95,Ma96,Ma97
+  24  | HD 93131          | Cr228-3          | Car OB1       | VI,LS84,MJ93           | Anon(WR 24) (r:), NGC 3372, IRAS shell                      | VI,HB82,MC94,Ma96
+  25  | HD 93162          | Tr16-177         | Car OB1       | VI,LS84,MJ93           |                         NGC 3372                            | VI,MC94
+  26  | MS 1              |                  |               |                        | in faint diff. neb.                                         | MC94
+  27  | LS 4              |                  |               |                        | in diff. emission                                           | MC94
+  28  | MS 2              |                  |               |                        | [OIII] emission, dusty                                      | MC94
+  29  | MS 3              |                  |               |                        |                                                             | MC94
+  30  | HD 94305          |                  |               |                        | Anon(WR 30) (2r), IRAS shell                                | Ma95,Ma96,Ma97
+  30a | MS 4              |                  |               |                        | diff. emission                                              | Ma97
+  31  | HD 94546          |                  |               |                        | Anon(WR 31) (r:), IRAS shell                                | MY94,Ma96,Ma97
+  31a | He3-519           |                  |               |                        | HII (r), diff. emission                                     | SC94,Ma97
+  31b | AG Car            |                  |               |                        | HII (r)                                                     | Sm95,SS97
+  31c | SMSP 4^a          |                  |               |                        | G 289.06-0.35                                               | CH87,SM99
+  32  | MS 5              |                  |               |                        |                                                             | Ma97
+  33  | HD 95435          |                  |               |                        | IRAS shell                                                  | Ma96,Ma97
+  34  | LS 5              |                  |               |                        | v. diff. neb.                                               | MY94,Ma97
+  35  | MS 6              |                  |               |                        | Anon(WR 35) (r)                                             | Ma97
+  35a | SMSP 5            |                  |               |                        | Anon(WR 35a) (r)                                            | Ma97
+  35b | SMSP 6            | Sher 1           |               | MS91,SM91              | Anon(WR 35b) (r:)                                           | Ma97
+  36  | LS 6              |                  |               |                        | Anon(WR 36) (r)                                             | Ma97
+  37  | MS 7              |                  |               | LS84                   | Gum 34b, very diff., see WR 38                              | VI,MY94
+  38  | MS 8              | C1104-610a       |               | Sh98,Tu98              | Anon(WR 38) (r:)                                            | MY94
+  38a | SMSP 7            | C1104-610a       |               | Sh98,Tu98              | G 290.5-0.8                                                 | CH87,Ma97,SM99
+  38b | SMSP 8            | C1104-610b ?     |               | Tu99                   | G 290.5-0.8                                                 | CH87,Ma97,SM99
+  39  | MS 9              | C1104-610b ?     |               | Tu99                   | v. diff. neb., see WR 38                                    | MY94
+  40  | HD 96548          |                  |               |                        | RCW 58 (2r)                                                 | VI,CT83,SP84,SP88,MC92,MY94,Ma95,Ma96,Sm95,Ma97,GC00
+  41  | LS 7              |                  |               |                        | on ext. HII, faint [OIII]                                   | MC94
+  42  | HD 97152          |                  | Car OB1 ?     | LS84                   | Anon(WR 42) (r:)                                            | MY94, Ma97
+  42a | SMSP 9            |                  |               |                        | G 291.2-0.3                                                 | CH87,Ma97
+  42b | SMSP 10           |                  |               |                        |                                                             | Ma97
+  42c | SMSP 11           |                  |               |                        |                                                             | Ma97
+  42d | SMSP 12           |                  |               |                        |                                                             | Ma97
+  43a | HD 97950-A1       | NGC 3603         |               | VI,LS84,DM95,CD98      | NGC 3603, Gum 38b (2r:)                                     | CH87,VI,MY94,GB97,Ma97
+  43b | HD 97950-B        | NGC 3603         |               | VI,LS84,DM95,CD98      | NGC 3603, Gum 38b (2r:)                                     | CH87,VI,MY94,GB97,Ma97
+  43c | HD 97950-C        | NGC 3603         |               | VI,LS84,DM95,CD98      | NGC 3603, Gum 38b (2r:)                                     | CH87,VI,MY94,GB97,Ma97
+  44  | LSS 2289          |                  |               |                        |                                                             | MY94
+  44a | SMSP 13           |                  |               |                        | diff. emission                                              | Ma97
+  45  | LSS 2423          |                  |               |                        |                                                             | MC94
+  45a | SMSNPL 1          |                  |               |                        |                                                             |
+  45b | SMSNPL 2          |                  |               |                        | G 295.7-0.2                                                 | CH87,SM99
+  45c | SMSNPL 3          |                  |               |                        |                                                             |
+  46  | HD 104994         |                  | Cru OB4.0     | TN96                   |                                                             | MC94
+  46a | SMSNPL 4          |                  |               |                        |                                                             |
+  47  | HD 311884         | Ho 15-3:         |               | VI,LS84,AC00           |                                                             | Ma97
+  47a | SMSNPL 5          |                  |               |                        |                                                             |
+  47b | SMSNPL 6          |                  |               |                        | G 302.5-0.75                                                | CH87,SM99
+  47c | SMSNPL 7          |                  |               |                        | G 303.1-0.95                                                | CH87,SM99
+  48  | theta Mus         |                  | Cen OB1:      | VI,LS84,KG94           | Anon(WR 48) (r), HI bubble, IRAS shell                      | HB82,CT83,CN84,Ma95,Ma96,Ma97,GN98
+  48b | SMSNPL 8^b        |                  |               |                        |                                                             |
+  48a | Danks 1           | C1309/10-624?    |               | LS84                   |                                                             | Ma97
+  48c | SMSNPL 9          |                  |               |                        |                                                             |
+  49  | Th17-22           |                  |               |                        | in diff. H-alpha, [OIII] fil.                               | MC94
+  50  | V864 Cen          |                  | Anon. Cen OB? | Tu85,HH88              | near RCW 75                                                 | VI,MC94
+  51  | Th17-85           |                  | Anon. Cen OB? | Tu85,HH88              | near RCW 75                                                 | VI,MC94
+  52  | HD 115473         |                  |               |                        | Anon(WR 52) (r:), HI bubble, IRAS shell                     | HB82,CT83,NC91,MC94,Ma96,Ma97
+  53  | HD 117297         |                  |               |                        | RCW 78, BBW 27500, diff. HII                                | VI,EV90,MC94
+  54  | Th17-89           |                  |               |                        | Anon(WR 54) (r:), HI bubble, IRAS shell                     | NC91,MC94,Ma96,Ma97
+  55  | HD 117688         |                  |               |                        | RCW 78 (r)                                                  | VI,MC94,Sm95,Ma97
+  56  | LS 8              |                  |               |                        | v. diff. neb.                                               | MY94
+  56a | SMSNPL 10         |                  |               |                        |                                                             |
+  57  | HD 119078         |                  |               |                        | v. faint neb., HI bubble, IRAS shell                        | NC91,MY94,Ma96,Ma97
+  58  | LSS 3162          |                  |               | LS84                   | IRAS shell                                                  | MY94,Ma96
+  59  | LSS 3164          |                  |               |                        |                                                             | MY94
+  60  | HD 121194         |                  |               |                        | Anon(WR 60) (r)                                             | VI,MY94,Ma97
+  61  | CF Cir            |                  |               |                        | HI bubble, IRAS shell                                       | NC91,MY94,Ma96
+  62  | NS 2              |                  |               | LS84                   |                                                             | MC94
+  62a | SMSNPL 11         |                  |               |                        |                                                             |
+  62b | SMSNPL 12         |                  |               |                        |                                                             |
+  63  | LSS 3289          |                  |               |                        | diff. H-alpha                                               | MC94
+  64  | BS 3              |                  |               |                        |                                                             | MC94
+  65  | Wra 1297          |                  | Cir OB1       | LS84,LG87              | G 320.5-1.4, Anon(WR 65) (r:)                               | LG87,MC94,Ma97
+  66  | HD 134877         |                  | Cir OB1       | LS84,LG87              | G 320.5-1.4, IRAS shell                                     | VI,LG87,VW95,Ma96,Ma97
+  67  | LSS 3329          | Pi 20:           | Cir OB1       | VI,LS84,LG87,VW95,Tu96 | G 320.5-1.4                                                 | VI,LG87,VW95
+  68  | BS 4              |                  | Cir OB1       | LS84                   | G 320.5-1.4, Anon(WR 68) (r:)                               | LG87,MC94,Ma96,Ma97
+  68a | SMSNPL 13         |                  |               |                        |                                                             |
+  69  | HD 136488         |                  |               |                        | IRAS shell                                                  | MY94,Ma96
+  70  | HD 137603         |                  |               |                        | IRAS shell                                                  | MY94,Ma96
+  70a | SMSNPL 14         |                  |               |                        |                                                             |
+  71  | HD 143414         |                  |               |                        | Anon(WR 71) (r:)                                            | MY94,Ma97
+  73  | NS 3              |                  |               |                        | IRAS shell                                                  | MY94,Ma96
+  74  | BP 1              |                  | Nor OB4?      | LS84,LT84              | near diff. HII                                              | LT84,MC94
+  75  | HD 147419         |                  | Nor OB4?      | LS84,LT84              | RCW 104 (2r)                                                | CH87,CT83,LT84,EVS92,MC94,Ma95,Sm95,Ma97,GC00
+  75a | SMSNPL 15         |                  |               |                        |                                                             |
+  75b | SMSNPL 16         |                  |               |                        |                                                             |
+  76  | LSS 3693          |                  |               |                        | G 338.9+0.6, diff H-alpha                                   | CH87,VI,MC94,GR96
+  77  | He3-1239          |                  | Ara OB1b?     | Fi87,KG92              | Anon(WR 77)(r:), RCW 108, IRAS shell                        | VI,MY94,GR96,Ma96,Ma97
+  78  | HD 151932         | NGC 6231-305:    | Sco OB1       | VI,LS84,PH91,RC97,BV99 | RCW 113, IC 4678                                            | VI,MY94,GR96
+  79  | HD 152270         | NGC 6231-220     | Sco OB1       | VI,LS84,PH91,RC97,BV99 | RCW 113, IC 4678                                            | VI,MY94,GR96
+  79a | HD 152408         | NGC 6231-327     | Sco OB1       | PH91,RC97,BoC99,BV99   | RCW 113-116                                                 | Lo82
+  79b | HD 152386         | KQ Sco group     |               | Tu79                   | RCW 111, HI bubble                                          | Lo82,BeC99
+  80  | Wra 1581          |                  |               |                        | v. diff. neb.                                               | MY94
+  81  | He3-1316          |                  |               |                        |                                                             | Ma97
+  82  | LS 11             |                  |               |                        | IRAS shell                                                  | Ma96,Ma97
+  83  | He3-1344          |                  |               |                        | v. diff. neb.                                               | MY94
+  84  | The 3             |                  |               |                        | v. diff. neb.                                               | MY94
+  85  | LSS 3982          | HD 155603 group? |               | An77,MF77,LS79,VI      | RCW 118 (2r), IRAS shell                                    | HB82,CT83,MC94,MY94,Ma95,Ma96,Ma97
+  86  | HD 156327         |                  |               |                        | S 10, RCW 130, diff. H-alpha, IRAS shell                    | VI,MC94,Ma96
+  87  | LSS 4064          | HM 1             | Anon. Sco OB  | VI,LS84                | Anon(WR 87/89) (r:), RCW 123, IRAS shell                    | VI,MY94,Ma96,Ma97
+  88  | The 1             |                  | Anon. Sco OB? | Th61,VI                | RCW 130, S 5, diff.HII, dusty                               | VI,MC94
+  89  | AS 223            | HM 2             | Anon. Sco OB  | LS84                   | Anon(WR 87/89) (r:), RCW 123, IRAS shell                    | VI,MY94,Ma96,Ma97
+  90  | HD 156385         |                  |               |                        | RCW 114, diff. H-alpha, HI bubble, IRAS shell               | VI,CN88,MC94,Ma96
+  91  | StSa 1            |                  |               |                        | RCW 122 (r:, bow shock)                                     | VI,HB82,MY94,Ma97
+  92  | HD 157451         |                  |               |                        | RCW 114                                                     | VI,MY94
+  93  | HD 157504         | Pi 24:           |               | VI,LS84,LT84           | NGC 6357 (r), RCW 131                                       | VI,HB82,CT83,LT84,MY94,Ma97
+  93a | Th3-28            |                  |               |                        |                                                             |
+  94  | HD 158860         |                  |               |                        | Anon(WR 4) (r)                                              | MY94,Ma97
+  95  | He3-1434          | Tr 27-28:        |               | VI,LS84,SM94           | diff. H-alpha, dusty                                        | MC94
+  96  | LSS 4265          |                  |               |                        | diff. neb.                                                  | MY94
+  97  | HDE 320102        |                  |               |                        | diff. neb.                                                  | MY94
+  98  | HDE 318016        | Tr 27-105?       |               | VI,LS84                | Anon(WR 98) (r), diff.                                      | VI,MC94,Ma97
+  98a | IRAS 17380-3031   |                  |               |                        |                                                             |
+ 100  | HDE 318139        |                  |               |                        | maybe diff. H-alpha                                         | MC94
+ 101  | DA 3              |                  |               |                        | Anon(WR 101) (r:), IRAS shell                               | MY94,Ma96,Ma97
+ 101a | BSD 1             | Galactic Center  |               | BS96                   |                                                             |
+ 101b | AF-NW             | Galactic Center  |               | KG95                   |                                                             |
+ 101c | AF                | Galactic Center  |               | KG95                   |                                                             |
+ 101d | GC IRS 6E         | Galactic Center  |               | KG95                   |                                                             |
+ 101e | GC IRS 7W         | Galactic Center  |               | KG95                   |                                                             |
+ 101f | GC IRS 13E1       | Galactic Center  |               | KG95                   |                                                             |
+ 101g | GC IRS 29N        | Galactic Center  |               | KG95                   |                                                             |
+ 101h | MPE -1.0,-3.5     | Galactic Center  |               | KG95                   |                                                             |
+ 101i | GC IRS 15SW       | Galactic Center  |               | KG95                   |                                                             |
+ 101j | GC IRS 16NW       | Galactic Center  |               | KG95                   |                                                             |
+ 101k | GC IRS 16SW       | Galactic Center  |               | KG95                   |                                                             |
+ 101l | GC IRS 16C        | Galactic Center  |               | KG95                   |                                                             |
+ 101m | GC IRS 15NE       | Galactic Center  |               | KG95                   |                                                             |
+ 101n | MPE +1.6,-6.8     | Galactic Center  |               | KG95                   |                                                             |
+ 101o | MPE +2.7,-6.9     | Galactic Center  |               | KG95                   |                                                             |
+ 102  | Sand 4            |                  |               |                        | G 2.4+1.4 (2r), IRAS shell                                  | VI,CT83,CH87,DL90,DM90,GK91,Lo91,EVS92,MC93,MY94,Sm95,Ma97,GC00
+ 102a | CSE 1             | Arches           |               | CS99                   |                                                             |
+ 102b | CSE 2             | Arches           |               | CS99                   |                                                             |
+ 102c | FMM 96-1          | Quintuplet       |               | FM96                   |                                                             |
+ 102d | FMM 95-1          | Quintuplet       |               | FM96                   |                                                             |
+ 102e | FMM 96-2          | Quintuplet       |               | FM96                   |                                                             |
+ 102f | FMM 96-3          | Quintuplet       |               | FM96                   |                                                             |
+ 102g | FMM 99-1          | Quintuplet       |               | FM99                   |                                                             |
+ 102h | FMM 95-2          | Quintuplet       |               | FM96                   |                                                             |
+ 102i | FMM 96-4          | Quintuplet       |               | FM96                   |                                                             |
+ 102j | FMM 96-5          | Quintuplet       |               | FM96                   |                                                             |
+ 102k | FMM 96-6          | Quintuplet       |               | FM96                   |                                                             |
+ 102l | SMSNPL 17^c       |                  |               |                        |                                                             |
+ 103  | HD 164270         |                  |               |                        |                                                             | MY94
+ 104  | Ve2-45            | Bo 14?           | Sgr OB1?      | VI,LS84,TM99           | Anon(WR 104) (r), S 28                                      | VI,MC93
+ 105  | Ve2-47            |                  | Sgr OB1:      | VI,LS84                | Anon(WR 105) (r:), v. diff.                                 | MC93,MY94
+ 106  | HDE 313643        |                  |               |                        | poss. diff. emission                                        | MC93
+ 107  | DA 1              |                  |               |                        | poss. diff. emission                                        | MC93
+ 107a | SMSNPL 18         |                  |               |                        |                                                             |
+ 108  | HDE 313846        |                  | Sgr OB1?      | LS84,CH95a             | poss. diff. emission                                        | MC93
+ 109  | V617 Sgr          |                  |               |                        |                                                             | MY94
+ 110  | HD 165688         |                  | Sgr OB1?      | LS84                   | poss. ejecta shell, IRAS shell                              | MC93,Ma96
+ 111  | HD 165763         |                  | Sgr OB1:      | VI,LS84                |                                                             |
+ 112  | GL 2104           |                  |               |                        | S 34, RCW 149, poss. diff. emission                         | VI,MC93
+ 113  | HD 168206         |                  | Ser OB2:      | VI,LS84                | S 54, RCW 167 (double shell, r:)                            | VI,GR84,MC93,ER95
+ 114  | HD 169010         |                  | Ser OB1:      | VI,LS84,HM93           | poss. diff. emission                                        | MC93
+ 115  | IC14-19           |                  | Ser OB1:      | VI,LS84,HM93           | S 50, in neb.                                               | VI,MC93
+ 116  | ST 1              |                  |               |                        | Anon(WR 116) (r:)                                           | VI,MC93,ER95
+ 117  | IC14-22           | Do 29?           |               | LS84                   |                                                             |
+ 118  | GL 2179           |                  |               |                        | Anon(WR 118) (r:)                                           | MC93
+ 119  | The 2             |                  |               |                        |                                                             |
+ 120  | Vy1-3             | Do 33?           |               | Tu80b,LS84             |                                                             |
+ 121  | AS 320            |                  | Anon. Sct OB? | Tu80b,LS84             | Anon(WR 121)                                                | VI
+ 121a | W 43#1            | W 43 cluster     |               | SB78,BD99              | W 43                                                        | BD99
+ 123  | HD 177230         |                  |               |                        | HI bubble, IRAS shell                                       | Ar92,Ma96
+ 124  | QR Sge, 209 BAC   |                  |               |                        | M1-67 (r), S 80, IRAS shell                                 | VI,CT83,Fo89,EV91,MC93,Sm95,Ma96,GM98,SN98
+ 125  | V378 Vul          |                  |               |                        | faint diff. emission, HI bubble                             | AM91,MC93
+ 126  | ST 2              |                  | Vul OB2:      | Ra89                   |                                                             |
+ 127  | HD 186943         |                  | Vul OB2:      | Tu80a,VI,LS84,Ra89     | Anon(WR 127) (r:), S 92                                     | VI,HB82,Fo89,MC93
+ 128  | HD 187282         |                  |               |                        | Anon(WR 128) (r), S 84(?), HI bubble                        | VI,HB82,CT83,Fo89,MC93,ER95,AC99,GC00
+ 129  | Sey 1             |                  |               |                        |                                                             |
+ 130  | LS 16             |                  |               |                        | Anon(WR 130) (r:), HI bubble, S 98                          | VI,HB82,Fo89,MC93
+ 131  | IC14-52           |                  |               |                        | L 69.80+1.74 (r), HI bubble, in W 58 complex                | VI,Is80,Lo83,CT83,EVS92,MC93,Sm95
+ 132  | HD 190002         |                  |               |                        | Anon(WR 132) (r:), HI bubble, IRAS shell, in W 58 complex   | VI,Lo83,Ar92,MC93,Ma96,Ar99
+ 133  | HD 190918         | NGC 6871         |               | VI,LS84,SM94,MJ95      | Anon(WR 133) (r:), S 109, IRAS shell                        | VI,ER95,MC93,Ma96
+ 134  | HD 191765         |                  | Cyg OB3:      | LS84,GS92              | Anon(WR 134) (r), HI bubble, S 109, supershell              | VI,CT83,EV92,MC93,LP94,ER95,Sm95,PG96,LP97,Si97,GC00
+ 135  | HD 192103         |                  | Cyg OB3:      | LS84,GS92              | in neb., HI bubble, S 109, supershell                       | VI,LP93,MC93,LP94,PG96
+ 136  | HD 192163         |                  | Cyg OB1:      | LS84,GS92              | NGC 6888 (r), S 105, IRAS shell, supershell                 | VI,CT83,MC92,SS92,MC93,LP94,Sm95,CD96,Ma96,MH00,GC00
+ 137  | HD 192641         | Do 3?            | Cyg OB1?      | VI,LS84,GS92,WK01      | in neb., HI bubble, S 109, supershell                       | VI,SS92,LP93,MC93,LP94,PG96,HB00
+ 138  | HD 193077         |                  | Cyg OB1:      | VI,LS84,GS92           | S 109, supershell                                           | VI,SS92,LP93,LP94
+ 139  | HD 193576         | Be 86:           | Cyg OB1?      | VI,LS84,FE92,SM94,MJ95 | Anon(WR 139) (r:), HI bubble, S 109, IRAS shell, supershell | VI,HB82,LR90,SS92,LP93,MC93,LP94,Ma96
+ 140  | HD 193793         |                  |               |                        | Anon(WR 140) (r:), HI bubble, S 109, IRAS shell             | VI,HB82,Ar92,MC93,Ma96,Ar99
+ 141  | HD 193928         |                  | Cyg OB1       | VI,LS84,GS92           | in neb., S 109, IRAS shell, supershell                      | VI,LR90,SS92,LP93,MC93,LP94
+ 142  | Sand 5            | Be 87:           |               | TF82,LS84,SM94         | neb. around, HI bubble, IRAS shell, supershell              | LR90,Lo91,SS92,LP93,MC93,LP94,St01
+ 143  | HD 195177         |                  |               |                        | diff. emission around, IRAS shell, supershell               | LR90,Lo91,SS92,LP93,MC93,LP94
+ 144  | HM19-1            |                  | Cyg OB2-600?  | RL66,VI,LS84,MT91,PJ95 | in neb.                                                     | MC93
+ 145  | V1923 Cyg, AS 422 |                  | Cyg OB2?      | VI,LS84,MT91,TT91      | in neb.                                                     | MC93
+ 145a | Cyg X-3           |                  |               |                        | in neb.                                                     | MC93
+ 146  | HM19-3            |                  |               | RL66,DW96,DW00         | in neb., DWB 140                                            | VI,MC93
+ 147  | AS 431            |                  |               | WD97                   | HI ring                                                     | SB01
+ 148  | HD 197406         |                  |               |                        | HI bubble, IRAS shell                                       | DN90,Ma96
+ 149  | ST 4              |                  |               |                        | poss. faint emission, HI bubble                             | MC93,CN96
+ 150  | ST 5              |                  |               |                        |                                                             |
+ 151  | CX Cep            |                  |               |                        | HI bubble                                                   | AC99
+ 152  | HD 211564         |                  | Cep OB1:      | LS84                   | S 132 (r), neb. around, IRAS shell                          | VI,HB82,MC93,Ma96
+ 153ab| HD 211853         |                  | Cep OB1:      | LS84                   | S 132 (r)                                                   | VI,HB82,MC93,ER95
+ 154  | HD 213049         |                  | Cep OB1:      | LS84                   |                                                             |
+ 155  | HD 214419, CQ Cep |                  | Cep OB1:      | VI,LS84                |                                                             |
+ 156  | AC+60 38562       |                  |               |                        |                                                             |
+ 157  | HD 219460         | Ma 50            |               | VI,TM83,LS84,SM94      | S 157 (r), IRAS shell                                       | VI,HB82,MC93,Ma96
+ 158  | AS 513            |                  |               |                        | S 165, IRAS shell                                           | VI,Ma96

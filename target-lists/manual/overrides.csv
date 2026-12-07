@@ -25,3 +25,25 @@ openngc,NGC 755,Other,NGC 763,"OpenNGC's NGC column on NGC 755 gives 0764, a dou
 openngc,NGC 6851,Other,,"OpenNGC's NGC column gives 6861A, a galaxy 29' away."
 openngc,NGC 7368,Other,,"OpenNGC's IC column gives 1459, a galaxy 3.7 degrees away (IC 1459's group, not the same object)."
 openngc,NGC 7418,Other,,"OpenNGC's IC column gives 1459, a galaxy 35' away (IC 1459's group, not the same object)."
+openngc,NGC 2736,Type,SNREM,"The Pencil Nebula (RCW 37) is a shock front of the Vela supernova remnant, not an HII region; OpenNGC and SAC say bright nebula."
+sac,NGC 2736,Type,SNREM,Same as the openngc override for NGC 2736.
+openngc,NGC 6334,Type,BRTNB,"OpenNGC types the Cat's Paw Nebula as a supernova remnant; it is an HII region (SAC agrees)."
+green,SNR G004.5+06.8,Common,Kepler's Supernova Remnant,Green gives only Kepler.
+green,SNR G004.5+06.8,Other,"SN 1604, 3C 358",The year of the supernova and the 3C number with the space SIMBAD uses.
+green,SNR G007.7-03.7,Other,,"Green's ""1814-24"" has no catalogue prefix."
+green,SNR G039.7-02.0,Common,Manatee Nebula,Green gives only W50.
+green,SNR G039.7-02.0,Other,W50,SS433 is the star inside W50; as a name in Other the scrubber would treat it as the same object.
+green,SNR G074.0-08.5,Other,Sh 2-103,The Cygnus Loop is Sh 2-103 (the whole loop; the Veil NGCs are pieces of it and stay separate).
+green,SNR G078.2+02.1,Common,Gamma Cygni SNR,Capitalised.
+green,SNR G116.9+00.2,Other,"CTB 1, Abell 85",Abell 85 (Medulla Nebula) is CTB 1.
+green,SNR G120.1+01.4,Common,Tycho's Supernova Remnant,Green gives only Tycho.
+green,SNR G180.0-01.7,Other,"Sh 2-240, Simeis 147",Green's S147 is Simeis 147 (Sh 2-240); as S147 the scrubber would make it S 147.
+green,SNR G184.6-05.8,Other,"M 1, NGC 1952, Sh 2-244, 3C 144, SN 1054",The Crab Nebula's names in the database.
+green,SNR G189.1+03.0,Other,"IC 443, Sh 2-248, 3C 157",IC 443 (Jellyfish Nebula) is also Sh 2-248.
+green,SNR G205.5+00.5,Common,Monoceros Loop,The name imagers know; Green calls it Monoceros Nebula.
+green,SNR G263.9-03.3,Common,Vela Supernova Remnant,Green gives Vela (XYZ).
+green,SNR G266.2-01.2,Common,Vela Junior,"Green's RX J0852.0-4622 would be split to RX J 0852.0-4622; the remnant's usual name is Vela Junior."
+green,SNR G266.2-01.2,Other,,See the Common override for SNR G266.2-01.2.
+green,SNR G315.4-02.3,Other,MSH 14-63,"RCW 86 is left out: the scrubber would make an RCW 86 record, a second copy of this remnant."
+green,SNR G320.4-01.2,Other,MSH 15-52,"RCW 89 is left out: the scrubber would make an RCW 89 record, a second copy of this remnant."
+green,SNR G343.0-06.0,Other,,"RCW 114 is left out: the scrubber would make an RCW 114 record, a second copy of this remnant."

@@ -1,0 +1,20 @@
+Catalogue,Prefixes,Keep,Fill_rank,Display_rank
+Messier,M,yes,14,1
+NGC,NGC,yes,1,2
+IC,IC,yes,2,3
+Sharpless,Sh,yes,6,4
+Caldwell,C,yes,12,5
+Barnard,B,yes,13,6
+Arp,Arp,yes,11,7
+Abell,Abell,yes,10,8
+vdB,vdB,yes,8,9
+LDN,LDN,yes,9,
+SNR,SNR,yes,,
+Extra,Ou,yes,,
+Exotic,,yes,,
+Planet,,yes,,
+Minor Planet,MP,yes,,
+PK,PK,no,3,
+UGC,UGC,no,4,
+Pal,Pal,Extra,5,
+RCW,RCW,Extra,7,

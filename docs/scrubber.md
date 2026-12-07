@@ -62,6 +62,16 @@
   NGC/IC/Messier but can remove duplicate records from the UGC/PGC catalogs.
   
 
+**`--catalogues <table>`**
+- The catalogue table, `manual/catalogues.csv` (astryx #477)
+- With `--create-missing`, creates records only for names whose first word is
+  a catalogue the table keeps (Keep `yes` or `Extra`)
+- Adds a last column, `Group`: the twins of each group (records joined
+  through Other, taken after --fill and before any record is removed) share
+  the name of the member still in the output that ranks first in the
+  table's Fill_rank, then by name (IC 9 before IC 10). Empty for a record
+  with no twin left
+
 **`--keep <catalog_list>`**
 - Comma-separated list of catalogs to keep
 - Deletes all catalogs not in the list
@@ -309,7 +319,9 @@ python scrubber.py \
 
 ### Catalog Priority Order
 
-Recommended priority order based on data quality:
+`build.sh` takes this order from `manual/catalogues.csv` (`Fill_rank`), as
+it takes `--keep` and `--to-extra` (see Creating-Target-Database.md, "The
+catalogue table"). Recommended priority order based on data quality:
 
 ```
 --prefer "NGC,IC,PK,UGC,Pal,Sharpless,RCW,vdB,Abell,Arp,Caldwell,Barnard,Messier"

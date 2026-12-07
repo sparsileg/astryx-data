@@ -12,6 +12,7 @@ fails, so a broken build is not installed:
   * the file has the wrong header, no records, or duplicate Object names
   * a record has RA outside 0-24 or Dec outside -90..+90, or a Pos_angle
     that is not whole degrees 0-180
+  * a Group names no target, or a target that isn't in its own group
   * Messier or Caldwell lost any objects (closed catalogues)
   * the total, or any other catalogue, shrank by more than --max-drop-pct
   * a catalogue disappeared, or a Type value appeared that the previous
@@ -31,9 +32,10 @@ import sys
 from collections import Counter
 
 FIELDS = ['Object', 'Catalogue', 'Type', 'RA', 'Dec', 'Const', 'Mag', 'Subr',
-          'Size_max', 'Size_min', 'Common', 'Other', 'Pos_angle']
-# A database built before Pos_angle (Issue #468) is read with it empty
-LEGACY_FIELDS = FIELDS[:-1]
+          'Size_max', 'Size_min', 'Common', 'Other', 'Pos_angle', 'Group']
+# A database built before Pos_angle (Issue #468) or Group (astryx #477) is
+# read with them empty
+LEGACY_HEADERS = (FIELDS[:-2], FIELDS[:-1])
 CLOSED_CATALOGUES = ['Messier', 'Caldwell']
 SUMMARY_LIST_LIMIT = 25
 
@@ -41,7 +43,7 @@ SUMMARY_LIST_LIMIT = 25
 def load(path, legacy=False):
     with open(path, newline='', encoding='utf-8') as f:
         reader = csv.DictReader(f)
-        if reader.fieldnames != FIELDS and not (legacy and reader.fieldnames == LEGACY_FIELDS):
+        if reader.fieldnames != FIELDS and not (legacy and reader.fieldnames in LEGACY_HEADERS):
             return None, [f"{path}: header is {reader.fieldnames}, expected {FIELDS}"]
         rows, errors, seen = {}, [], set()
         for line, row in enumerate(reader, start=2):
@@ -49,7 +51,8 @@ def load(path, legacy=False):
             if obj in seen:
                 errors.append(f"{path}:{line}: duplicate Object '{obj}'")
             seen.add(obj)
-            row.setdefault('Pos_angle', '')
+            for field in FIELDS:
+                row.setdefault(field, '')
             rows[obj] = row
     if not rows:
         errors.append(f"{path}: no records")
@@ -69,6 +72,16 @@ def coordinate_errors(rows):
         pa = r['Pos_angle']
         if pa != '' and not (pa.isdigit() and int(pa) <= 180):
             errors.append(f"{obj}: Pos_angle {pa!r} not whole degrees 0-180")
+    return errors
+
+
+def group_errors(rows):
+    """A Group names a target in the database whose own Group is itself."""
+    errors = []
+    for obj, r in rows.items():
+        g = r['Group']
+        if g and (g not in rows or rows[g]['Group'] != g):
+            errors.append(f"{obj}: Group {g!r} is not a target heading its own group")
     return errors
 
 
@@ -102,7 +115,7 @@ def main():
     if new is None:
         print('\n'.join(failures), file=sys.stderr)
         return 1
-    failures += coordinate_errors(new)
+    failures += coordinate_errors(new) + group_errors(new)
 
     summary, detail = [], []
     new_cat = Counter(r['Catalogue'] for r in new.values())

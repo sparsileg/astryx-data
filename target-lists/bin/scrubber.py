@@ -11,6 +11,8 @@ import re
 from collections import defaultdict, deque
 from datetime import datetime
 
+import catalogues as catalogue_table
+
 
 # Global log file handle
 log_file = None
@@ -127,8 +129,14 @@ def build_index(targets):
     return index
 
 
-def create_missing_records(targets, index, fieldnames):
-    """Create records for objects referenced in Other fields but not in database."""
+def create_missing_records(targets, index, fieldnames, catalogues=None):
+    """Create records for objects referenced in Other fields but not in database.
+
+    The record's Catalogue is the name's first word. With catalogues, only
+    names whose first word is one of them get a record (astryx #477): a name
+    from a catalogue the build drops stays a name in Other. A prefix that is
+    not the catalogue's name (M, B, Sh) gets none: M 1-6 is Minkowski's, not
+    Messier's."""
     # Track missing objects and what references them
     missing_refs = defaultdict(list)
 
@@ -143,7 +151,9 @@ def create_missing_records(targets, index, fieldnames):
         other_entries = parse_other_field(other_value)
 
         for other_object in other_entries:
-            if other_object not in index:
+            if other_object not in index and (
+                    catalogues is None
+                    or extract_catalogue_from_object(other_object) in catalogues):
                 missing_refs[other_object].append(target_object)
 
     if not missing_refs:
@@ -471,6 +481,39 @@ def deduplicate_records(targets, index, dedupe_from_catalogues):
     log(f"\nDeleted {len(to_delete)} duplicate records")
 
     return filtered_targets, deletion_report
+
+
+def natural_key(name):
+    """Sort key that puts IC 9 before IC 10."""
+    return [(0, int(part), '') if part.isdigit() else (1, 0, part)
+            for part in re.split(r'(\d+)', name or '')]
+
+
+def rank_groups(targets, index, prefer_list):
+    """Each group of twins (objects joined through Other), its members best
+    first: by catalogue in prefer_list, then by name (astryx #477). Taken
+    before --to-extra, so a twin keeps its own catalogue's rank."""
+    return [sorted(component, key=lambda obj: (
+                get_catalogue_priority(index[obj].get('Catalogue'), prefer_list),
+                natural_key(obj)))
+            for component in find_connected_components(targets, index)]
+
+
+def set_groups(targets, groups):
+    """Group: the best-ranked member of the target's group still in the
+    database, the same for every member; empty for a target with no twin
+    left (astryx #477). The app shows a group's members as one object."""
+    kept = {t.get('Object') for t in targets}
+    group_of = {}
+    for members in groups:
+        present = [obj for obj in members if obj in kept]
+        if len(present) > 1:
+            for obj in present:
+                group_of[obj] = present[0]
+    for target in targets:
+        target['Group'] = group_of.get(target.get('Object'), '')
+    log(f"Set Group for {len(group_of)} targets in "
+        f"{len(set(group_of.values()))} groups")
 
 
 def read_csv_with_index(filepath):
@@ -837,6 +880,9 @@ def main():
                         help='Copy non-empty size value to empty size field (size_min ↔ size_max)')
     parser.add_argument('--to-extra', type=str,
                         help='Comma-separated list of catalogs to convert to "Extra" virtual catalog (e.g., "Pal,RCW,vdB")')
+    parser.add_argument('--catalogues', dest='catalogue_table',
+                        help='The catalogue table (manual/catalogues.csv): --create-missing makes records only '
+                             'for its kept catalogues, and the output gains a Group column')
     parser.add_argument('--keep', dest='keep_catalogues',
                         help='Comma-separated list of catalogues to keep (e.g., "Messier,NGC,IC")')
     parser.add_argument('--null-sentinels', action='store_true',
@@ -883,9 +929,11 @@ def main():
 
         # Execute operations in order
         # 1. Create missing records (before fill so they can participate)
+        table = catalogue_table.load(args.catalogue_table) if args.catalogue_table else None
         if args.create_missing:
             log("\nCreating missing records...")
-            created_count = create_missing_records(targets, index, fieldnames)
+            catalogues = {r['Catalogue'] for r in table if r['Keep'] != 'no'} if table else None
+            created_count = create_missing_records(targets, index, fieldnames, catalogues)
             if created_count > 0:
                 # Rebuild index with new records
                 index = build_index(targets)
@@ -895,6 +943,10 @@ def main():
             log("\nFilling empty fields via cross-referencing...")
             filled_count = fill_empty_fields(targets, index, args.prefer_catalogues)
             log(f"Modified {filled_count} target-source pairs")
+
+        # 2.25. Group the twins while every record is still here
+        if table:
+            groups = rank_groups(targets, index, catalogue_table.option(table, 'prefer'))
 
         # 2.5. Duplicate size fields (copy non-empty to empty)
         if args.dupe_size:
@@ -942,6 +994,12 @@ def main():
         if args.null_sentinels:
             log("\nNulling sentinel magnitude values...")
             null_sentinel_magnitudes(targets)
+
+        # 7. Name each target's group from the twins still in the database
+        if table:
+            log("\nSetting groups...")
+            set_groups(targets, groups)
+            fieldnames = list(fieldnames) + ['Group']
 
         # Write output if we did any modification operations
         if args.create_missing or args.fill or args.dupe_size or \

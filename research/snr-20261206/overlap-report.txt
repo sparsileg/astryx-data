@@ -1,0 +1,334 @@
+95 optically detected remnants. For each: Green's optical note, then the
+database objects whose centre lies inside the remnant (SNREM first, then
+nebulae nearest the centre, at most 6).
+
+SNR G004.2-03.5  SGR  28x28'  -  [G4.2-3.5]
+    optical: Detected.
+
+SNR G004.5+06.8  OPH  3x3'  Kepler  [G4.5+6.8, SN1604, 3C358]
+    optical: Faint filaments.
+
+SNR G005.4-01.2  SGR  35x35'  -  [G5.4-1.2, Milne 56]
+    optical: Detected.
+
+SNR G005.5+00.3  SGR  15x12'  -  [G5.5+0.3]
+    optical: Detected.
+
+SNR G006.1+00.5  SGR  18x12'  -  [G6.1+0.5]
+    optical: Detected.
+
+SNR G006.4-00.1  SGR  48x48'  -  [G6.4-0.1, W28]
+    optical: Diffuse emission.
+      21.8'  Sh 2-26 (Sharpless, BRTNB)
+
+SNR G006.5-00.4  SGR  18x18'  -  [G6.5-0.4]
+    optical: Detected.
+       7.1'  Sh 2-28 (Sharpless, BRTNB)
+
+SNR G007.7-03.7  SGR  22x22'  -  [G7.7-3.7, 1814-24]
+    optical: Faint filaments in S.
+
+SNR G009.9-00.8  SGR  12x12'  -  [G9.9-0.8]
+    optical: Detected.
+
+SNR G013.3-01.3  SGR  70x40'  -  [G13.3-1.3]
+    optical: Filaments in S.
+      27.6'  NGC 6603 (NGC, OPNCL)
+      34.6'  B 93 (Barnard, DRKNB)
+      34.6'  LDN 327 (LDN, DRKNB)
+
+SNR G015.1-01.6  SGR  30x24'  -  [G15.1-1.6]
+    optical: Diffuse shell.
+
+SNR G017.4-02.3  SCT  24x24'  -  [G17.4-2.3]
+    optical: Filaments to SE, and diffuse emission.
+
+SNR G017.8+16.7  OPH  51x45'  -  [G17.8+16.7]
+    optical: Faint emission.
+
+SNR G018.9-01.1  SCT  33x33'  -  [G18.9-1.1]
+    optical: Detected.
+
+SNR G021.8-03.0  SCT  60x60'  -  [G21.8-3.0]
+    optical: Filaments in N.
+
+SNR G031.5-00.6  AQL  18x18'  -  [G31.5-0.6]
+    optical: Diffuse, incomplete shell.
+
+SNR G032.8-00.1  AQL  22x15'  -  [G32.8-0.1, Kes 78]
+    optical: Detected.
+
+SNR G033.2-00.6  AQL  18x18'  -  [G33.2-0.6]
+    optical: Filaments and diffuse emission.
+
+SNR G034.7-00.4  AQL  35x27'  -  [G34.7-0.4, W44, 3C392]
+    optical: Diffuse emission.
+
+SNR G038.7-01.3  AQL  32x19'  -  [G38.7-1.3]
+    optical: Arc of filaments, brighter to E.
+
+SNR G039.7-02.0  AQL  120x60'  -  [G39.7-2.0, W50, SS433]
+    optical: Faint filaments at the edge of the radio emission.
+      55.8'  NGC 6756 (NGC, OPNCL)
+
+SNR G053.6-02.2  SGE  33x28'  -  [G53.6-2.2, 3C400.2, NRAO 611]
+    optical: Filaments and diffuse emission.
+
+SNR G054.4-00.3  SGE  40x40'  -  [G54.4-0.3]
+    optical: Faint filaments.
+
+SNR G059.5+00.1  VUL  15x15'  -  [G59.5+0.1]
+    optical: Diffuse shell.
+
+SNR G064.5+00.9  VUL  8x8'  -  [G64.5+0.9]
+    optical: Filaments in N and W.
+
+SNR G065.3+05.7  CYG  310x240'  -  [G65.3+5.7]
+    optical: Filamentary ring.
+      98.8'  Sh 2-91 (Sharpless, SNREM)
+      68.3'  Sh 2-94 (Sharpless, BRTNB)
+     106.5'  Sh 2-96 (Sharpless, BRTNB)
+
+SNR G066.0-00.0  VUL  31x25'  -  [G66.0-0.0]
+    optical: Incomplete shell.
+
+SNR G067.6+00.9  CYG  50x45'  -  [G67.6+0.9]
+    optical: Filamentary shell.
+
+SNR G067.7+01.8  CYG  15x12'  -  [G67.7+1.8]
+    optical: Filaments in N.
+
+SNR G067.8+00.5  CYG  7x5'  -  [G67.8+0.5]
+    optical: Diffuse shell, brighter to W.
+
+SNR G069.0+02.7  CYG  80x80'  -  [G69.0+2.7, CTB 80]
+    optical: Expanding nebulosity near centre, with filaments to the SW and far NE.
+
+SNR G070.0-21.5  PEG  330x240'  -  [G70.0-21.5]
+    optical: Large, faint shell of filaments.
+
+SNR G073.9+00.9  CYG  27x27'  -  [G73.9+0.9]
+    optical: Faint shell.
+
+SNR G074.0-08.5  CYG  230x160'  Cygnus Loop  [G74.0-8.5]
+    optical: Large filamentary loop, brightest to the NE, not well defined to the S or W.
+      65.2'  C 34 (Caldwell, SNREM)  West Veil Nebula, Western Veil, Witch's Broom Nebula, Veil Nebula, Filamentary Nebula, Cirrus Nebula, Cygnus Loop, Lace-work Nebula
+      65.2'  NGC 6960 (NGC, SNREM)  Veil Nebula, Filamentary Nebula, Western Veil, Cirrus Nebula, Cygnus Loop, Lace-work Nebula, West Veil Nebula, Witch's Broom Nebula
+      70.3'  IC 1340 (IC, SNREM)
+      81.9'  NGC 6979 (NGC, SNREM)  Fleming's Triangular Nebula, Pickering's Triangular Nebula
+      86.5'  NGC 6995 (NGC, SNREM)  Eastern Veil, Network Nebula
+      94.1'  C 33 (Caldwell, SNREM)  East Veil Nebula, Eastern Veil, Network Nebula
+      94.1'  NGC 6992 (NGC, SNREM)  Eastern Veil, Network Nebula, East Veil Nebula
+      16.5'  Sh 2-103 (Sharpless, BRTNB)  Veil Nebula
+
+SNR G078.2+02.1  CYG  60x60'  gamma Cygni SNR  [G78.2+2.1, DR4]
+    optical: Faint filaments, spectra indicate a SNR superposed on a HII region.
+      18.9'  IC 1318 (IC, Stars)  gam Cyg, Sadr Region, Gamma Cygnni Nebula, Butterfly Nebula (Single Star)
+      18.9'  Sh 2-108 (Sharpless, Stars)  Butterfly Nebula, gam Cyg, Sadr Region, Gamma Cygnni Nebula (Single Star)
+
+SNR G082.2+05.3  CYG  95x65'  -  [G82.2+5.3, W63]
+    optical: In complex region, but spectra indicate SNR filaments.
+
+SNR G085.9-00.6  CYG  24x24'  -  [G85.9-0.6]
+    optical: Diffuse shell.
+
+SNR G089.0+04.7  CYG  120x90'  -  [G89.0+4.7, HB21]
+    optical: Filaments and patches.
+
+SNR G107.0+09.0  CEP  180x180'  -  [G107.0+9.0]
+    optical: Filaments.
+
+SNR G109.1-01.0  CAS  28x28'  -  [G109.1-1.0, CTB 109]
+    optical: Faint optical filaments.
+
+SNR G111.7-02.1  CAS  5x5'  Cassiopeia A  [G111.7-2.1, 3C461]
+    optical: Fast knots and quasi-stationary flocculli, with many filaments at large radii, and NE ‘jet’.
+
+SNR G114.3+00.3  CAS  90x55'  -  [G114.3+0.3]
+    optical: Faint emission in centre and to S.
+      19.9'  Sh 2-165 (Sharpless, BRTNB)
+
+SNR G116.5+01.1  CAS  80x60'  -  [G116.5+1.1]
+    optical: Detected.
+
+SNR G116.6-26.1  AND  235x235'  -  [G116.6-26.1]
+    optical: Faint filaments.
+
+SNR G116.9+00.2  CAS  34x34'  -  [G116.9+0.2, CTB 1]
+    optical: Filaments on sky survey.
+       1.2'  Abell 85 (Abell, SNREM)  Medulla Nebula
+
+SNR G119.5+10.2  CEP  90x90'  -  [G119.5+10.2, CTA 1]
+    optical: Faint diffuse nebulosities.
+      31.6'  C 2 (Caldwell, PLNNB)  Bow-Tie Nebula, Bow-Tie nebula, Bow Tie Nebula
+      31.6'  NGC 40 (NGC, PLNNB)  Bow-Tie nebula, Bow Tie Nebula, Bow-Tie Nebula
+
+SNR G120.1+01.4  CAS  8x8'  Tycho  [G120.1+1.4, 3C10, SN1572]
+    optical: Faint filaments/knots to the NNW, NE and E.
+
+SNR G126.2+01.6  CAS  70x70'  -  [G126.2+1.6]
+    optical: Filaments, mostly in W.
+
+SNR G127.1+00.5  CAS  45x45'  -  [G127.1+0.5, R5]
+    optical: Detected.
+      11.7'  C 8 (Caldwell, OPNCL)
+      11.7'  NGC 559 (NGC, OPNCL)
+
+SNR G130.7+03.1  CAS  9x5'  -  [G130.7+3.1, 3C58, SN1181]
+    optical: Faint filaments.
+
+SNR G132.7+01.3  CAS  80x80'  -  [G132.7+1.3, HB3]
+    optical: Complete, filamentary shell, shock excited spectra.
+
+SNR G156.2+05.7  AUR  110x110'  -  [G156.2+5.7]
+    optical: Filamentary ring and smaller patchy ring.
+
+SNR G159.6+07.3  AUR  240x180'  -  [G159.6+7.3]
+    optical: Large, faint shell.
+
+SNR G160.9+02.6  AUR  140x120'  -  [G160.9+2.6, HB9]
+    optical: Incomplete shell.
+      20.3'  Sh 2-221 (Sharpless, BRTNB)
+      66.2'  Sh 2-219 (Sharpless, BRTNB)
+
+SNR G166.0+04.3  AUR  55x35'  -  [G166.0+4.3, VRO 42.05.01]
+    optical: Nearly complete ring.
+       4.6'  Sh 2-224 (Sharpless, SNREM)  Rice Hat Nebula, Bird's Nest
+
+SNR G179.0+02.6  AUR  70x70'  -  [G179.0+2.6]
+    optical: Nearly complete shell.
+       0.2'  SNR G179.+02.6 (Exotic, SNREM)
+
+SNR G180.0-01.7  TAU  180x180'  -  [G180.0-1.7, S147]
+    optical: Wispy ring.
+      10.1'  Sh 2-240 (Sharpless, SNREM)  Spaghetti Nebula
+
+SNR G182.4+04.3  AUR  50x50'  -  [G182.4+4.3]
+    optical: Brighter in S and NW.
+
+SNR G184.6-05.8  TAU  7x5'  Crab Nebula  [G184.6-5.8, 3C144, SN1054]
+    optical: Strongly polarised filaments, diffuse synchrotron emission, with ‘jet’ faintly visible.
+       0.6'  M 1 (Messier, SNREM)  Crab Nebula, Taurus A
+       0.6'  NGC 1952 (NGC, SNREM)  Crab Nebula, Taurus A
+
+SNR G189.1+03.0  GEM  45x45'  -  [G189.1+3.0, IC443, 3C157]
+    optical: Brightest to the NE, with faint filaments outside the NE boundary.
+       5.6'  IC 443 (IC, SNREM)  Gem A, Jellyfish Nebula
+       6.3'  Sh 2-248 (Sharpless, BRTNB)  Jellyfish Nebula
+
+SNR G205.5+00.5  MON  220x220'  Monoceros Nebula  [G205.5+0.5]
+    optical: Large ring, near Rosette nebula.
+      84.8'  NGC 2254 (NGC, OPNCL)
+      93.1'  NGC 2252 (NGC, OPNCL)
+     107.1'  IC 448 (IC, BRTNB)
+     107.1'  vdB 81 (vdB, BRTNB)
+
+SNR G206.9+02.3  MON  60x40'  -  [G206.9+2.3, PKS 0646+06]
+    optical: Filaments detected.
+
+SNR G213.0-00.6  MON  160x140'  -  [G213.0-0.6]
+    optical: Filamentary shell.
+      59.3'  NGC 2301 (NGC, OPNCL)  Great Bird Cluster
+      65.6'  Sh 2-285 (Sharpless, BRTNB)
+
+SNR G260.4-03.4  PUP  60x50'  Puppis A  [G260.4-3.4, MSH 08-44]
+    optical: Nebulosity and wisps.
+
+SNR G263.9-03.3  VEL  255x255'  Vela (XYZ)  [G263.9-3.3]
+    optical: Filaments.
+      57.7'  NGC 2645 (NGC, OPNCL)
+     102.8'  NGC 2659 (NGC, OPNCL)
+     121.3'  NGC 2660 (NGC, OPNCL)
+
+SNR G266.2-01.2  VEL  120x120'  -  [G266.2-1.2, RX J0852.0-4622]
+    optical: Nebulosity offset to NE.
+
+SNR G272.2-03.2  VEL  15x15'  -  [G272.2-3.2]
+    optical: Detected.
+
+SNR G279.0+01.1  VEL  95x95'  -  [G279.0+1.1]
+    optical: Detected.
+
+SNR G284.3-01.8  CAR  24x24'  -  [G284.3-1.8, MSH 10-53]
+    optical: Faint filament near edge.
+
+SNR G286.5-01.2  CAR  26x6'  -  [G286.5-1.2]
+    optical: Detected.
+
+SNR G288.8-06.3  CAR  108x96'  -  [G288.8-6.3]
+    optical: Some faint Hα filaments.
+
+SNR G290.1-00.8  CAR  19x14'  -  [G290.1-0.8, MSH 11-61A]
+    optical: Filaments detected.
+
+SNR G291.0-00.1  CAR  15x13'  -  [G291.0-0.1]
+    optical: Detected.
+
+SNR G292.0+01.8  CEN  12x8'  -  [G292.0+1.8, MSH 11-54]
+    optical: Oxygen rich.
+
+SNR G296.1-00.5  CEN  37x25'  -  [G296.1-0.5]
+    optical: Detected.
+
+SNR G296.5+10.0  CEN  90x65'  -  [G296.5+10.0, PKS 1209-51/52]
+    optical: Detected.
+
+SNR G299.2-02.9  MUS  18x11'  -  [G299.2-2.9]
+    optical: Filaments in W.
+
+SNR G315.1+02.7  CEN  190x150'  -  [G315.1+2.7]
+    optical: Filaments, brighter in NE.
+
+SNR G315.4-02.3  CIR  42x42'  -  [G315.4-2.3, RCW 86, MSH 14-63]
+    optical: Bright, radiative filaments, with some faint Balmer dominated filaments.
+
+SNR G315.4-00.3  CEN  24x13'  -  [G315.4-0.3]
+    optical: Detected.
+
+SNR G317.3-00.2  CIR  11x11'  -  [G317.3-0.2]
+    optical: Detected.
+
+SNR G320.4-01.2  CIR  35x35'  -  [G320.4-1.2, MSH 15-52, RCW 89]
+    optical: RCW 89 is the Hα emitting region to the NW.
+
+SNR G320.6-01.6  CIR  60x30'  -  [G320.6-1.6]
+    optical: Detected.
+
+SNR G326.3-01.8  NOR  38x38'  -  [G326.3-1.8, MSH 15-56]
+    optical: Emission around the shell.
+
+SNR G327.6+14.6  CEN  30x30'  -  [G327.6+14.6, SN1006, PKS 1459-41]
+    optical: Filaments to the NW, with broad Hα component.
+
+SNR G332.4-00.4  NOR  10x10'  -  [G332.4-0.4, RCW 103]
+    optical: Filaments correspond well to the radio shell, brightest in SE.
+
+SNR G332.4+00.1  NOR  15x15'  -  [G332.4+0.1, MSH 16-51, Kes 32]
+    optical: Detected.
+
+SNR G332.5-05.6  ARA  35x35'  -  [G332.5-5.6]
+    optical: Patchy filaments.
+
+SNR G336.7+00.5  NOR  14x10'  -  [G336.7+0.5]
+    optical: Detected.
+
+SNR G338.1+00.4  ARA  15x15'  -  [G338.1+0.4]
+    optical: Detected.
+
+SNR G340.4+00.4  SCO  10x7'  -  [G340.4+0.4]
+    optical: Detected.
+
+SNR G343.0-06.0  ARA  250x250'  -  [G343.0-6.0, RCW 114]
+    optical: Filamentary shell.
+     115.5'  C 81 (Caldwell, GLOCL)
+     115.5'  NGC 6352 (NGC, GLOCL)
+
+SNR G350.0-02.0  SCO  45x45'  -  [G350.0-2.0]
+    optical: Detected.
+
+SNR G359.0-00.9  SCO  23x23'  -  [G359.0-0.9]
+    optical: Detected.
+
+SNR G359.1-00.5  SGR  24x24'  -  [G359.1-0.5]
+    optical: Detected.
+

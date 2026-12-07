@@ -8,6 +8,51 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1796614669 (2026-12-06)
+
+14,233 targets (+0), format 3 (needs Astryx 1.114.0). Same sources as
+1796608109, compared with it: added 0, removed 0, changed 2,399.
+
+- New column `Group`: 2,395 targets in 1,161 groups of twins (the same
+  object under several names) carry the name of the group's member that
+  ranks first in `Fill_rank`; the app shows a group as one object
+  (astryx #477).
+- The scrubber creates records from `Other` only for catalogues in
+  `manual/catalogues.csv` that are kept. Without a record for the shared
+  `MCG - 1-13- 45` and `UGC 8420`, NGC 1741A / NGC 1741B and NGC 5144A /
+  NGC 5144B (two pairs of galaxies, not twins) no longer list each other,
+  and the app shows all four.
+- `targets-meta.json` renames: SNR G179.+02.6 is SNR G179.0+02.6.
+
+## 1796608109 (2026-12-06)
+
+14,233 targets (+99). Sources: OpenNGC v20231203, SAC 8.1, vdB (VizieR
+VII/21), Green's SNR catalogue 2024 October (VizieR VII/297, new).
+Compared with 1796534818. Built with `--force`: Exotic shrinking (4 → 2)
+fails the catalogue check on purpose. Why each change: "SNR", "Wolf-Rayet
+ring nebulae" and "Supernova remnants typed as such" in
+[data-decisions.md](data-decisions.md).
+
+- New catalogue SNR: 96 supernova remnants from Green's catalogue, those
+  seen optically (`manual/snr_optical.csv`, `process_raw_green.py`), named
+  `SNR G206.9+02.3`. Type SNREM: 22 → 120 targets.
+  - Linked to the same object already in the database: the Crab (M 1,
+    NGC 1952, Sh 2-244), IC 443 / Sh 2-248, the Cygnus Loop (Sh 2-103),
+    Simeis 147 (Sh 2-240), CTB 1 (Abell 85), RCW 103.
+  - The two SNRs in Exotic moved to SNR; SNR G179.+02.6 is now
+    SNR G179.0+02.6 (removed under its old name), SNR G181.1+09.5 takes
+    Green's position and size.
+  - M 1's size is 7′ × 5′ (was 8′ × 4′): `--fill` takes an empty field
+    from the last twin.
+- Wolf-Rayet nebulae: 5 rings added as Extra (WR 8, WR 16, WR 102, WR 128,
+  WR 134); 9 nebulae take their star's WR number in Other (NGC 2359,
+  NGC 3199, NGC 6888 and C 27, RCW 58, RCW 104, Sh 2-80, Sh 2-132,
+  Sh 2-157, Sh 2-308).
+- Types: NGC 2736 / RCW 37 (Pencil Nebula), Sh 2-103, Sh 2-244 and
+  Sh 2-248 are supernova remnants (were bright nebulae); NGC 6334 (Cat's
+  Paw) is a bright nebula (was a supernova remnant).
+- Sh 2-240's `Other` had "SNG G180.0-01.7"; now SNR G180.0-01.7.
+
 ## 1796534818 (2026-12-06)
 
 14,134 targets (−33). Sources unchanged. Compared with 1796533372. Built
