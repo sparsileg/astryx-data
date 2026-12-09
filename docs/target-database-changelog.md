@@ -8,6 +8,13 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1796794040 (2026-12-09)
+
+14,233 targets (+0). Sources: OpenNGC v20231203, SAC 8.1.
+
+- M 35 named Shoe Buckle Cluster (`messier_addendum.csv`). NGC 2168, the
+  same cluster, takes the name too (cross-fill).
+
 ## 1796614669 (2026-12-06)
 
 14,233 targets (+0), format 3 (needs Astryx 1.116.0). Same sources as
