@@ -8,11 +8,13 @@
 #
 # Steps:
 #   1. Check original/ against sources.json; convert each source sources.json
-#      gives a converter (OpenNGC, vdB, SAC, Green's SNRs) to CSV; apply
-#      manual/overrides.csv; drop SAC cross-references OpenNGC contradicts
+#      gives a converter (OpenNGC, vdB, SAC, Green's SNRs, Lynds' dark and
+#      bright nebulae) to CSV and apply manual/overrides.csv to it, in merge
+#      order; drop SAC cross-references OpenNGC contradicts
 #      (bin/check_sac_links.py); validate every input
 #   2. Merge: the converted sources in sources.json's merge order (the first
-#      is the primary), then the manual lists, each filling gaps;
+#      is the primary), then the manual lists, each filling gaps, then the
+#      names the Lynds converters add to existing targets;
 #      fill galaxies' empty Mag from OpenNGC's B-Mag (bin/fill_bmag.py);
 #      apply the "merged" overrides
 #   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py)
@@ -59,6 +61,14 @@ MANUAL=(
     "$TL/manual/exotic.csv"
     "$TL/manual/sharpless.csv"
 )
+# The names the Lynds converters add to targets the database already holds,
+# merged last: the merge fills only Size and Mag from a later file, so a row
+# with only Other must come after the file holding its target's position
+# (astryx #487, #489).
+ADDITIONS=(
+    "$OUT/ldn-additions.csv"
+    "$OUT/lbn-additions.csv"
+)
 
 step() { printf '\n== %s\n' "$*"; }
 fail() { printf '\nBUILD FAILED: %s\n' "$*" >&2; exit 1; }
@@ -86,30 +96,32 @@ echo "   original/ files match sources.json"
 # SAC's for the vdB objects SAC has.
 STAGES_TEXT=$("$PY" bin/sources.py stages original/sources.json)
 mapfile -t STAGES <<< "$STAGES_TEXT"
+# Each stage is converted, overridden and (SAC) link-checked before the next
+# is converted, so a later converter can read what the earlier stages hold
+# (the Lynds catalogues add only what they don't have; astryx #487).
 for stage in "${STAGES[@]}"; do
     "$PY" bin/sources.py convert original/sources.json "$stage" > "$OUT/$stage.raw.csv" 2>>"$OUT/convert.log"
-done
-{ grep -h '^Processed' "$OUT/convert.log" || true; } | sed 's/^/   /'
-
-for stage in "${STAGES[@]}"; do
     "$PY" bin/apply_overrides.py --stage "$stage" --overrides manual/overrides.csv \
         "$OUT/$stage.raw.csv" > "$OUT/$stage.csv" 2>>"$OUT/overrides.log"
+    if [[ "$stage" == sac ]]; then
+        # SAC names in Other that OpenNGC calls a different object would merge two objects
+        mv "$OUT/sac.csv" "$OUT/sac.overrides.csv"
+        "$PY" bin/check_sac_links.py "$OUT/sac.overrides.csv" original/openngc.txt original/openngc_addendum.txt \
+            > "$OUT/sac.csv" 2>"$OUT/links.log"
+    fi
 done
-# SAC names in Other that OpenNGC calls a different object would merge two objects
-mv "$OUT/sac.csv" "$OUT/sac.overrides.csv"
-"$PY" bin/check_sac_links.py "$OUT/sac.overrides.csv" original/openngc.txt original/openngc_addendum.txt \
-    > "$OUT/sac.csv" 2>"$OUT/links.log"
+{ grep -h '^Processed' "$OUT/convert.log" || true; } | sed 's/^/   /'
 tail -1 "$OUT/links.log" | sed 's/^check_sac_links: /   /'
 
 CONVERTED=()
 for stage in "${STAGES[@]}"; do CONVERTED+=("$OUT/$stage.csv"); done
-for f in "${CONVERTED[@]}" "${MANUAL[@]}"; do
+for f in "${CONVERTED[@]}" "${MANUAL[@]}" "${ADDITIONS[@]}"; do
     "$PY" bin/validate.py "$f" >> "$OUT/validate.log" 2>&1
 done
-echo "   validated $(( ${#CONVERTED[@]} + ${#MANUAL[@]} )) files (details: build/validate.log)"
+echo "   validated $(( ${#CONVERTED[@]} + ${#MANUAL[@]} + ${#ADDITIONS[@]} )) files (details: build/validate.log)"
 
 step "2. Merge"
-"$PY" bin/merge.py -p "${CONVERTED[0]}" -s "${CONVERTED[@]:1}" "${MANUAL[@]}" > "$OUT/merged.raw.csv" 2>"$OUT/merge.log"
+"$PY" bin/merge.py -p "${CONVERTED[0]}" -s "${CONVERTED[@]:1}" "${MANUAL[@]}" "${ADDITIONS[@]}" > "$OUT/merged.raw.csv" 2>"$OUT/merge.log"
 # Galaxies still without a magnitude take OpenNGC's B-Mag, on the V scale
 "$PY" bin/fill_bmag.py "$OUT/merged.raw.csv" original/openngc.txt original/openngc_addendum.txt \
     > "$OUT/merged.bmag.csv" 2>"$OUT/fill_bmag.log"

@@ -99,7 +99,9 @@ the scrubber removes them (IC 1126, IC 4681, NGC 1855, ...: 23 targets).
 The LDN, Arp and RCW records the scrubber created only from such a shared
 name go too: LDN 1450, 1470, 1472, 1583, 509, 534 and 906, Arp 331 and
 RCW 60. None had data of its own; each was a copy of one of the objects
-that named it.
+that named it. Since the LDN catalogue (below), Lynds' own data brings
+some back: LDN 1583 as B 225's twin, LDN 1450, 1470, 1472, 509 and 906 as
+clouds of their own with no Barnard link.
 
 **OpenNGC's own NGC/IC columns**, in four cases, name an object far away.
 Overrides at stage `openngc` correct them: NGC 755's `0764` (a double star
@@ -168,8 +170,8 @@ uses for Collinder objects.
 
 ## Catalogues
 
-**Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, vdB, LDN, Abell,
-Arp, Exotic, SNR, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
+**Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, vdB, LDN, LBN,
+Abell, Arp, Exotic, SNR, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
 is used only to cross-fill data and then dropped by `--keep`.
 
 **Extra.** A virtual catalogue for small catalogues that would clutter the
@@ -191,6 +193,103 @@ in pc at the star's distance; WR 16 (7.4′), WR 102 (6.2′, also G2.4+1.4) and
 (3.8′) from Stock & Barlow (2010), twice their radius. Downloads and
 working in `research/wr-20261206/`. RCW 78 (WR 55) was left out: no size
 found.
+
+**LDN** (December 2026, astryx #487). Lynds' Catalogue of Dark Nebulae
+(1962, VizieR VII/7A, 1,787 clouds). Until then the database's 127 LDN
+targets were whatever SAC happened to hold, mostly twins made from LDN
+names in Barnard records' `Other`. `process_raw_ldn.py` adds what the
+database doesn't have: it reads the earlier stages and the manual lists
+(`bin/lynds.py`; build.sh finishes each stage before converting the next)
+and writes `build/ldn-report.txt`, listing each cloud added, each pairing
+made and each one turned down. The new clouds are the stage's CSV; the
+names it adds to targets already in the database go to
+`build/ldn-additions.csv`, which build.sh merges after the manual lists
+(the merge takes only Size and Mag from a later file, so a row with only
+`Other` must follow the file that gives its target a position).
+
+- *The cut.* A cloud not already in the database by name is added if it
+  is opacity 5–6 and 5′ or more, or opacity 4 and 10′ or more: 523 in
+  database 1797055062. The clouds Barnard also catalogued, the dark
+  nebulae people image, are the yardstick: 73% are opacity 4–6, their
+  median size is 13.5′, and a dark opacity-5 cloud such as the Ink Spot
+  (B 86, 5.7′) stands out where an opacity-4 one needs more area.
+  Opacity 1–3, mostly wide faint dust lanes, is left out.
+- *Named clouds* get in whatever their opacity or size: LDN 1217, Wolf's
+  Cave, is opacity 3. The names are in `manual/ldn_names.csv`: SIMBAD's
+  `NAME` identifiers where they are real names (most are designations
+  such as `NAME [BM89] L1082C`), checked against the SIMBAD download, and
+  names imagers use with no published source (Toast Nebula, Shark Nebula,
+  Wolf's Cave). A name goes on the record the build reads it from: the
+  new cloud, or the Barnard target that holds or gets the LDN name (Snake
+  Nebula on B 72, Parrot's Head Nebula on B 87, Kutner's Cloud on B 18).
+  Wolf's Cave is on vdB 152 too, in `misc_addendum.csv`: the reflection
+  nebula of the same complex, not a twin of the cloud.
+- *Size and position.* A circle with the cloud's area
+  (2·√(Area/π) in arcminutes), no position angle; Lynds' position
+  (B1950 to the nearest minute, precessed by VizieR). Type DRKNB, Mag
+  empty, Const from the IAU boundaries as for vdB.
+- *Barnard twins.* Lynds' Barnard column names the Barnard objects inside
+  a cloud, not the same object (LDN 1472 lists B 1 and B 2). A cloud's LDN
+  name goes in a Barnard target's `Other`, which makes the two twins, only
+  when the cloud lists that one Barnard object, no other cloud lists it,
+  the Barnard target has no LDN name yet, and the two sizes are within a
+  factor of 3 (LDN 239 is 9′ against B 98's 0.3′: a cloud holding a
+  knot). Nine pairs passed, among them B 18 = LDN 1529 and B 225 =
+  LDN 1583. A one-to-one Barnard object the database lacks goes in the
+  new cloud's `Other` (B 175 on LDN 1217); the scrubber makes no B record
+  from it. A cloud that fails the test can still be added by the cut,
+  with no link.
+- *Clouds inside a larger dark nebula* (79, mostly in B 78, the Pipe
+  Nebula) are distinct clouds and added like the rest.
+
+**LBN** (December 2026, astryx #489). Lynds' Catalogue of Bright Nebulae
+(1965, VizieR VII/9, 1,125 nebulae). Most overlap Sharpless and NGC/IC:
+the nebulae people image are already targets, often under several names.
+LBN became a kept catalogue (fill rank last, after Messier: Lynds' sizes
+and positions are coarse, so a twin never takes them over a better
+source), and so the build makes a twin record for each LBN name in a
+target's `Other` (95 from SAC and OpenNGC). `process_raw_lbn.py` works
+like the LDN converter (`bin/lynds.py`, `build/lbn-report.txt`,
+`build/lbn-additions.csv`):
+
+- *Pairings.* Lynds' other name (S n for Sharpless, NGC, IC, C n for
+  Cederblad, DG) or, failing that, the nearest bright, reflection,
+  planetary or supernova nebula, or cluster with nebula, whose extent
+  holds the position says which target a nebula may be. Most are parts
+  of a larger region, so the LBN name goes in the target's `Other` (and
+  the build makes the twin) only for a one-to-one pairing: the target has
+  no LBN name yet, no other nebula claims it, and the largest dimensions
+  are within a factor of 3. Lynds' other name outranks lying inside: LBN
+  67 is NGC 6611 although other nebulae lie inside it. 243 pairs passed.
+- *Nebulae Lynds identifies with a target* that weren't paired are left
+  out (36): Lynds says they are that target or part of it. LBN 60 is
+  NGC 6618 (M 17) but 40′ against the cluster's 12.6′; LBN 534 names
+  DG 191 (vdB 158, 3.4′) but is 90′ long.
+- *The cut.* Every other nebula is added if it is brightness 1–4
+  (1 is the brightest, 6 barely seen) and its largest dimension is 10′
+  or more: 286 in database 1797055062. 54 lie outside every nebula the
+  database has: the Orion outskirts (LBN 917, 906, 909), LBN 370, 377
+  and 386 in Cygnus, and high-latitude cirrus nothing else covers
+  (LBN 801 and 811 in Lynx, LBN 30 in Ophiuchus). 232 lie
+  inside a larger region whose pairing failed, 86 of them in Sh 2-109
+  (Cygnus X); like the LDN clouds inside larger clouds, they are
+  distinct nebulae and added.
+- *Named nebulae* get in whatever their brightness or size. SIMBAD's
+  `NAME` identifiers for LBN objects all belong to nebulae the database
+  has already. `manual/lbn_names.csv` holds names imagers use: Gecko
+  Nebula (LBN 437), Baby Eagle Nebula (LBN 777).
+- *Size, position, type.* Lynds' two dimensions, no position angle.
+  SIMBAD's position where it has the object (`simbad_lbn_positions.tsv`),
+  otherwise Lynds' (B1950 to the nearest minute, precessed by VizieR);
+  both are coarse, which the 10′ cut makes matter less. REFNB where
+  SIMBAD calls it a reflection nebula, otherwise BRTNB. Mag empty.
+- *IC 1396A and IC 1396B* (LBN 452, 14′ × 2′, and LBN 451, 12′ × 4′,
+  both brightness 2), the Elephant's Trunk and its neighbour, are IC
+  targets in `ic_addendum.csv`, at Lynds' positions. The name Elephant's
+  Trunk Nebula moved there from IC 1396, the whole region.
+- *NGC 1554* (LBN 817) stays out: see "Objects deliberately left out"
+  (Struve's Lost Nebula). LBN 817 is 7′, brightness 2 and unnamed in
+  Lynds, below the cut.
 
 **SNR** (December 2026). Green's catalogue of Galactic supernova remnants
 (2024 October version, VizieR VII/297), kept to the 96 remnants listed in
@@ -280,9 +379,9 @@ Extra, typed emission nebulae, and the rest were missing. Why each choice:
   lists NGC 1435 and IC 349. Overrides make vdB 5 a twin of Sh 2-185 and
   vdB 22 of NGC 1435 only (see "False cross-references").
 
-Ced (Cederblad 1946) and LBN were looked at at the same time and left out:
-75 of Ced's 330 objects have no size anywhere, and LBN's 1,125 overlap
-Sharpless and NGC/IC heavily. The trial's downloads, converter and reports are
+Ced (Cederblad 1946) was looked at at the same time and left out: 75 of
+its 330 objects have no size anywhere. LBN was left out too, then added
+in part (see "LBN"). The trial's downloads, converter and reports are
 parked in `research/ced-lbn-20261206/`.
 
 **Stars.** Single stars, double stars and asterisms (types 1STAR, 2STAR,

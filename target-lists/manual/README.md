@@ -13,6 +13,7 @@ purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
 | Add a size to an object that has none | `no-size-nebulae.csv` |
 | **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
 | Add a supernova remnant from Green's catalogue | `snr_optical.csv` (its G name and why) |
+| Give a Lynds dark or bright nebula a common name (it is then added whatever its size) | `ldn_names.csv`, `lbn_names.csv` (with SIMBAD's `NAME` identifier if it has one) |
 | Add a catalogue, keep or drop one, or change which twin is trusted or shown first | `catalogues.csv` (see [The catalogue table](../../docs/Creating-Target-Database.md#the-catalogue-table)) |
 | Add to a catalogue that has its own file | `sharpless.csv`, `caldwell.csv`, `messier_addendum.csv`, `exotic.csv`, `minor_planets.csv`, `planets.csv` |
 
@@ -21,7 +22,7 @@ are filled only where empty. Type, RA, Dec and Const are taken from the
 first file that has the object, normally OpenNGC. That's why changing a
 value needs `overrides.csv`.
 
-## Row format (all files except overrides.csv, catalogues.csv, renames.csv and snr_optical.csv)
+## Row format (all files except overrides.csv, catalogues.csv, renames.csv, snr_optical.csv and the Lynds names files)
 
 ```
 Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
@@ -51,7 +52,7 @@ openngc,NGC 6994,Type,OPNCL,"Why, specifically"
 
 - **Stage**: where to apply it. A converted source's key in
   `original/sources.json` (`openngc`, `openngc_addendum`, `sac`, `vdb`,
-  `green`) changes that source before the merge; `merged`
+  `green`, `ldn`, `lbn`) changes that source before the merge; `merged`
   changes the merged data before the scrubber. For a value that comes from OpenNGC,
   use `openngc`.
 - **Object**: the name as it appears at that stage (look in
@@ -69,13 +70,14 @@ source release made unnecessary gets noticed.
 | File | Contents |
 |---|---|
 | `misc_addendum.csv` | New objects and common names for any catalogue |
-| `ic_addendum.csv` | Common names for IC objects |
+| `ic_addendum.csv` | Common names for IC objects, and IC 1396A and B |
 | `messier_addendum.csv` | All 110 Messier objects with positions, types and NGC cross-references, so the catalogue is complete |
 | `caldwell.csv` | All 109 Caldwell objects |
 | `sharpless.csv` | Sharpless (Sh 2) H II regions |
 | `no-size-nebulae.csv` | Sizes for nebulae the sources give none, so the scrubber keeps them |
 | `renames.csv` | Targets renamed since a database shipped: `Old,New,Database,Why`, Database the first with the new name. Never remove a row: Astryx follows it to data saved under the old name (astryx #477) |
 | `exotic.csv` | Quasars, X-ray binaries and similar (catalogue Exotic) |
+| `ldn_names.csv`, `lbn_names.csv` | Common names for Lynds' dark and bright nebulae: `Object,Common,SIMBAD`, SIMBAD the `NAME` identifier the build checks the name against, empty for a name imagers use with no published source. A named nebula is added whatever its size |
 | `snr_optical.csv` | The supernova remnants from Green's catalogue that become targets (catalogue SNR): those Green's detailed listing says are seen optically, with its note |
 | `minor_planets.csv` | Bright asteroids and the dwarf planets down to Eris (catalogue Minor Planet); positions are 0 because they move |
 | `planets.csv` | The major planets, Mercury to Neptune (catalogue Planet, type PLNET); positions are 0 because they move |

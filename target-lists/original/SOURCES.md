@@ -13,12 +13,20 @@ downloads. `build.sh` checks them against the SHA-256 checksums in
 | `magakian_J_AA_399_141.tsv` | Magakian, Merged catalogue of reflection nebulae (2003), VizieR J/A+A/399/141, TSV | VizieR 2006-02-20 | Cross-references for vdB (NGC/IC, Ced, DG). Saved as `J_AA`: no `+` in the name |
 | `constellation_bounds_VI_42.tsv` | Roman, Identification of a Constellation From Position (1987), VizieR VI/42, TSV | VizieR 2026-06-05 | Constellation boundaries, for vdB's `Const` |
 | `green_VII_297.dat` | Green, A catalogue of Galactic supernova remnants (Green 2025, JApA 46, 14), VizieR VII/297 `snrs.dat` | 2024 October version | Fixed-width; columns in VizieR's ReadMe. Which remnants are kept is in `../manual/snr_optical.csv` |
+| `ldn_VII_7A.tsv` | Lynds, Catalogue of Dark Nebulae (1962), VizieR VII/7A, TSV with VizieR's J2000 positions | VizieR 2013-02-26 | Downloaded 2026-12-11 |
+| `simbad_ldn_names.tsv` | SIMBAD TAP query: the `NAME` identifiers of objects with an LDN identifier | SIMBAD 2026-12-11 | The ADQL query is in `sources.json`. Checks `../manual/ldn_names.csv` |
+| `lbn_VII_9.tsv` | Lynds, Catalogue of Bright Nebulae (1965), VizieR VII/9, TSV with VizieR's J2000 positions | VizieR 2026-12-06 | Downloaded 2026-12-06 for the Ced/LBN trial |
+| `simbad_lbn_positions.tsv` | SIMBAD TAP query: the position and type of each object with an LBN identifier | SIMBAD 2026-12-12 | The ADQL query is in `sources.json` |
+| `simbad_lbn_names.tsv` | SIMBAD TAP query: the `NAME` identifiers of objects with an LBN identifier | SIMBAD 2026-12-12 | The ADQL query is in `sources.json`. Checks `../manual/lbn_names.csv` |
 | `SAC_DeepSky_Ver81_Fence.TXT` | Saguaro Astronomy Club Deep Sky Database | 8.1, dated 2010-03-22 | Pipe-delimited ("fence") export. Documentation: `../../docs/Sacdoc.txt`. No download URL recorded |
 
 OpenNGC releases: <https://github.com/mattiaverga/OpenNGC/releases>.
 The VizieR files were downloaded on 2026-12-06 from the mirror at
 vizier.cfa.harvard.edu (the CDS servers returned 404 that day); each TSV
 keeps VizieR's header, with the query date and URL.
+The SIMBAD queries were run on the Harvard mirror's TAP service
+(simbad.cfa.harvard.edu/simbad/sim-tap); SIMBAD changes daily, so a
+re-run gives a different file and a new checksum.
 Column documentation: `../../docs/openngc_guide.txt`.
 
 ## How the versions were identified

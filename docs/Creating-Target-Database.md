@@ -25,6 +25,8 @@ that explains it. All intermediate files and logs are in
 |---|---|
 | `convert.log` | Row counts and unresolved duplicates from the conversions |
 | `overrides.log` | Every override applied |
+| `ldn-report.txt`, `lbn-report.txt` | What the Lynds converters added, each pairing with a target and each pairing turned down |
+| `ldn-additions.csv`, `lbn-additions.csv` | The Lynds names (and common names) they add to existing targets, merged last |
 | `links.log` | Every name `check_sac_links.py` dropped from a SAC record's `Other` |
 | `validate.log` | Validation output for each input file (informational) |
 | `merge.log` | Files merged and duplicate warnings |
@@ -34,30 +36,34 @@ that explains it. All intermediate files and logs are in
 ## The pipeline
 
 ```
-original/openngc.txt ──convert──┐
-original/openngc_addendum.txt ──┤
-original/vdb_VII_21.tsv ────────┤ apply overrides     manual/*.csv
-  (+ magakian, boundaries)      │  (per source)            │
-original/SAC_...Fence.TXT ──────┤                          │
-original/green_VII_297.dat ─────┘                          │
-  (+ snr_optical, boundaries)                              │
-                                        │ check SAC links  │
-                                        │  (OpenNGC)       │
-                                        └──── merge ───────┘
-                                                │ fill galaxies' Mag from B-Mag
-                                                │ apply "merged" overrides
-                                              scrub
-                                                │
-                                compare with src/data/ database ── fail? stop
-                                                │
-                                   install into src/data/ ── deploy.sh ──> astryx
+original/openngc.txt ──────────┐
+original/openngc_addendum.txt ─┤ each in merge order: convert,
+original/vdb_VII_21.tsv ───────┤  apply overrides, (SAC) check
+  (+ magakian, boundaries)     │  links against OpenNGC
+original/SAC_...Fence.TXT ─────┤
+original/green_VII_297.dat ────┤                manual/*.csv
+  (+ snr_optical, boundaries)  │                     │
+original/ldn_VII_7A.tsv ───────┤ (the Lynds          │
+original/lbn_VII_9.tsv ────────┘  converters read    │
+  (+ SIMBAD, *_names, boundaries)  earlier stages)   │
+                    │                                │
+                    │      build/l?n-additions.csv   │
+                    └────────── merge ───────────────┘
+                                  │ fill galaxies' Mag from B-Mag
+                                  │ apply "merged" overrides
+                                scrub
+                                  │
+                  compare with src/data/ database ── fail? stop
+                                  │
+                     install into src/data/ ── deploy.sh ──> astryx
 ```
 
 **1. Check, convert, override, validate.**
 `bin/sources.py check` confirms the files in `original/` match the
 checksums in `original/sources.json`, so an accidental edit can't slip in.
-`process_raw_openngc.py`, `process_raw_vdb.py`, `process_raw_sac.py` and
-`process_raw_green.py`, run in turn by `sources.py convert` from each
+`process_raw_openngc.py`, `process_raw_vdb.py`, `process_raw_sac.py`,
+`process_raw_green.py`, `process_raw_ldn.py` and `process_raw_lbn.py`, run
+in turn by `sources.py convert` from each
 source's `convert` entry in `sources.json`, convert the source formats to the database's CSV format (names like
 `NGC0224` become `NGC 224`, coordinates become decimal, types are mapped to
 SAC codes, OpenNGC `NonEx` and `Nova` records are dropped).
@@ -68,8 +74,16 @@ and the constellation boundaries, to work out `Const` (code shared with
 the other converters in `bin/common.py`; see "vdB" in
 [data-decisions.md](data-decisions.md)). `process_raw_green.py` keeps the
 supernova remnants listed in `manual/snr_optical.csv` and works out `Const`
-the same way (see "SNR" there). `apply_overrides.py` then applies the rows
-of `manual/overrides.csv` for that source. `check_sac_links.py` then drops
+the same way (see "SNR" there). The Lynds converters add the dark and
+bright nebulae the database doesn't have, and the Lynds names of targets it
+does: they read the earlier stages' CSVs and the manual lists
+(`bin/lynds.py`), write a report (`build/ldn-report.txt`,
+`build/lbn-report.txt`), and write the names they add to existing targets
+to `build/ldn-additions.csv` and `build/lbn-additions.csv` (see "LDN" and
+"LBN" there). `apply_overrides.py` then applies the rows
+of `manual/overrides.csv` for that source. Each source is converted,
+overridden and (SAC) link-checked before the next is converted, so a
+later converter sees what the earlier ones hold. `check_sac_links.py` drops
 names from SAC's `Other` that would join two different objects: an M, NGC
 or IC name OpenNGC calls another object, and any other name (UGC, OCL,
 LDN, Arp, ...) that two SAC records share when OpenNGC calls them different
@@ -82,12 +96,15 @@ and writes warnings to `validate.log`; it doesn't stop the build.
 of their `merge` numbers in `sources.json`; the first, `openngc.csv`, is
 the primary file. Then the manual lists, in the order `build.sh` gives:
 
-1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv`, `green.csv` (vdB before
-   SAC, so the vdB catalogue's position, type and size win for the vdB
-   objects SAC has)
+1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv`, `green.csv`, `ldn.csv`,
+   `lbn.csv` (vdB before SAC, so the vdB catalogue's position, type and
+   size win for the vdB objects SAC has)
 2. `manual/ic_addendum.csv`, `messier_addendum.csv`, `caldwell.csv`,
    `misc_addendum.csv`, `minor_planets.csv`, `no-size-nebulae.csv`,
    `exotic.csv`, `sharpless.csv`
+3. `build/ldn-additions.csv`, `build/lbn-additions.csv`: rows with only
+   `Common` and `Other`, last, so that the target each names already has
+   its position from whichever file holds it
 
 For an object already present, a secondary file can only **add** to it:
 `Common` and `Other` names are appended if new, and `Mag`, `Subr`,
@@ -109,8 +126,8 @@ table](#the-catalogue-table)):
 
 | Option | Effect |
 |---|---|
-| `--create-missing` with `--catalogues manual/catalogues.csv` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way. Only a name whose first word is a kept catalogue's name (NGC, IC, LDN, Abell, Arp, SNR, Pal, RCW, ...) gets a record: a UGC or PGC name stays a name, and `M 1-6` (Minkowski's) never becomes Messier |
-| `--fill` with `--prefer` (the table's `Fill_rank` order: NGC, IC, PK, UGC, Pal, Sharpless, RCW, vdB, LDN, Abell, Arp, Caldwell, Barnard, Messier) | Fill empty fields from cross-referenced records, trusting catalogues in that order |
+| `--create-missing` with `--catalogues manual/catalogues.csv` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way. Only a name whose first word is a kept catalogue's name (NGC, IC, LDN, LBN, Abell, Arp, SNR, Pal, RCW, ...) gets a record: a UGC or PGC name stays a name, and `M 1-6` (Minkowski's) never becomes Messier |
+| `--fill` with `--prefer` (the table's `Fill_rank` order: NGC, IC, PK, UGC, Pal, Sharpless, RCW, vdB, LDN, Abell, Arp, Caldwell, Barnard, Messier, LBN) | Fill empty fields from cross-referenced records, trusting catalogues in that order |
 | `--dupe-size` | If only one size is known, copy it to the other. (The scrubber then always swaps sizes where min > max.) |
 | `--to-extra` (`Keep` = Extra: Pal, RCW) | Fold these small catalogues into a virtual catalogue named Extra (vdB was folded in too until it became a catalogue of its own) |
 | `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
@@ -180,7 +197,7 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_a
 | Field | Contents |
 |---|---|
 | Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
-| Catalogue | A kept catalogue of `manual/catalogues.csv`: Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, Abell, Arp, SNR, Extra, Exotic, Minor Planet, Planet |
+| Catalogue | A kept catalogue of `manual/catalogues.csv`: Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, LBN, Abell, Arp, SNR, Extra, Exotic, Minor Planet, Planet |
 | Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
 | RA | Right ascension, decimal hours, J2000 |
 | Dec | Declination, decimal degrees, J2000 |
@@ -300,3 +317,11 @@ The scrubber creates records from `Other` only for kept catalogues
 (`--catalogues`); before, it created one for every name and `--keep`
 dropped most of them again, and a shared UGC or MCG name made two
 records twins.
+
+**v10 (December 2026).** `build.sh` converts, overrides and (SAC)
+link-checks each source before converting the next, so a converter can
+read the earlier stages (astryx #487). Lynds' dark and bright nebulae
+became sources (`process_raw_ldn.py`, `process_raw_lbn.py`, sharing
+`bin/lynds.py`) and LBN a kept catalogue (astryx #487, #489). Their
+additions to existing targets are merged after the manual lists. The CSV
+is unchanged; `format` stays 3.

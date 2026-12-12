@@ -8,6 +8,30 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797055062 (2026-12-12)
+
+15,390 targets (+1,157). Sources: OpenNGC v20231203, SAC 8.1, vdB, Green's
+SNR catalogue, Lynds' Catalogue of Dark Nebulae (VizieR VII/7A, new) and
+of Bright Nebulae (VizieR VII/9, new), SIMBAD names and LBN positions.
+Compared with 1796794040: added 1,157, removed 0, changed 352. Why each
+change: "LDN" and "LBN" in [data-decisions.md](data-decisions.md).
+
+- LDN 127 → 659 targets (astryx #487): 523 clouds added by the opacity
+  and size cut or by name (Toast Nebula LDN 1221, Shark Nebula LDN 1235,
+  Wolf's Cave LDN 1217, IC 1396 North LDN 1121, Rho Ophiuchi Cloud
+  LDN 1688, ...), and nine LDN names added to the Barnard targets they
+  are twins of (B 13, 18, 20, 21, 23, 24, 25, 39, 225). Snake Nebula on
+  B 72, Parrot's Head Nebula on B 87, Kutner's Cloud on B 18, Gulf of
+  Mexico on LDN 935, Wolf's Cave on vdB 152.
+- LBN is a new kept catalogue, 623 targets (astryx #489): 286 nebulae
+  added by the brightness and size cut or by name (Gecko Nebula LBN 437,
+  Baby Eagle Nebula LBN 777), 243 LBN names added to the targets they are
+  twins of, and twin records for the 95 LBN names SAC and OpenNGC already
+  gave.
+- IC 1396A (Elephant's Trunk Nebula, LBN 452) and IC 1396B (LBN 451) are
+  new IC targets; IC 1396 and Sh 2-131 no longer carry the name.
+- No existing target's type, position or size changed.
+
 ## 1796794040 (2026-12-09)
 
 14,233 targets (+0). Sources: OpenNGC v20231203, SAC 8.1.

@@ -76,5 +76,86 @@
             "{constellation_bounds}"
         ],
         "merge": 5
+    },
+    "ldn": {
+        "file": "ldn_VII_7A.tsv",
+        "name": "Lynds, Catalogue of Dark Nebulae (1962), VizieR VII/7A",
+        "version": "VizieR 2013-02-26",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&-out.all&-out.add=_RAJ,_DEJ&-out.max=unlimited",
+        "sha256": "b83046ca10220b0562cd74d0379c97e4629c036168a6a7dd72fcd3fd015be8e3",
+        "convert": [
+            "process_raw_ldn.py",
+            "{ldn}",
+            "{simbad_ldn}",
+            "manual/ldn_names.csv",
+            "{constellation_bounds}",
+            "build/ldn-report.txt",
+            "build/ldn-additions.csv",
+            "build/openngc.csv",
+            "build/openngc_addendum.csv",
+            "build/vdb.csv",
+            "build/sac.csv",
+            "build/green.csv",
+            "manual/ic_addendum.csv",
+            "manual/messier_addendum.csv",
+            "manual/caldwell.csv",
+            "manual/misc_addendum.csv",
+            "manual/no-size-nebulae.csv",
+            "manual/exotic.csv",
+            "manual/sharpless.csv"
+        ],
+        "merge": 6
+    },
+    "simbad_ldn": {
+        "file": "simbad_ldn_names.tsv",
+        "name": "SIMBAD, NAME identifiers of objects with an LDN identifier (TAP query)",
+        "version": "SIMBAD 2026-12-11",
+        "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=SELECT i1.id AS ldn, i2.id AS name, b.otype FROM ident AS i1 JOIN ident AS i2 ON i1.oidref = i2.oidref JOIN basic AS b ON b.oid = i1.oidref WHERE i1.id LIKE 'LDN %' AND i2.id LIKE 'NAME %'",
+        "sha256": "398bca16b9d775c28b38fcb4ec58f9f96b54d92a1041f56035b99ef366fae638"
+    },
+    "lbn": {
+        "file": "lbn_VII_9.tsv",
+        "name": "Lynds, Catalogue of Bright Nebulae (1965), VizieR VII/9",
+        "version": "VizieR 2026-12-06",
+        "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-out.max=unlimited&-out.all&-out.add=_RAJ,_DEJ&-oc.form=d&-source=VII/9/catalog",
+        "sha256": "ee8034772cffa80f94054a2cb3665596239a3a127266a2a24aefe6f4eac2e7fe",
+        "convert": [
+            "process_raw_lbn.py",
+            "{lbn}",
+            "{simbad_lbn_positions}",
+            "{simbad_lbn_names}",
+            "manual/lbn_names.csv",
+            "{constellation_bounds}",
+            "build/lbn-report.txt",
+            "build/lbn-additions.csv",
+            "build/openngc.csv",
+            "build/openngc_addendum.csv",
+            "build/vdb.csv",
+            "build/sac.csv",
+            "build/green.csv",
+            "build/ldn.csv",
+            "manual/ic_addendum.csv",
+            "manual/messier_addendum.csv",
+            "manual/caldwell.csv",
+            "manual/misc_addendum.csv",
+            "manual/no-size-nebulae.csv",
+            "manual/exotic.csv",
+            "manual/sharpless.csv"
+        ],
+        "merge": 7
+    },
+    "simbad_lbn_positions": {
+        "file": "simbad_lbn_positions.tsv",
+        "name": "SIMBAD, positions of objects with an LBN identifier (TAP query)",
+        "version": "SIMBAD 2026-12-12",
+        "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=SELECT i.id AS lbn, b.main_id, b.ra, b.dec, b.otype FROM ident AS i JOIN basic AS b ON b.oid = i.oidref WHERE i.id LIKE 'LBN %'",
+        "sha256": "7516f12eb55f7328781aa242d8551ecc6bad32b6c744a31270a1014d4ab4130b"
+    },
+    "simbad_lbn_names": {
+        "file": "simbad_lbn_names.tsv",
+        "name": "SIMBAD, NAME identifiers of objects with an LBN identifier (TAP query)",
+        "version": "SIMBAD 2026-12-12",
+        "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=SELECT i1.id AS lbn, i2.id AS name, b.otype FROM ident AS i1 JOIN ident AS i2 ON i1.oidref = i2.oidref JOIN basic AS b ON b.oid = i1.oidref WHERE i1.id LIKE 'LBN %' AND i2.id LIKE 'NAME %'",
+        "sha256": "5b73265471dcdf740cfc9886585f5a4fbb48482ac335d57a0af275e66c5335df"
     }
 }
