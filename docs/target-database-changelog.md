@@ -8,6 +8,16 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797483829 (2026-12-17)
+
+15,390 targets (+0). Sources unchanged. Compared with 1797055062: added 0,
+removed 0, changed 4.
+
+- Sh 2-162 is the Bubble Nebula, a twin of NGC 7635: it joins the
+  NGC 7635 group, takes the group's position, magnitude and size
+  (15' x 8' in place of Sharpless's 40'), and its name is added to the
+  Other of NGC 7635, LBN 549 and C 11.
+
 ## 1797055062 (2026-12-12)
 
 15,390 targets (+1,157). Sources: OpenNGC v20231203, SAC 8.1, vdB, Green's
