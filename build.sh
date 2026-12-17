@@ -138,6 +138,7 @@ TARGET_FILE="astryx-targets-${EPOCH}.csv"
 KEEP=$("$PY" bin/catalogues.py option manual/catalogues.csv keep)
 PREFER=$("$PY" bin/catalogues.py option manual/catalogues.csv prefer)
 TO_EXTRA=$("$PY" bin/catalogues.py option manual/catalogues.csv to-extra)
+TWIN_SIZE=$("$PY" bin/catalogues.py option manual/catalogues.csv twin-size)
 "$PY" bin/scrubber.py \
     --in "$OUT/merged.csv" \
     --out "$OUT/$TARGET_FILE" \
@@ -145,6 +146,7 @@ TO_EXTRA=$("$PY" bin/catalogues.py option manual/catalogues.csv to-extra)
     --create-missing \
     --fill \
     --prefer "$PREFER" \
+    --twin-size "$TWIN_SIZE" \
     --dupe-size \
     --to-extra "$TO_EXTRA" \
     --null-sentinels \

@@ -34,7 +34,9 @@
 
 **`--fill`**
 - Fills empty fields via cross-referencing through "Other" field
-- Uses --prefer list to resolve conflicts when both records have values
+- Uses --prefer list to resolve conflicts when both records have values,
+  except Size_max, Size_min and Pos_angle: a value already there is kept
+  unless the record's catalogue is in --twin-size
 - Merges common names from all referenced objects
 - Merges Other fields to maintain complete cross-references
 
@@ -43,6 +45,13 @@
 - If `Size_min` is empty and `Size_max` is 13.8, copies 13.8 to `Size_min`
 - If `Size_max` is empty and `Size_min` is 5.7, copies 5.7 to `Size_max`
 - Only fills empty fields; leaves existing values unchanged
+
+**`--twin-size <catalog_list>`**
+- Comma-separated catalogues whose Size_max, Size_min and Pos_angle a
+  better-ranked twin overwrites; in any other catalogue a twin keeps its
+  own (empty size fields are still filled)
+- `build.sh` takes the list from the catalogue table's `Twin_size`:
+  `"Messier,Caldwell,vdB"`
 
 **`--prefer <catalog_list>`**
 - Comma-separated list of catalogs in accuracy priority order

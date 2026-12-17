@@ -127,7 +127,7 @@ table](#the-catalogue-table)):
 | Option | Effect |
 |---|---|
 | `--create-missing` with `--catalogues manual/catalogues.csv` | Create records for objects named in another record's `Other` field (e.g. `M 31` creates `NGC 224` if absent) and make references two-way. Only a name whose first word is a kept catalogue's name (NGC, IC, LDN, LBN, Abell, Arp, SNR, Pal, RCW, ...) gets a record: a UGC or PGC name stays a name, and `M 1-6` (Minkowski's) never becomes Messier |
-| `--fill` with `--prefer` (the table's `Fill_rank` order: NGC, IC, PK, UGC, Pal, Sharpless, RCW, vdB, LDN, Abell, Arp, Caldwell, Barnard, Messier, LBN) | Fill empty fields from cross-referenced records, trusting catalogues in that order |
+| `--fill` with `--prefer` (the table's `Fill_rank` order: NGC, IC, PK, UGC, Pal, Sharpless, RCW, vdB, LDN, Abell, Arp, Caldwell, Barnard, Messier, LBN) | Fill empty fields from cross-referenced records, trusting catalogues in that order. A size that is there is overwritten only in a catalogue of `--twin-size` (the table's `Twin_size`) |
 | `--dupe-size` | If only one size is known, copy it to the other. (The scrubber then always swaps sizes where min > max.) |
 | `--to-extra` (`Keep` = Extra: Pal, RCW) | Fold these small catalogues into a virtual catalogue named Extra (vdB was folded in too until it became a catalogue of its own) |
 | `--rm-unknown` | Remove records of type OTHER (OpenNGC's unclassified `Other`) |
@@ -180,6 +180,7 @@ build acts on (astryx #477):
 | Keep | `yes`: kept; `no`: dropped by the scrubber; `Extra`: its targets join the Extra catalogue, which takes its prefixes |
 | Fill_rank | When twins fill each other's empty fields, the order they're trusted in (`--prefer`); blank ranks last |
 | Display_rank | Which twin the app's filter shows when several are in the results; blank ranks last |
+| Twin_size | `yes`: its sizes and position angle give way to a better-ranked twin's (`--twin-size`); blank: a twin keeps its own. Ticked for Messier and Caldwell, lists of other catalogues' objects, and vdB, whose sizes are coarse circles. See "Twin sizes" in [data decisions](data-decisions.md) |
 
 `bin/catalogues.py` reads it: `build.sh` takes the scrubber's lists from it,
 `validate.py` recognises its names and prefixes (on top of the catalogues
@@ -325,3 +326,10 @@ became sources (`process_raw_ldn.py`, `process_raw_lbn.py`, sharing
 `bin/lynds.py`) and LBN a kept catalogue (astryx #487, #489). Their
 additions to existing targets are merged after the manual lists. The CSV
 is unchanged; `format` stays 3.
+
+**v11 (December 2026).** Twins keep their own sizes: `--fill` overwrites a
+size or position angle that is there only in the catalogues ticked in the
+catalogue table's new `Twin_size` column (Messier, Caldwell, vdB), passed
+as the scrubber's `--twin-size`. See "Twin sizes" in
+[data-decisions.md](data-decisions.md). The CSV is unchanged; `format`
+stays 3.

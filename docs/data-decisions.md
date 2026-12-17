@@ -317,10 +317,11 @@ imaging target. The other 214 are seen only in radio or X-rays.
   Extra record, a second copy of the remnant. RCW 103 is in SAC and stays
   linked. SS433 (the star in W50) is left out of W50's names.
 - *Twins.* A remnant that is also an NGC, IC, Messier or Sharpless object
-  takes that record's values through `--fill` (SNR is not in `--prefer`),
-  so the Crab is 8′ × 4′ and IC 443 50′ × 40′. M 1, whose own size is
-  empty, takes the last twin's (Green's 7′ × 5′; see "Sizes it would have
-  changed" under vdB). Pieces of a larger remnant (the Veil NGCs, NGC 2736)
+  takes that record's position and other values through `--fill` (SNR is
+  not in `--prefer`), but keeps its own size (see "Twin sizes"): SNR
+  G184.6-05.8 is Green's 7′ × 5′, NGC 1952 (the Crab) OpenNGC's 8′ × 4′.
+  M 1, whose own size is empty, takes the last twin's (Green's 7′ × 5′;
+  see "Sizes it would have changed" under vdB). Pieces of a larger remnant (the Veil NGCs, NGC 2736)
   are not linked to it.
 - The two remnants that were in Exotic (SNR G179.+02.6 and SNR
   G181.1+09.5) are now SNR records; G179.+02.6 is SNR G179.0+02.6.
@@ -435,6 +436,28 @@ meaningful size get a nominal one:
 Minor planets and planets move, so their RA and Dec are 0 and Const is
 empty. The app treats their types (`MPLAN`, `PLNET`) as having no fixed
 position (`APP_CONFIG.NO_FIXED_POSITION_TYPES`) and never uses that 0, 0.
+
+## Twin sizes
+
+Twins share a position, but each keeps the size its own catalogue gives
+(December 2026). Sharpless, Lynds and Green measured the whole region,
+often much larger than the bright part NGC or IC describes: Sh 2-162 is
+40′ where NGC 7635 (the Bubble Nebula) is 15′ × 8′, Sh 2-236 55′ against
+IC 410's 40′ × 30′. Until then `--fill` overwrote a twin's size, like
+its other values, with the better-ranked catalogue's. Now a better-ranked
+twin fills a size or position angle only where it is empty, except in
+the catalogues ticked `Twin_size` in `manual/catalogues.csv`:
+
+- **Messier and Caldwell** are lists of other catalogues' objects, with no
+  sizes of their own; `caldwell.csv`'s are rough (C 59, the Ghost of
+  Jupiter, 21′ where NGC 3242 is 0.6′).
+- **vdB** sizes are circles twice the largest radius of nebulosity (see
+  "vdB"): vdB 36 would be an 820′ circle around Rigel.
+
+The change gave 36 targets back their own size (18 Sharpless, 9 LBN,
+6 SNR and 3 others); three more only changed how 180′ × 60′ is written. The app filters each twin by its
+own size and shows one per object, so a Min Size of 30′ lists the Bubble
+Nebula as Sh 2-162.
 
 ## H II regions in M 101
 

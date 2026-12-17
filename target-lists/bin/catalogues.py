@@ -11,8 +11,12 @@ acts on (astryx #477).
                   preference (the scrubber's --prefer); blank ranks last
     Display_rank  which twin the app's filter shows (TargetFilter); blank
                   ranks last
+    Twin_size     yes: its sizes and position angle give way to a
+                  better-ranked twin's (the scrubber's --twin-size), for a
+                  list of other catalogues' objects (Messier, Caldwell) or
+                  one with coarse sizes (vdB); blank: a twin keeps its own
 
-    catalogues.py option TABLE keep|prefer|to-extra
+    catalogues.py option TABLE keep|prefer|to-extra|twin-size
         Print the scrubber option's comma-separated list.
 
 The build writes the kept catalogues into targets-meta.json (sources.py
@@ -36,6 +40,8 @@ def load(path=TABLE):
     for r in rows:
         if r['Keep'] not in KEEP_VALUES:
             sys.exit(f"{path}: {r['Catalogue']}: Keep is {r['Keep']!r}, not one of {', '.join(KEEP_VALUES)}")
+        if r['Twin_size'] not in ('yes', ''):
+            sys.exit(f"{path}: {r['Catalogue']}: Twin_size is {r['Twin_size']!r}, not yes or empty")
         r['Prefixes'] = r['Prefixes'].split()
         for rank in ('Fill_rank', 'Display_rank'):
             r[rank] = int(r[rank]) if r[rank] else None
@@ -53,6 +59,8 @@ def option(rows, name):
         return ranked(rows, 'Fill_rank')
     if name == 'to-extra':
         return [r['Catalogue'] for r in rows if r['Keep'] == EXTRA]
+    if name == 'twin-size':
+        return [r['Catalogue'] for r in rows if r['Twin_size'] == 'yes']
     sys.exit(f'catalogues.py: unknown option {name!r}')
 
 

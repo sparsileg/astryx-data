@@ -224,8 +224,15 @@ def get_catalogue_priority(catalogue, prefer_list):
         return len(prefer_list)  # Not in list = lowest priority
 
 
-def fill_empty_fields(targets, index, prefer_catalogues=None):
-    """Fill empty fields by cross-referencing via Other field."""
+# A twin keeps its own size: a better-ranked twin fills these only where
+# they are empty, unless the twin's catalogue is one of --twin-size
+SIZE_FIELDS = ('Size_max', 'Size_min', 'Pos_angle')
+
+
+def fill_empty_fields(targets, index, prefer_catalogues=None, twin_size_catalogues=None):
+    """Fill empty fields by cross-referencing via Other field. A size
+    field (SIZE_FIELDS) that has a value is overwritten only in a target
+    whose catalogue is in twin_size_catalogues."""
     filled_count = 0
     overwrite_report = []
 
@@ -233,6 +240,7 @@ def fill_empty_fields(targets, index, prefer_catalogues=None):
     prefer_list = []
     if prefer_catalogues:
         prefer_list = [cat.strip() for cat in prefer_catalogues.split(',')]
+    twin_size = {cat.strip() for cat in (twin_size_catalogues or '').split(',') if cat.strip()}
 
     for target in targets:
         target_object = target.get('Object')
@@ -284,6 +292,9 @@ def fill_empty_fields(targets, index, prefer_catalogues=None):
                 if not target_value:
                     # Target field is empty - always fill
                     should_use = True
+                elif field in SIZE_FIELDS and target_catalogue not in twin_size:
+                    # A twin keeps its own size
+                    should_use = False
                 elif prefer_list and source_catalogue:
                     # Both have values - check priority
                     target_priority = get_catalogue_priority(target_catalogue, prefer_list)
@@ -874,6 +885,9 @@ def main():
                         help='Fill empty fields via cross-referencing')
     parser.add_argument('--prefer', dest='prefer_catalogues',
                         help='Comma-separated list of catalogues in accuracy priority order (e.g., "NGC,IC,Messier")')
+    parser.add_argument('--twin-size', dest='twin_size_catalogues',
+                        help='Comma-separated catalogues whose sizes and position angle --fill overwrites from a '
+                             'better-ranked twin; any other twin keeps its own (e.g., "Messier,Caldwell,vdB")')
     parser.add_argument('--dedupe-from', dest='dedupe_from_catalogues',
                         help='Comma-separated list of catalogues that can be deleted (e.g., "NGC,IC,UGC")')
     parser.add_argument('--dupe-size', action='store_true',
@@ -941,7 +955,7 @@ def main():
         # 2. Fill empty fields (with preference if specified)
         if args.fill:
             log("\nFilling empty fields via cross-referencing...")
-            filled_count = fill_empty_fields(targets, index, args.prefer_catalogues)
+            filled_count = fill_empty_fields(targets, index, args.prefer_catalogues, args.twin_size_catalogues)
             log(f"Modified {filled_count} target-source pairs")
 
         # 2.25. Group the twins while every record is still here

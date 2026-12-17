@@ -8,6 +8,19 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797487321 (2026-12-17)
+
+15,394 targets (+0). Sources unchanged. Compared with 1797486360: added 0,
+removed 0, changed 39.
+
+- Twins keep their own sizes ("Twin sizes" in
+  [data-decisions.md](data-decisions.md)): 36 targets (18 Sharpless, 9 LBN,
+  6 SNR, IC 3115, Abell 33, B 347) take back the size their own catalogue
+  gives, among them Sh 2-162 40′ (was NGC 7635's 15′ × 8′), Sh 2-236 55′,
+  Sh 2-131 170′, Sh 2-86 40′ and SNR G184.6-05.8 7′ × 5′. IC 2118,
+  LBN 959 and vdB 36 keep 180′ × 60′, written `180` in place of `180.0`.
+  Messier, Caldwell and vdB still take a better-ranked twin's size.
+
 ## 1797486360 (2026-12-17)
 
 15,394 targets (+4). Sources unchanged. Compared with 1797483829: added 4,
