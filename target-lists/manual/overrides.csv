@@ -47,3 +47,4 @@ green,SNR G266.2-01.2,Other,,See the Common override for SNR G266.2-01.2.
 green,SNR G315.4-02.3,Other,MSH 14-63,"RCW 86 is left out: the scrubber would make an RCW 86 record, a second copy of this remnant."
 green,SNR G320.4-01.2,Other,MSH 15-52,"RCW 89 is left out: the scrubber would make an RCW 89 record, a second copy of this remnant."
 green,SNR G343.0-06.0,Other,,"RCW 114 is left out: the scrubber would make an RCW 114 record, a second copy of this remnant."
+openngc,NGC 5450,Other,,"OpenNGC gives NGC 5450 the other name NGC 5457S (a label for the south of M 101, not a designation), which --create-missing would make a target of. NGC 5450 is part of the NGC 5447 complex (Hodge et al. 1990); no-size-nebulae.csv makes it a twin of NGC 5447."

@@ -8,6 +8,18 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797486360 (2026-12-17)
+
+15,394 targets (+4). Sources unchanged. Compared with 1797483829: added 4,
+removed 0, changed 0.
+
+- NGC 5447, NGC 5450, NGC 5453 and NGC 5458, H II regions in M 101, added
+  with sizes measured from Hodge et al. 1990 (1.3′, 1.3′, 1.0′, 1.3′);
+  NGC 5450 is a twin of NGC 5447. Why: "H II regions in M 101" in
+  [data-decisions.md](data-decisions.md). NGC 2404 and four stars
+  catalogued as nebulae (IC 3310, NGC 4322, NGC 4327, NGC 6199) are listed
+  there as left out.
+
 ## 1797483829 (2026-12-17)
 
 15,390 targets (+0). Sources unchanged. Compared with 1797055062: added 0,

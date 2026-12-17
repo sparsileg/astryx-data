@@ -410,13 +410,16 @@ elements. Mag is the planet at its brightest.
 
 ## Objects deliberately left out
 
-The build lists these as "not in the database" warnings each time. They
-are expected.
+NGC 1554 and NGC 7088 are in the manual lists, so the build lists them as
+"not in the database" warnings each time. They are expected. The others
+are in no manual list and give no warning.
 
 | Objects | Why |
 |---|---|
 | **NGC 1554** (Struve's Lost Nebula) | A nebula Struve reported next to T Tauri that has not been seen since. OpenNGC types it as a star with no size, so the scrubber removes it. The real nebula there is NGC 1555 (Hind's Variable Nebula), which is in the database. |
 | **NGC 7088** (Baxendell's Nebula) | Baxendell's "unphotographable" nebula near M 2; OpenNGC types it `Other` ("nothing at this position"), so `--rm-unknown` removes it. There is nothing to image. |
+| **IC 3310, NGC 4322, NGC 4327** (near M 100), **NGC 6199** (near M 13) | Single stars that were catalogued as nebulae. OpenNGC types them as stars with no size, so the scrubber removes them; they are not deep-sky targets. |
+| **NGC 2404** | The brightest H II region in NGC 2403. No source gives it a size (SIMBAD has no record of it; checked December 2026), so the scrubber removes it. Add it to `no-size-nebulae.csv` if a measured size turns up. |
 
 ## Point sources and nominal sizes
 
@@ -432,6 +435,21 @@ meaningful size get a nominal one:
 Minor planets and planets move, so their RA and Dec are 0 and Const is
 empty. The app treats their types (`MPLAN`, `PLNET`) as having no fixed
 position (`APP_CONFIG.NO_FIXED_POSITION_TYPES`) and never uses that 0, 0.
+
+## H II regions in M 101
+
+NGC 5447, NGC 5450, NGC 5453 and NGC 5458 are star-forming complexes in
+M 101. SIMBAD types them as H II regions but gives no size, nor do
+OpenNGC and SAC, so the scrubber removed them until December 2026. Their
+sizes in `no-size-nebulae.csv` are the widest span between the member
+H II regions that Hodge et al. (1990, VizieR J/ApJS/73/661) assign to each
+NGC complex: NGC 5447 1.27′ (13 regions), NGC 5453 1.00′ (14) and
+NGC 5458 1.33′ (21), rounded to 0.1′, as circles. A span runs between
+region centres, so it slightly understates the complex: the same measure
+gives NGC 5461 1.15′, where OpenNGC has 1.62′ × 0.98′. Hodge counts
+NGC 5450 within the NGC 5447 complex, so NGC 5450 is a twin of NGC 5447;
+an override clears OpenNGC's other name for it, NGC 5457S, a label for
+part of M 101 that would otherwise become a target.
 
 ## History of fixes
 
