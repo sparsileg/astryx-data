@@ -403,6 +403,34 @@ Haumea, MP 136199 Eris and MP 136472 Makemake. Ceres was already in. The
 app works out their positions from Minor Planet Center orbits, as for the
 other minor planets.
 
+**Large open clusters** (December 2026, astryx #492). Collinder, Melotte
+and Stock aren't kept catalogues: most of their clusters are small and
+already in NGC or IC, and the rest would clutter the list. Nine northern
+clusters too big for any other catalogue, which imagers frame whole, are
+kept as `Extra` by overrides at the `merged` stage: Cr 69 (Lambda Orionis
+Cluster), Cr 70 (Orion's Belt), Cr 350, Cr 399 (Brocchi's Cluster, the
+Coathanger), Cr 464, Mel 20 (Alpha Persei Cluster), Mel 111 (Coma Star
+Cluster), Stock 2 (Muscleman Cluster) and Stock 23 (Pazmino's Cluster).
+The records are SAC's (Cr 399 is OpenNGC's), with SAC's visual sizes;
+the positions are SIMBAD's cluster centres, because SAC rounds to 0.1° or
+less and puts Mel 20 on Mirfak. Kharchenko et al. (2013) radii were
+checked and not used: their core radius is far smaller than what is
+imaged (Cr 69's r1 is 31′ against SAC's 65′). Cr 399 is typed `OPNCL`
+although Gaia shows it is an asterism. Two clusters already in the
+database get the name only: Mel 25 in C 41's `Other` (the Hyades), Tr 37
+in IC 1396's. Left out: Cr 285 (the Ursa Major moving group, 20°+ across),
+Mel 186, Cr 359, Cr 135, Cr 140 (southern or too large to frame) and
+Kemble's Cascade (an asterism with no cluster record).
+
+**Hickson Compact Groups** (December 2026, astryx #492). Nine northern
+groups imagers frame as one target are `Extra` rows, type `GALCL`: HCG 7,
+10, 16, 44, 57 (Copeland's Septet), 61 (The Box), 68, 79 (Seyfert's
+Sextet) and 92 (Stephan's Quintet). HCG 79 and 92 come from OpenNGC's
+addendum with OpenNGC's sizes; overrides put them in `Extra`. The rest are
+in `misc_addendum.csv`, at Hickson's position precessed by VizieR
+(VII/213) with Hickson's angular size as a circle. The group names
+moved from member galaxies (NGC 3745, NGC 6027, NGC 7317) to the groups.
+
 **Planet.** The seven major planets, Mercury to Neptune, in
 `manual/planets.csv` (astryx #464), type `PLNET`. The Object is the
 planet's name, with no Common name. RA and Dec are 0 and Const is empty:

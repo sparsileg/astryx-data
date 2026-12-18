@@ -48,3 +48,31 @@ green,SNR G315.4-02.3,Other,MSH 14-63,"RCW 86 is left out: the scrubber would ma
 green,SNR G320.4-01.2,Other,MSH 15-52,"RCW 89 is left out: the scrubber would make an RCW 89 record, a second copy of this remnant."
 green,SNR G343.0-06.0,Other,,"RCW 114 is left out: the scrubber would make an RCW 114 record, a second copy of this remnant."
 openngc,NGC 5450,Other,,"OpenNGC gives NGC 5450 the other name NGC 5457S (a label for the south of M 101, not a designation), which --create-missing would make a target of. NGC 5450 is part of the NGC 5447 complex (Hodge et al. 1990); no-size-nebulae.csv makes it a twin of NGC 5447."
+merged,Cr 69,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Cr 70,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Cr 350,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Cr 399,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Cr 464,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Mel 20,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Mel 111,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Stock 2,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Stock 23,Catalogue,Extra,"A large open cluster imagers frame whole, kept from a hand list in Extra (astryx #492); the rest of Collinder, Melotte and Stock stays out. See docs/data-decisions.md, ""Large open clusters""."
+merged,Cr 399,Type,OPNCL,"OpenNGC types the Coathanger ASTER, which --rm-unknown removes. Gaia shows it is an asterism, not a physical cluster, but imagers treat it as a cluster (astryx #492)."
+merged,Cr 69,RA,5.58614,"SAC's position is rounded to 0.1° or less, up to 0.45° off; SIMBAD's cluster centre (astryx #492). SAC puts Mel 20 on Mirfak."
+merged,Cr 69,Dec,9.8131,See the RA row.
+merged,Cr 70,RA,5.59167,SIMBAD cluster centre; see Cr 69.
+merged,Cr 70,Dec,-1.1,See the RA row.
+merged,Cr 350,RA,17.80119,SIMBAD cluster centre; see Cr 69.
+merged,Cr 350,Dec,1.525,See the RA row.
+merged,Cr 464,RA,5.21083,SIMBAD cluster centre; see Cr 69.
+merged,Cr 464,Dec,73.9747,See the RA row.
+merged,Mel 20,RA,3.44114,SIMBAD cluster centre; see Cr 69.
+merged,Mel 20,Dec,48.975,See the RA row.
+merged,Mel 111,RA,12.40094,SIMBAD cluster centre; see Cr 69.
+merged,Mel 111,Dec,25.6519,See the RA row.
+merged,Stock 2,RA,2.25706,SIMBAD cluster centre; see Cr 69.
+merged,Stock 2,Dec,59.5219,See the RA row.
+merged,Stock 23,RA,3.27167,SIMBAD cluster centre; see Cr 69.
+merged,Stock 23,Dec,60.3769,See the RA row.
+openngc_addendum,HCG 79,Catalogue,Extra,"Hickson groups are kept in Extra, not as a catalogue (astryx #492)."
+openngc_addendum,HCG 92,Catalogue,Extra,See HCG 79.

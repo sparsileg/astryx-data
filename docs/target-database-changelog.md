@@ -8,6 +8,23 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797557615 (2026-12-18)
+
+15,412 targets (+18). Sources unchanged. Compared with 1797554955: added 18,
+removed 0, changed 6 (astryx #492).
+
+- Nine large northern open clusters, in Extra ("Large open clusters" in
+  [data-decisions.md](data-decisions.md)): Cr 69 (Lambda Orionis Cluster),
+  Cr 70 (Orion's Belt), Cr 350, Cr 399 (Brocchi's Cluster, the
+  Coathanger), Cr 464, Mel 20 (Alpha Persei Cluster), Mel 111 (Coma Star
+  Cluster), Stock 2 (Muscleman Cluster) and Stock 23 (Pazmino's Cluster).
+- Nine northern Hickson Compact Groups, in Extra, type GALCL: HCG 7, 10,
+  16, 44, 57 (Copeland's Septet), 61 (The Box), 68, 79 (Seyfert's Sextet)
+  and 92 (Stephan's Quintet). NGC 3745, NGC 6027 and NGC 7317, members of
+  the named groups, no longer carry the group's name.
+- C 41 (the Hyades) has Mel 25 in Other; IC 1396 and its twin Sh 2-131
+  have Tr 37 and Cr 439.
+
 ## 1797554955 (2026-12-17)
 
 15,394 targets (+0). Sources unchanged. Compared with 1797487321: added 0,
