@@ -8,6 +8,15 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797554955 (2026-12-17)
+
+15,394 targets (+0). Sources unchanged. Compared with 1797487321: added 0,
+removed 0, changed 1.
+
+- NGC 864, a galaxy in Cetus, no longer carries the Double Cluster's common
+  names ("Double Cluster, Perseus Double Cluster, C 14, h Persei"): its row
+  in `misc_addendum.csv` was a mistyped copy of NGC 869's and is removed.
+
 ## 1797487321 (2026-12-17)
 
 15,394 targets (+0). Sources unchanged. Compared with 1797486360: added 0,
