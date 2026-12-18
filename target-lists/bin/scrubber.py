@@ -25,6 +25,9 @@ def log(message):
         log_file.flush()
 
 
+GALACTIC_NAME = re.compile(r'^(PN|SNR) G\d')
+
+
 def normalize_whitespace(value):
     """Normalize whitespace and return None if effectively empty."""
     if value is None:
@@ -42,6 +45,11 @@ def normalize_designator(name):
 
     # First, collapse multiple spaces to single space
     name = re.sub(r'\s+', ' ', name)
+
+    # A Galactic-coordinate name (PN G036.1-57.1, SNR G184.6-05.8) is
+    # written without a space after the G, as SIMBAD writes it (astryx #492)
+    if GALACTIC_NAME.match(name):
+        return name
 
     # Then, insert space between letters and numbers if directly adjacent
     # This changes "NGC1952" to "NGC 1952" but leaves "NGC 1952" unchanged

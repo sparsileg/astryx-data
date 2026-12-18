@@ -26,7 +26,8 @@ that explains it. All intermediate files and logs are in
 | `convert.log` | Row counts and unresolved duplicates from the conversions |
 | `overrides.log` | Every override applied |
 | `ldn-report.txt`, `lbn-report.txt` | What the Lynds converters added, each pairing with a target and each pairing turned down |
-| `ldn-additions.csv`, `lbn-additions.csv` | The Lynds names (and common names) they add to existing targets, merged last |
+| `pn-report.txt` | What the HASH converter added, and the target each planetary it didn't add was matched to |
+| `ldn-additions.csv`, `lbn-additions.csv`, `pn-additions.csv` | The Lynds names (and common names) and PN G names the converters add to existing targets, merged last |
 | `links.log` | Every name `check_sac_links.py` dropped from a SAC record's `Other` |
 | `validate.log` | Validation output for each input file (informational) |
 | `merge.log` | Files merged and duplicate warnings |
@@ -62,7 +63,8 @@ original/lbn_VII_9.tsv ────────┘  converters read    │
 `bin/sources.py check` confirms the files in `original/` match the
 checksums in `original/sources.json`, so an accidental edit can't slip in.
 `process_raw_openngc.py`, `process_raw_vdb.py`, `process_raw_sac.py`,
-`process_raw_green.py`, `process_raw_ldn.py` and `process_raw_lbn.py`, run
+`process_raw_green.py`, `process_raw_ldn.py`, `process_raw_lbn.py` and
+`process_raw_hash.py`, run
 in turn by `sources.py convert` from each
 source's `convert` entry in `sources.json`, convert the source formats to the database's CSV format (names like
 `NGC0224` become `NGC 224`, coordinates become decimal, types are mapped to
@@ -80,7 +82,8 @@ does: they read the earlier stages' CSVs and the manual lists
 (`bin/lynds.py`), write a report (`build/ldn-report.txt`,
 `build/lbn-report.txt`), and write the names they add to existing targets
 to `build/ldn-additions.csv` and `build/lbn-additions.csv` (see "LDN" and
-"LBN" there). `apply_overrides.py` then applies the rows
+"LBN" there). `process_raw_hash.py` does the same for HASH's planetary
+nebulae (`build/pn-report.txt`, `build/pn-additions.csv`; see "PNe" there). `apply_overrides.py` then applies the rows
 of `manual/overrides.csv` for that source. Each source is converted,
 overridden and (SAC) link-checked before the next is converted, so a
 later converter sees what the earlier ones hold. `check_sac_links.py` drops
@@ -97,12 +100,13 @@ of their `merge` numbers in `sources.json`; the first, `openngc.csv`, is
 the primary file. Then the manual lists, in the order `build.sh` gives:
 
 1. `openngc_addendum.csv`, `vdb.csv`, `sac.csv`, `green.csv`, `ldn.csv`,
-   `lbn.csv` (vdB before SAC, so the vdB catalogue's position, type and
+   `lbn.csv`, `hash_pn.csv` (vdB before SAC, so the vdB catalogue's position, type and
    size win for the vdB objects SAC has)
 2. `manual/ic_addendum.csv`, `messier_addendum.csv`, `caldwell.csv`,
    `misc_addendum.csv`, `minor_planets.csv`, `no-size-nebulae.csv`,
    `exotic.csv`, `sharpless.csv`
-3. `build/ldn-additions.csv`, `build/lbn-additions.csv`: rows with only
+3. `build/ldn-additions.csv`, `build/lbn-additions.csv`,
+   `build/pn-additions.csv`: rows with only
    `Common` and `Other`, last, so that the target each names already has
    its position from whichever file holds it
 
@@ -333,3 +337,9 @@ catalogue table's new `Twin_size` column (Messier, Caldwell, vdB), passed
 as the scrubber's `--twin-size`. See "Twin sizes" in
 [data-decisions.md](data-decisions.md). The CSV is unchanged; `format`
 stays 3.
+
+**v12 (December 2026).** HASH's planetary nebulae became a source
+(`process_raw_hash.py`) and PNe a kept catalogue (astryx #492). The
+scrubber keeps a Galactic-coordinate name (`PN G036.1-57.1`,
+`SNR G184.6-05.8`) without a space after the G when it normalizes `Other`.
+The CSV is unchanged; `format` stays 3.

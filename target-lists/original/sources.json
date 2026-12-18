@@ -163,6 +163,28 @@
         "name": "HASH PN database (Hong Kong/AAO/Strasbourg Hα planetary nebula database), self-service export",
         "version": "export 2026-12-17",
         "url": "https://hashpn.space",
-        "sha256": "733a43af1322279869a8835a9871d2afec42a3d6a103ee35bebe42cb13a31ada"
+        "sha256": "733a43af1322279869a8835a9871d2afec42a3d6a103ee35bebe42cb13a31ada",
+        "convert": [
+            "process_raw_hash.py",
+            "{hash_pn}",
+            "{constellation_bounds}",
+            "build/pn-report.txt",
+            "build/pn-additions.csv",
+            "build/openngc.csv",
+            "build/openngc_addendum.csv",
+            "build/vdb.csv",
+            "build/sac.csv",
+            "build/green.csv",
+            "build/ldn.csv",
+            "build/lbn.csv",
+            "manual/ic_addendum.csv",
+            "manual/messier_addendum.csv",
+            "manual/caldwell.csv",
+            "manual/misc_addendum.csv",
+            "manual/no-size-nebulae.csv",
+            "manual/exotic.csv",
+            "manual/sharpless.csv"
+        ],
+        "merge": 8
     }
 }

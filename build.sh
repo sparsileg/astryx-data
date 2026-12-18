@@ -61,13 +61,14 @@ MANUAL=(
     "$TL/manual/exotic.csv"
     "$TL/manual/sharpless.csv"
 )
-# The names the Lynds converters add to targets the database already holds,
-# merged last: the merge fills only Size and Mag from a later file, so a row
-# with only Other must come after the file holding its target's position
-# (astryx #487, #489).
+# The names the Lynds and HASH converters add to targets the database
+# already holds, merged last: the merge fills only Size and Mag from a later
+# file, so a row with only Other must come after the file holding its
+# target's position (astryx #487, #489, #492).
 ADDITIONS=(
     "$OUT/ldn-additions.csv"
     "$OUT/lbn-additions.csv"
+    "$OUT/pn-additions.csv"
 )
 
 step() { printf '\n== %s\n' "$*"; }

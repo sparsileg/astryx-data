@@ -171,7 +171,7 @@ uses for Collinder objects.
 ## Catalogues
 
 **Kept:** Messier, Caldwell, NGC, IC, Sharpless, Barnard, vdB, LDN, LBN,
-Abell, Arp, Exotic, SNR, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
+Abell, Arp, Exotic, SNR, PNe, Minor Planet, Planet and Extra. Everything else (UGC, PGC, ESO, MWSC, ...)
 is used only to cross-fill data and then dropped by `--keep`.
 
 **Extra.** A virtual catalogue for small catalogues that would clutter the
@@ -402,6 +402,46 @@ sizes" below). The dwarf planets bright enough to image, down to Eris
 Haumea, MP 136199 Eris and MP 136472 Makemake. Ceres was already in. The
 app works out their positions from Minor Planet Center orbits, as for the
 other minor planets.
+
+**PNe** (December 2026, astryx #492). Planetary nebulae from the HASH PN
+database (hashpn.space), a self-service export saved as
+`original/hash_pn.csv`. `process_raw_hash.py` reads HASH's True and Likely
+planetaries (Possible ones are left out; several StDr nebulae imagers
+chase are only Likely) and writes `build/pn-report.txt`.
+
+- *Already in the database.* A planetary is one of its targets when its
+  usual name is a target's name (NGC 6543, Abell 39, Sh 2-216) or, failing
+  that, when one centre lies within the other's extent and the largest
+  dimensions are within a factor of 3 (NGC 650-1 is M 76, HaWe 4 is
+  HDW 3). Its PN G name goes in the target's `Other`, the name HASH and
+  SIMBAD use; the PK names already there stay, and no new ones are added.
+  A SAC record of a dropped catalogue (PK) doesn't count, except that a
+  kept catalogue's name in its `Other` does (the scrubber makes Abell 3
+  from PK 131+ 2.1's). Abell 1, Abell 17, Abell 75, Abell 77, IC 1266,
+  NGC 6813 and Sh 2-313 match no True or Likely planetary and have no
+  PN G name.
+- *The cut.* Every other planetary at Dec −30° or north with a major
+  axis of 1′ or more is added: 270 in database 1797558320. Smaller ones
+  are star-like except at long focal lengths; the southern ones wait for
+  their own issue. All are still hidden at the default Min Size of 4′.
+- *The record.* Catalogue PNe, type `PLNNB`, HASH's position and
+  diameters (a circle when HASH gives one), no position angle, no
+  magnitude, `Const` from the IAU boundaries, the PN G name in `Other`.
+  The Object is HASH's usual name (`PuWe 1`, `StDr 56`), with `PN` in
+  front when its first word is another catalogue's prefix, since the app
+  files a designation under its first word: Minkowski's `PN M 1-41`
+  (not Messier), Sharpless' 1953 `PN Sh 1-89`, Ou's `PN Ou 7` (Ou is
+  Extra's prefix, for Ou 4). A planetary HASH names only by its PN G name
+  is `PN G136.6+61.9`. The catalogue table's PNe row lists every prefix
+  of the added names, from the report.
+- *Why PNe and not PN.* The scrubber makes a record for each name in
+  `Other` whose first word is a kept catalogue's name. A catalogue named
+  PN would make a twin of every planetary from its PN G name.
+- *Galactic-coordinate names.* The scrubber inserts a space between a
+  letter and a digit in `Other` (`NGC1952` to `NGC 1952`); it now leaves
+  `PN G` and `SNR G` names as SIMBAD writes them.
+- Sh 2-80 (= LBN 127) has `M 1-67` in `Other`. HASH doesn't list it: it
+  is a Wolf-Rayet ring, not a planetary.
 
 **Large open clusters** (December 2026, astryx #492). Collinder, Melotte
 and Stock aren't kept catalogues: most of their clusters are small and

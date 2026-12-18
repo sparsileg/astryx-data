@@ -8,6 +8,22 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797558320 (2026-12-18)
+
+15,682 targets (+270). New source: the HASH PN database
+(`original/hash_pn.csv`). Compared with 1797557615: added 270, removed 0,
+changed 246 (astryx #492).
+
+- A new catalogue, PNe: the 270 True and Likely planetary nebulae in HASH
+  at Dec −30° or north, 1′ or larger, that the database didn't have
+  ("PNe" in [data-decisions.md](data-decisions.md)). Each has HASH's
+  position and size and its PN G name; names another catalogue's prefix
+  would claim have `PN` in front (`PN M 1-41`, `PN Ou 7`).
+- 242 planetaries already in the database gained their PN G name in
+  Other; Abell 33's `PNG 238.0+34.8` is now written `PN G238.0+34.8`.
+  HDW 3 also has HaWe 4, HASH's name for it.
+- Sh 2-80 and its twin LBN 127 have M 1-67 in Other.
+
 ## 1797557615 (2026-12-18)
 
 15,412 targets (+18). Sources unchanged. Compared with 1797554955: added 18,
