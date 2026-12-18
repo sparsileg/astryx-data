@@ -157,5 +157,12 @@
         "version": "SIMBAD 2026-12-12",
         "url": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=SELECT i1.id AS lbn, i2.id AS name, b.otype FROM ident AS i1 JOIN ident AS i2 ON i1.oidref = i2.oidref JOIN basic AS b ON b.oid = i1.oidref WHERE i1.id LIKE 'LBN %' AND i2.id LIKE 'NAME %'",
         "sha256": "5b73265471dcdf740cfc9886585f5a4fbb48482ac335d57a0af275e66c5335df"
+    },
+    "hash_pn": {
+        "file": "hash_pn.csv",
+        "name": "HASH PN database (Hong Kong/AAO/Strasbourg Hα planetary nebula database), self-service export",
+        "version": "export 2026-12-17",
+        "url": "https://hashpn.space",
+        "sha256": "733a43af1322279869a8835a9871d2afec42a3d6a103ee35bebe42cb13a31ada"
     }
 }

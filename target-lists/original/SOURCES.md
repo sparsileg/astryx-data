@@ -18,6 +18,7 @@ downloads. `build.sh` checks them against the SHA-256 checksums in
 | `lbn_VII_9.tsv` | Lynds, Catalogue of Bright Nebulae (1965), VizieR VII/9, TSV with VizieR's J2000 positions | VizieR 2026-12-06 | Downloaded 2026-12-06 for the Ced/LBN trial |
 | `simbad_lbn_positions.tsv` | SIMBAD TAP query: the position and type of each object with an LBN identifier | SIMBAD 2026-12-12 | The ADQL query is in `sources.json` |
 | `simbad_lbn_names.tsv` | SIMBAD TAP query: the `NAME` identifiers of objects with an LBN identifier | SIMBAD 2026-12-12 | The ADQL query is in `sources.json`. Checks `../manual/lbn_names.csv` |
+| `hash_pn.csv` | HASH PN database (<https://hashpn.space>), self-service export, saved unchanged from `HashSelf_ezpbxlbpjf.csv` | Export 2026-12-17 | 4,003 rows, 3,996 objects (a few have two diameter measurements). Columns: `idPNMain`, `PNG`, `Name`, `PNstat` (T true, L likely, P possible), J2000 position, `Glon`, `Glat`, `Catalogue` (the diameter's reference), `MajDiam`, `MinDiam` and their errors in arcseconds, `PAdiam`, `EPA`. For the planetary-nebula catalogue (astryx #492) |
 | `SAC_DeepSky_Ver81_Fence.TXT` | Saguaro Astronomy Club Deep Sky Database | 8.1, dated 2010-03-22 | Pipe-delimited ("fence") export. Documentation: `../../docs/Sacdoc.txt`. No download URL recorded |
 
 OpenNGC releases: <https://github.com/mattiaverga/OpenNGC/releases>.
