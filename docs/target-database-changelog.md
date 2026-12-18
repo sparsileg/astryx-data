@@ -19,7 +19,8 @@ changed 246 (astryx #492).
   ("PNe" in [data-decisions.md](data-decisions.md)). Each has HASH's
   position and size and its PN G name; names another catalogue's prefix
   would claim have `PN` in front (`PN M 1-41`, `PN Ou 7`).
-- 242 planetaries already in the database gained their PN G name in
+- 209 planetaries already in the database (244 records, with their
+  twins) gained their PN G name in
   Other; Abell 33's `PNG 238.0+34.8` is now written `PN G238.0+34.8`.
   HDW 3 also has HaWe 4, HASH's name for it.
 - Sh 2-80 and its twin LBN 127 have M 1-67 in Other.
