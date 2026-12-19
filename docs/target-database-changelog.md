@@ -8,6 +8,14 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1797702593 (2026-12-19)
+
+15,682 targets (+0). Sources unchanged. Compared with 1797558320: added 0,
+removed 0, changed 2 (astryx #511).
+
+- Sh 2-173 and its twin LBN 593 have the common name Phantom of the Opera
+  Nebula.
+
 ## 1797558320 (2026-12-18)
 
 15,682 targets (+270). New source: the HASH PN database
