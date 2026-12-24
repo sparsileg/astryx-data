@@ -1,0 +1,117 @@
+# Names proposed or doubted, read by build_report.py. Both pages of a "good" name were fetched on 2026-12-24 and have the name and the nebula on them.
+# row | name | good, weak or suspect | source 1 | source 2 | notes
+NGC 1491|Fossil Footprint Nebula|good|W:NGC_1491|C:fossil-footprint-nebula-ngc-1491|
+Sh 2-206|Fossil Footprint Nebula|good|W:NGC_1491|C:fossil-footprint-nebula-ngc-1491|NGC 1491 is its bright part; the rows aren't linked
+NGC 1579|Northern Trifid Nebula|good|D:ngc1579|C:northern-trifid-nebula-ngc-1579|NASA and ESA write Trifid of the North
+Sh 2-222|Northern Trifid Nebula|good|D:ngc1579|G:sharpless-catalog.php|Same nebula as NGC 1579; the rows aren't linked
+NGC 1788|Cosmic Bat Nebula|good|W:NGC_1788|D:ngc1788|Also used for LDN 43
+NGC 1931|Fly Nebula|good|W:NGC_1931|G:nebulae-all.php|Sh 2-237, the same nebula, has the name already
+NGC 1999|Cosmic Keyhole|good|W:NGC_1999|D:ngc1999|Not the Keyhole of the Carina Nebula
+NGC 2170|Angel Nebula|good|C:angel-nebula-ngc-2170|D:ngc2170|Often covers the whole group around it. Also used for a galactic cirrus in Draco (MW 2)
+NGC 2467|Skull and Crossbones Nebula|good|https://www.eso.org/public/news/eso1834/|C:skull-and-crossbones-nebula-ngc-2467|
+Sh 2-311|Skull and Crossbones Nebula|good|C:skull-and-crossbones-nebula-ngc-2467|G:sharpless-catalog.php|Same nebula as NGC 2467; the rows aren't linked
+NGC 3199|Banana Nebula|good|W:NGC_3199|https://manuel-astro.ch/?p=35825|
+NGC 3324|Gabriela Mistral Nebula|good|https://www.eso.org/public/news/eso1207/|https://www.astronomy.com/science/a-pocket-of-star-formation/|Usually covers IC 2599 (Gum 31) too
+IC 2599|Gabriela Mistral Nebula|good|W:NGC_3324|G:nebulae-all.php|The nebula around the cluster NGC 3324
+NGC 3576|Statue of Liberty Nebula|good|https://apod.nasa.gov/apod/ap160928.html|C:statue-of-liberty-nebula-ngc-3576|
+NGC 6164|Dragon's Egg|good|https://apod.nasa.gov/apod/ap240424.html|W:NGC_6164|With NGC 6165, the other lobe, where it would fit too
+NGC 6188|Fighting Dragons of Ara|good|https://www.skyatnightmagazine.com/news/ngc-6188-the-fighting-dragons-of-ara|https://www.livescience.com/space/astronomy/fighting-dragons-light-up-little-known-constellation-in-the-southern-sky-space-photo-of-the-week|
+NGC 7129|Cosmic Rosebud|good|W:NGC_7129|C:rosebud-nebula-ngc-7129|Also just Rosebud Nebula
+NGC 7538|Northern Lagoon Nebula|good|W:NGC_7538|G:sharpless-catalog.php|
+Sh 2-158|Northern Lagoon Nebula|good|W:NGC_7538|G:sharpless-catalog.php|Same nebula as NGC 7538; the rows aren't linked
+NGC 2035|Dragon's Head Nebula|good|W:NGC_2035|C:dragons-head-nebula-ngc-2035|In the Large Magellanic Cloud
+NGC 2032|Seagull Nebula|good|W:NGC_2032|G:nebulae-all.php|In the Large Magellanic Cloud. The usual Seagull is IC 2177
+NGC 1763|Bean Nebula|good|W:NGC_1763|https://en.wikipedia.org/wiki/N11_(emission_nebula)|Two articles of the same encyclopedia: independent only in part
+NGC 2014|Cosmic Reef|good|https://science.nasa.gov/asset/hubble/cosmic-reef/|W:NGC_2014|The pair NGC 2014 and NGC 2020; the name of a Hubble picture
+NGC 2020|Cosmic Reef|good|https://science.nasa.gov/asset/hubble/cosmic-reef/|W:NGC_2014|The pair NGC 2014 and NGC 2020
+IC 4592|Blue Horsehead Nebula|good|D:ic4592|C:blue-horsehead-nebula-ic-4592|
+NGC 6995|Bat Nebula|good|https://apod.nasa.gov/apod/ap251028.html|https://en.wikipedia.org/wiki/User:DannyCaes/AstronomicalNomenclature|Others put the name on IC 1340 beside it
+IC 1340|Bat Nebula|good|C:bat-nebula-ic-1340|G:nebulae-all.php|NASA puts the name on NGC 6995 beside it
+IC 63|Ghost of Cassiopeia|good|https://esahubble.org/images/heic1818a/|W:IC_63|Also just Ghost Nebula, a name better known for Sh 2-136
+Sh 2-68|Flaming Skull Nebula|good|https://www.planetary.org/space-images/sh2-68-the-flaming-skull|C:flaming-skull-nebula-sh-2-68|
+Sh 2-106|Celestial Snow Angel|good|W:Sh_2-106|G:sharpless-catalog.php|
+Sh 2-114|Flying Dragon Nebula|good|W:Sh_2-114|https://waid-observatory.com/sh2-114-2021-09-08.html|Wikipedia's Sharpless table puts it on Sh 2-113, 37' away; its own article says Sh 2-114
+Sh 2-119|Clamshell Nebula|good|D:sh2-119|https://flic.kr/photos/kirks_astrophotos/52449251585|
+Sh 2-157|Lobster Claw Nebula|good|D:sh2-157|G:sharpless-catalog.php|
+Sh 2-170|Little Rosette Nebula|good|D:sh2-170|C:little-rosette-nebula-sh2-170|
+Sh 2-174|Valentine Rose Nebula|good|D:sh2-174|C:valentine-rose-nebula|
+Sh 2-188|Shrimp Nebula|good|C:shrimp-nebula-sh2-188|G:sharpless-catalog.php|Also called Dolphin Nebula, which is Sh 2-308 for most
+Sh 2-200|Bear Claw Nebula|good|https://www.astronomy.com/picture-of-the-day/photo/bear-territory/|https://www.aapod2.com/blog/the-bear-claw-nebula|
+Sh 2-126|Great Lacerta Nebula|good|https://apod.nasa.gov/apod/ap250910.html|W:Sh_2-126|
+Sh 2-294|Octopus Nebula|good|W:Sh_2-294|D:sh2-294|
+Sh 2-27|Cobold Nebula|good|W:Sh_2-27|https://simg.de/nebulae3/oph-01.html|Also Zeta Ophiuchi Nebula
+Sh 2-34|Forgotten Nebula|good|W:Sh_2-34|https://app.telescope.live/en/gallery/3716/sh2-34-the-forgotten-nebula|
+Sh 2-232|Pumpkin Nebula|good|C:pumpkin-nebula-sh2-232|https://hallingskies.blogspot.com/2020/02/the-pumpkin-patch-in-auriga.html|
+Sh 2-264|Angelfish Nebula|good|W:Sh_2-264|G:sharpless-catalog.php|Also Lambda Orionis Ring
+Sh 2-245|Fishhook Nebula|good|W:Eridanus_Loop|G:sharpless-catalog.php|
+Sh 2-263|Raspberry Nebula|good|C:raspberry-nebula-sh2-263-and-vdb-38|https://irida-observatory.org/CCD/VdB38/VdB38.html|The pair Sh 2-263 (red) and vdB 38 (blue core)
+vdB 38|Raspberry Nebula|good|C:raspberry-nebula-sh2-263-and-vdb-38|https://irida-observatory.org/CCD/VdB38/VdB38.html|The pair Sh 2-263 (red) and vdB 38 (blue core)
+Sh 2-3|Green Ring Nebula|good|https://science.nasa.gov/photojournal/in-the-blackest-night-a-green-ring-nebula/|W:RCW_120|From Spitzer's infrared picture; in visible light it is red
+Sh 2-279|Running Man Nebula|good|W:Sh_2-279|G:nebulae-all.php|NGC 1977, a part of it, has the name already
+NGC 1973|Running Man Nebula|good|W:NGC_1973|C:running-man-nebula-ngc-1977|The trio NGC 1973, 1975 and 1977
+NGC 1975|Running Man Nebula|good|W:NGC_1975|C:running-man-nebula-ngc-1977|The trio NGC 1973, 1975 and 1977
+Sh 2-292|Seagull Nebula|good|https://www.eso.org/public/news/eso1306/|W:Seagull_Nebula|The head of the Seagull
+Sh 2-273|Fox Fur Nebula|good|C:fox-fur-nebula|W:Fox_Fur_Nebula|A part of it
+Sh 2-212|Tribble Nebula|good|W:Sh_2-212|G:sharpless-catalog.php|With Sh 2-211, the Tribble Nebulae
+NGC 1624|Tribble Nebula|good|W:NGC_1624|G:sharpless-catalog.php|Same nebula as Sh 2-212; the rows aren't linked
+Sh 2-211|Tribble Nebula|good|W:Sh_2-212|G:sharpless-catalog.php|With Sh 2-212, the Tribble Nebulae
+NGC 2175|Monkey Head Nebula|good|D:ngc2175|C:monkey-head-nebula|NGC 2174 and Sh 2-252 have the name already
+IC 5068|Forsaken Nebula|good|https://www.astronomy.com/picture-of-the-day/photo/the-forsaken/|https://esky.glyphweb.com/nebulae/forsaken.html|
+vdB 141|Ghost Nebula|good|D:vdb141|G:van-den-bergh-catalog.php|Sh 2-136, the same nebula, has the name already
+vdB 142|Elephant's Trunk Nebula|good|G:van-den-bergh-catalog.php|https://en.wikipedia.org/wiki/Elephant's_Trunk_Nebula|IC 1396A, the globule, has the name already
+vdB 20|Electra Nebula|good|G:van-den-bergh-catalog.php|https://en.wikipedia.org/wiki/Electra_(star)|
+M 78|Casper the Friendly Ghost Nebula|good|W:Messier_78|https://www.aapod2.com/blog/messier-78-casper-the-friendly-ghost|
+LBN 777|Vulture Head Nebula|good|D:lbn777|https://www.go-astronomy.com/lbn.php?LBN=777|arXiv:1707.07925 uses it as well
+LDN 43|Cosmic Bat Nebula|good|https://apod.nasa.gov/apod/ap221031.html|C:cosmic-bat-nebula-ldn-43|Also used for NGC 1788
+LDN 1251|Rotten Fish Nebula|good|https://apod.nasa.gov/apod/ap250710.html|https://astrodoc.ca/ldn-1251/|
+LDN 1355|Helping Hand Nebula|good|https://apod.nasa.gov/apod/ap241108.html|https://www.aapod2.com/blog/ldn1355-the-helping-hand|With LDN 1357 and LDN 1358
+B 142|E Nebula|good|W:E_Nebula|C:e-nebula-barnard-142-143|With B 143
+B 143|E Nebula|good|W:E_Nebula|C:e-nebula-barnard-142-143|With B 142
+B 144|Fish on the Platter Nebula|good|G:barnard-catalog.php|https://esky.glyphweb.com/nebulae/fishonaplatter.html|Some sources put it on B 143
+B 59|Pipe Nebula|good|https://www.eso.org/public/news/eso1233/|W:Pipe_Nebula|The mouthpiece
+B 78|Pipe Nebula|good|https://www.eso.org/public/news/eso1233/|W:Pipe_Nebula|The bowl
+B 77|Pipe Nebula|good|https://apod.nasa.gov/apod/ap121123.html|G:barnard-catalog.php|
+B 86|Ink Spot Nebula|good|https://www.astronomy.com/observing/ink-spot|G:barnard-catalog.php|
+NGC 1360|Robin's Egg Nebula|good|D:ngc1360|C:robins-egg-nebula-ngc-1360|
+NGC 6751|Glowing Eye Nebula|good|D:ngc6751|C:glowing-eye-nebula-ngc-6751|
+NGC 6781|Snowglobe Nebula|good|W:NGC_6781|C:snowglobe-nebula-ngc-6781|The database has Snowball Nebula
+NGC 6572|Emerald Nebula|good|W:NGC_6572|C:emerald-nebula-ngc-6572|
+NGC 246|Pac-Man Nebula|good|W:NGC_246|C:skull-nebula-ngc-246|NGC 281 is better known by this name
+NGC 7026|Cheeseburger Nebula|good|D:ngc7026|C:cheeseburger-nebula-ngc-7026|
+NGC 7027|Jewel Bug Nebula|good|W:NGC_7027|C:jewel-bug-nebula|
+MWP 1|Methuselah Nebula|good|D:mwp1|C:methuselah-nebula-mwp-1|
+Kn 61|Soccer Ball Nebula|good|W:Kronberger_61|C:soccer-ball-nebula-kronberger-61|
+JnEr 1|Headphone Nebula|good|W:Jones-Emberson_1|D:jner1|
+PN Sh 1-89|Moth Nebula|good|D:sh1-89|https://www.imagingdeepspace.com/sh1-89-moth-nebula-cygnus.html|
+SNR G320.4-01.2|Hand of God|good|https://science.nasa.gov/photojournal/high-energy-x-ray-view-of-hand-of-god|https://svs.gsfc.nasa.gov/30505|Both pages are NASA's. An X-ray picture of the pulsar's nebula inside the remnant
+SNR G005.4-01.2|Duck|good|https://arxiv.org/abs/astro-ph/0206034|https://arxiv.org/abs/astro-ph/0512128|Radio astronomers' name for the remnant with its pulsar
+NGC 3247|Whirling Dervish Nebula|weak|W:RCW_49||A gallery page with the name turned up in search but no longer opens
+IC 1284|Twiddlebug Nebula|weak|W:Sh_2-37||Many AstroBin titles use it (seen in search results only)
+Sh 2-205|Peanut Nebula|weak|https://waid-observatory.com/sh2-205-2018-10-13-HOO.html||AstroBin titles use it (seen in search results only)
+NGC 6559|Chinese Dragon Nebula|good|https://noirlab.edu/public/images/gemini0509b|C:chinese-dragon-nebula-ngc-6559|
+NGC 6188|Firebird Nebula|weak|W:NGC_6188||
+Sh 2-123|Flea Nebula|weak|https://waid-observatory.com/sh2-123-2020-09-08.html||
+Sh 2-123|Tick Nebula|weak|G:sharpless-catalog.php||
+NGC 2371|Peanut Nebula|weak|D:ngc2371||Wikipedia has Double Bubble Nebula
+NGC 4361|Lawn Sprinkler Nebula|weak|W:NGC_4361||
+NGC 2022|Kissing Crescents Nebula|weak|W:NGC_2022||The same page has Collarbone Nebula
+NGC 2440|Insect Nebula|weak|D:ngc2440||Wikipedia has Albino Butterfly Nebula
+NGC 7048|Peek-a-Boo Nebula|weak|W:NGC_7048||
+Abell 78|Wedding Ring|weak|W:Abell_78||
+Sh 2-91|Little Veil Nebula|weak|W:Sh_2-91||Said of the whole remnant G65.3+5.7
+Sh 2-1|Pi Scorpii Nebula|good|D:sh2-1|W:Sh_2-1|
+LDN 1152|Dark Scorpion Nebula|weak|D:ldn1152||The group LDN 1147 to 1158
+B 228|Dark Wolf Nebula|weak|https://www.esa.int/ESA_Multimedia/Images/2020/06/Lupus_cloud_complex_viewed_by_Herschel_and_Planck|G:barnard-catalog.php|Two sources, but ESO gives the name to another cloud, in Gum 55 in Scorpius (https://www.eso.org/public/news/eso2416/)
+B 92|Black Hole Nebula|weak|G:barnard-catalog.php||
+B 138|Black Lizard Nebula|weak|G:barnard-catalog.php||
+IC 1805|Running Dog Nebula|weak|W:IC_1805||
+NGC 5882|Ghost of Uranus|weak|C:ngc-5882-the-ghost-of-uranus||
+vdB 52|Lump Star|weak|G:van-den-bergh-catalog.php||NGC 2023
+IC 434|Flame Nebula|suspect|W:NGC_2024||The Flame is NGC 2024 (Sh 2-277); IC 434 is the glow behind the Horsehead
+IC 2177|Eagle Nebula|suspect|https://www.eso.org/public/news/eso1306/||The Eagle is M 16. ESO, Wikipedia and others call IC 2177 only the Seagull
+M 76|Apple Core Nebula|suspect|W:Dumbbell_Nebula||The Apple Core is M 27
+C 63|Sunflower Nebula|suspect|W:Helix_Nebula||The Helix's page doesn't have it; SIMBAD gives Sunflower Nebula to NGC 6543, the Cat's Eye
+M 8|Dragon Nebula|suspect|W:Lagoon_Nebula||The Lagoon's page doesn't have it; others use it for a dark part, B 296
+C 34|Cygnus Loop|suspect|W:Cygnus_Loop||The whole remnant (Sh 2-103, SNR G074.0-08.5), of which NGC 6960 is one arc
+NGC 6445|Crescent Nebula|suspect|W:NGC_6445||The Crescent is NGC 6888; this page doesn't have the name
+IC 1318|Gamma Cygnni Nebula|suspect|D:ic1318||Misspelled: Gamma Cygni Nebula. Next to it 'gam Cyg' is the star's name
