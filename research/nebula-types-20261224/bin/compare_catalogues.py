@@ -17,8 +17,10 @@ Rows joined by the database's Group column are one nebula. For each nebula:
   HASH       planetary nebulae (T true, L likely, P possible)
   Green      supernova remnants
 
-MATCHING. First by designation. Then by position AND size: centres no farther
-apart than SEP_FRAC of the larger radius, and radii within a factor RATIO.
+MATCHING. First by designation; an LBN row also has the name Lynds gives it
+(DG 174, S 249), and any row the PN G name SIMBAD gives it. Then by position
+AND size: centres no farther apart than SEP_FRAC of the larger radius or
+SEP_MIN, whichever is more, and radii within a factor RATIO.
 An object of another size at the same place is only noted ("inside" /
 "contains") and never decides. Magakian gives no sizes: position alone
 counts only within max(1', a quarter of the nebula's radius), at most 3', and
@@ -42,8 +44,10 @@ REPO = os.path.dirname(os.path.dirname(OUT))
 ORIG = os.path.join(REPO, 'target-lists', 'original')
 CED = os.path.join(REPO, 'research', 'ced-lbn-20261206', 'raw', 'ced_VII_231.tsv')
 WISE = os.path.join(OUT, 'raw', 'wise_J_ApJS_212_1_wisecat.tsv.gz')
+SIMBAD = os.path.join(OUT, 'raw', 'simbad_sesame.tsv')
 
 SEP_FRAC = 0.5
+SEP_MIN = 1.5
 RATIO = 3.0
 MAGA_MAX_SIZE = 30.0
 NEBULA = ('BRTNB', 'REFNB', 'CL+NB')
@@ -201,6 +205,23 @@ def load_green():
     return out
 
 
+def load_simbad():
+    with open(SIMBAD, encoding='utf-8') as f:
+        return {r['Object']: r for r in
+                csv.DictReader((x for x in f if not x.startswith('#')), delimiter='\t')}
+
+
+def load_lbn():
+    """Lynds 1965: {LBN name: (colour index, the other name as a designation)}.
+    Colour 1 is brightest on the blue plate, 4 on the red."""
+    out = {}
+    for r in vizier(os.path.join(ORIG, 'lbn_VII_9.tsv')):
+        n = re.sub(r'\s+', ' ', r['Name'])
+        n = re.sub(r'^S (\d+)$', r'Sh 2-\1', n)
+        out['LBN ' + r['Seq']] = (r['Color'], n if re.match(r'^(DG|IC|NGC|Sh)', n) else '')
+    return out
+
+
 # --- matching ----------------------------------------------------------------------
 
 def match(neb, cat, sizeless=False):
@@ -228,7 +249,7 @@ def match(neb, cat, sizeless=False):
                     continue
             else:
                 big, small = max(r, e['r']), min(r, e['r'])
-                if s <= SEP_FRAC * big and small and big / small <= RATIO:
+                if s <= max(SEP_FRAC * big, SEP_MIN) and small and big / small <= RATIO:
                     kind = 'pos'
                 elif s <= big:
                     kind = 'contains' if r >= e['r'] else 'inside'
@@ -292,12 +313,19 @@ def load_nebulae(path, types):
     for r in rows:
         groups.setdefault(r['Group'] or r['Object'], []).append(r)
     out = []
+    lbn, simbad = load_lbn(), load_simbad()
     for g, rs in groups.items():
         if not any(r['Type'] in types for r in rs):
             continue
         ns = set().union(*(names(r) for r in rs))
+        lynds = [lbn[r['Object']] for r in rs if r['Object'] in lbn]
+        ns.update(n for _, n in lynds if n.startswith('DG'))
+        sim = [simbad[r['Object']] for r in rs if r['Object'] in simbad]
+        ns.update(i for x in sim for i in x['Identifiers'].split('; ') if i.startswith('PN G'))
         out.append(dict(
             key=g, rows=rs, names=ns,
+            colour=''.join(sorted({c for c, _ in lynds if c})),
+            simbad=', '.join('%s=%s' % (x['Object'], x['Otype']) for x in sim if x['Otype']),
             types=sorted({r['Type'] for r in rs}),
             common=sorted({c.strip() for r in rs for c in r['Common'].split(',') if c.strip()}),
             members=[dict(ra=float(r['RA']) * 15, dec=float(r['Dec']),
@@ -329,12 +357,12 @@ def main():
     with open(os.path.join(OUT, 'catalogue-comparison.csv'), 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
         w.writerow(['Nebula', 'Designations', 'Common', 'Type_now', 'Size_max', 'Catalogues_say',
-                    'Because', 'WISE', 'Magakian', 'vdB', 'Cederblad', 'HASH', 'Green', 'WR'])
+                    'Because', 'WISE', 'Magakian', 'vdB', 'Cederblad', 'HASH', 'Green', 'WR', 'Lynds_colour', 'SIMBAD'])
         for n, h, v, why in res:
             w.writerow([n['key'], ', '.join(r['Object'] for r in n['rows']), ', '.join(n['common']),
                         '/'.join(n['types']), '%g' % n['size'], v, '; '.join(why),
                         show(h['wise']), show(h['maga']), show(h['vdb']), show(h['ced']),
-                        show(h['hash']), show(h['green']), n['wr']])
+                        show(h['hash']), show(h['green']), n['wr'], n['colour'], n['simbad']])
     c = collections.Counter(('/'.join(n['types']), v) for n, h, v, why in res)
     print(len(res), 'nebulae')
     for k in sorted(c):
