@@ -19,14 +19,16 @@ Source-file checks and database metadata for build.sh.
         first item is a script in bin/; "{key}" stands for that source's
         file in original/; other paths are relative to target-lists/.
 
-    sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv TARGETS.csv VERSION
+    sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv manual/target-notes.md TARGETS.csv VERSION
         Print targets-meta.json for TARGETS.csv to stdout. The app reads
         format, filename, version and count; catalogues lists the kept
         catalogues in the app's display order, with their designation
         prefixes and counts; renames maps each target's former names to
         its name in TARGETS.csv, so the app finds data saved under an old
-        one (astryx #477); sources is for people. Exit 1 if a rename's new
-        name is not a target, or its old name still is.
+        one (astryx #477); notes holds the imaging notes by designation
+        (astryx #530, target_notes.py); sources is for people. Exit 1 if a
+        rename's new name is not a target, or its old name still is, or a
+        note doesn't fit.
 
 Uses only the Python standard library.
 """
@@ -41,6 +43,7 @@ from collections import Counter
 from datetime import datetime, timezone
 
 import catalogues as catalogue_table
+import target_notes
 
 
 SOURCES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'original', 'sources.json')
@@ -120,12 +123,13 @@ def load_renames(path, objects):
     return None if problems else renames
 
 
-def meta(sources_path, table_path, renames_path, targets_path, version):
+def meta(sources_path, table_path, renames_path, notes_path, targets_path, version):
     with open(targets_path, newline='', encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
     catalogues = Counter(r['Catalogue'] for r in rows)
     renames = load_renames(renames_path, {r['Object'] for r in rows})
-    if renames is None:
+    notes = target_notes.load(notes_path, rows)
+    if renames is None or notes is None:
         return 1
     out = {
         'format': FORMAT,
@@ -135,9 +139,10 @@ def meta(sources_path, table_path, renames_path, targets_path, version):
         'generated': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC'),
         'catalogues': catalogue_table.for_app(catalogue_table.load(table_path), catalogues),
         'renames': renames,
+        'notes': notes,
         'sources': {k: s['version'] for k, s in load_sources(sources_path).items()},
     }
-    print(json.dumps(out, indent=4))
+    print(json.dumps(out, indent=4, ensure_ascii=False))
     return 0
 
 
@@ -149,7 +154,7 @@ def main():
         return 0
     if len(sys.argv) == 4 and sys.argv[1] == 'convert':
         return convert(sys.argv[2], sys.argv[3])
-    if len(sys.argv) == 7 and sys.argv[1] == 'meta':
+    if len(sys.argv) == 8 and sys.argv[1] == 'meta':
         return meta(*sys.argv[2:])
     print(__doc__, file=sys.stderr)
     return 2

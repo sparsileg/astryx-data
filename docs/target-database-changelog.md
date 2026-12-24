@@ -8,6 +8,14 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798132078 (2026-12-24)
+
+15,681 targets (0). Sources unchanged. Compared with 1798130832: added 0,
+removed 0, changed 0 (astryx #530).
+
+The first imaging notes, on 71 objects, in `targets-meta.json` ("v14" in
+[Creating-Target-Database.md](Creating-Target-Database.md)).
+
 ## 1798130832 (2026-12-24)
 
 15,681 targets (−1). Sources unchanged. Compared with 1797702593: added 0,

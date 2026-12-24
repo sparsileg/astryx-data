@@ -13,6 +13,7 @@ purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
 | Add a size to an object that has none | `no-size-nebulae.csv` |
 | **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
 | Settle or change a nebula's type (emission, reflection, planetary, ...) | `nebula_types.csv`, with the source |
+| Write or change an imaging note | `target-notes.md`, with the source |
 | Add a supernova remnant from Green's catalogue | `snr_optical.csv` (its G name and why) |
 | Give a Lynds dark or bright nebula a common name (it is then added whatever its size) | `ldn_names.csv`, `lbn_names.csv` (with SIMBAD's `NAME` identifier if it has one) |
 | Add a catalogue, keep or drop one, or change which twin is trusted or shown first | `catalogues.csv` (see [The catalogue table](../../docs/Creating-Target-Database.md#the-catalogue-table)) |
@@ -23,7 +24,7 @@ are filled only where empty. Type, RA, Dec and Const are taken from the
 first file that has the object, normally OpenNGC. That's why changing a
 value needs `overrides.csv`.
 
-## Row format (all files except overrides.csv, catalogues.csv, renames.csv, snr_optical.csv, nebula_types.csv and the Lynds names files)
+## Row format (all files except overrides.csv, catalogues.csv, renames.csv, snr_optical.csv, nebula_types.csv, target-notes.md and the Lynds names files)
 
 ```
 Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
@@ -83,4 +84,5 @@ source release made unnecessary gets noticed.
 | `minor_planets.csv` | Bright asteroids and the dwarf planets down to Eris (catalogue Minor Planet); positions are 0 because they move |
 | `planets.csv` | The major planets, Mercury to Neptune (catalogue Planet, type PLNET); positions are 0 because they move |
 | `nebula_types.csv` | The type of every nebula with published evidence: `Objects,Type,Status,Reason,Source`. It wins over every source, and the build checks it ("Nebula types" in [data-decisions.md](../../docs/data-decisions.md)) |
+| `target-notes.md` | The imaging notes shown in Target Details as Astryx's note (astryx #530), one section per object, with what belongs in one at the top. The build checks them (`bin/target_notes.py`, which describes the format) |
 | `overrides.csv` | Corrections that replace source values |

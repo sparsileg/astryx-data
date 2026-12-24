@@ -230,7 +230,9 @@ the app reads; `catalogues`, the kept catalogues of the catalogue table in
 display order, each with its `name`, designation `prefixes`, display `rank`
 and `count`; `renames`, each former target name with the name it has now
 (from `manual/renames.csv`), so the app finds data saved under the old
-one; and `generated` and `sources` (source versions) for people. `format`
+one; `notes`, the imaging notes by designation (from
+`manual/target-notes.md`; a paragraph a line, a list item starting `- `);
+and `generated` and `sources` (source versions) for people. `format`
 (set in `bin/sources.py`) is
 raised only when the CSV changes in a way older apps can't read; they then
 ignore the new database instead of breaking. A file without it is format 1.
@@ -358,3 +360,8 @@ The CSV is unchanged; `format` stays 3.
 `manual/nebula_types.csv`, applied after the merge and checked after the
 scrub by `bin/nebula_types.py` (astryx #526). The CSV is unchanged;
 `format` stays 3.
+
+**v14 (December 2026).** Imaging notes (astryx #530):
+`manual/target-notes.md`, checked by `bin/target_notes.py` against the
+scrubbed database, goes into `targets-meta.json` as `notes`. The CSV is
+unchanged; `format` stays 3, and an older app ignores the notes.

@@ -167,6 +167,7 @@ echo "   $COUNT records -> build/$TARGET_FILE"
 "$PY" bin/nebula_types.py check manual/nebula_types.csv "$OUT/$TARGET_FILE" "$OUT/nebula-types-report.txt" \
     2> >(tee "$OUT/nebula_types-check.log" >&2)
 echo "   (listed in build/nebula-types-report.txt)"
+"$PY" bin/target_notes.py check manual/target-notes.md "$OUT/$TARGET_FILE"
 
 step "4. Compare with current database"
 PREV_ARGS=()
@@ -199,7 +200,7 @@ fi
 step "5. Install into src/data/"
 mkdir -p "$DATA"
 cp "$OUT/$TARGET_FILE" "$DATA/"
-"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv "$OUT/$TARGET_FILE" "$EPOCH" > "$OUT/targets-meta.json"
+"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv manual/target-notes.md "$OUT/$TARGET_FILE" "$EPOCH" > "$OUT/targets-meta.json"
 cp "$OUT/targets-meta.json" "$DATA/targets-meta.json"
 for old in "$DATA"/astryx-targets-*.csv; do
     [[ "$(basename "$old")" == "$TARGET_FILE" ]] || { rm -- "$old"; echo "   removed $(basename "$old")"; }
