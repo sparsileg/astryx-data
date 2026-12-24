@@ -12,6 +12,7 @@ purpose, is in [docs/data-decisions.md](../../docs/data-decisions.md).
 | Add a common name or other designation to an existing object | `misc_addendum.csv` (or `ic_addendum.csv` for IC objects) |
 | Add a size to an object that has none | `no-size-nebulae.csv` |
 | **Change** a value OpenNGC or SAC already has (type, coordinates, a wrong size), rename or delete a record | `overrides.csv` |
+| Settle or change a nebula's type (emission, reflection, planetary, ...) | `nebula_types.csv`, with the source |
 | Add a supernova remnant from Green's catalogue | `snr_optical.csv` (its G name and why) |
 | Give a Lynds dark or bright nebula a common name (it is then added whatever its size) | `ldn_names.csv`, `lbn_names.csv` (with SIMBAD's `NAME` identifier if it has one) |
 | Add a catalogue, keep or drop one, or change which twin is trusted or shown first | `catalogues.csv` (see [The catalogue table](../../docs/Creating-Target-Database.md#the-catalogue-table)) |
@@ -22,7 +23,7 @@ are filled only where empty. Type, RA, Dec and Const are taken from the
 first file that has the object, normally OpenNGC. That's why changing a
 value needs `overrides.csv`.
 
-## Row format (all files except overrides.csv, catalogues.csv, renames.csv, snr_optical.csv and the Lynds names files)
+## Row format (all files except overrides.csv, catalogues.csv, renames.csv, snr_optical.csv, nebula_types.csv and the Lynds names files)
 
 ```
 Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
@@ -52,7 +53,7 @@ openngc,NGC 6994,Type,OPNCL,"Why, specifically"
 
 - **Stage**: where to apply it. A converted source's key in
   `original/sources.json` (`openngc`, `openngc_addendum`, `sac`, `vdb`,
-  `green`, `ldn`, `lbn`) changes that source before the merge; `merged`
+  `green`, `ldn`, `lbn`, `hash_pn`) changes that source before the merge; `merged`
   changes the merged data before the scrubber. For a value that comes from OpenNGC,
   use `openngc`.
 - **Object**: the name as it appears at that stage (look in
@@ -81,4 +82,5 @@ source release made unnecessary gets noticed.
 | `snr_optical.csv` | The supernova remnants from Green's catalogue that become targets (catalogue SNR): those Green's detailed listing says are seen optically, with its note |
 | `minor_planets.csv` | Bright asteroids and the dwarf planets down to Eris (catalogue Minor Planet); positions are 0 because they move |
 | `planets.csv` | The major planets, Mercury to Neptune (catalogue Planet, type PLNET); positions are 0 because they move |
+| `nebula_types.csv` | The type of every nebula with published evidence: `Objects,Type,Status,Reason,Source`. It wins over every source, and the build checks it ("Nebula types" in [data-decisions.md](../../docs/data-decisions.md)) |
 | `overrides.csv` | Corrections that replace source values |

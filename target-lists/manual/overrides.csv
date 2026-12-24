@@ -76,3 +76,10 @@ merged,Stock 23,RA,3.27167,SIMBAD cluster centre; see Cr 69.
 merged,Stock 23,Dec,60.3769,See the RA row.
 openngc_addendum,HCG 79,Catalogue,Extra,"Hickson groups are kept in Extra, not as a catalogue (astryx #492)."
 openngc_addendum,HCG 92,Catalogue,Extra,See HCG 79.
+openngc,IC 1318,Common,,OpenNGC describes the star Gamma Cygni (gam Cyg); IC 1318 is the nebula around it (astryx #526)
+openngc,IC 1318,Mag,,"2.23 is Gamma Cygni's magnitude, not the nebula's (astryx #526)"
+merged,Sh 2-191,Other,,"Lynds calls LBN 663 S 191, but it lies 25' east of Sh 2-191, the galaxy Maffei 1 (astryx #526)"
+hash_pn,MWP 1,Common,Methuselah Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
+hash_pn,Kn 61,Common,Soccer Ball Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
+hash_pn,JnEr 1,Common,Headphone Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
+hash_pn,PN Sh 1-89,Common,Moth Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)

@@ -8,6 +8,43 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798130832 (2026-12-24)
+
+15,681 targets (−1). Sources unchanged. Compared with 1797702593: added 0,
+removed 1, changed 277 (astryx #526).
+
+Every nebula's type was checked against the specialist catalogues and
+papers ("Nebula types" in [data-decisions.md](data-decisions.md)). 117
+targets, 66 objects, have a new type:
+
+- *Emission to reflection* (32): C 4 (NGC 7023, the Iris), C 68 (NGC 6729),
+  IC 420, 423, 424, 426, 430, 447 (IC 2169), 448, 2087, 2144, 2631, 4591,
+  4601, 4603, 4604, 4605, 4690 (NGC 6589), 4954, 4955 and 5134, LBN 472,
+  770, 788, 814 and 879, NGC 1432 (Maia), 1435 (Merope), 2183 and 2185,
+  Sh 2-222 and 2-238.
+- *Emission to planetary* (16): Sh 2-6, 2-42, 2-52, 2-71, 2-78, 2-95, 2-116,
+  2-123, 2-176, 2-188, 2-189, 2-200, 2-215, 2-216, 2-274 and 2-290.
+- *Reflection to emission* (8): IC 2177 (Sh 2-296, the Seagull), NGC 3503,
+  Sh 2-185 (vdB 5), Sh 2-249, vdB 88, 90, 93 and 94.
+- *Planetary to emission* (3): Abell 35, Abell 77 and NGC 6813.
+- *Emission to supernova remnant* (2): Sh 2-94 and 2-221.
+- *Emission to galaxy* (2): Sh 2-191 (Maffei 1) and 2-197 (Maffei 2).
+- *Others*: HDW 3, remnant to planetary; Sh 2-223, remnant to emission;
+  IC 1318, star to emission.
+
+Also:
+
+- Eleven Sharpless regions became twins of the same object in another
+  catalogue ("False cross-references" in data-decisions.md). Sh 2-249 and
+  IC 444 are no longer one object.
+- Common names added to about 85 nebulae, and wrong ones removed or moved:
+  "Eagle" from IC 2177, "Sunflower" from the Helix, "Dragon" from M 8,
+  "Crescent" from NGC 6445, "Cygnus Loop" from NGC 6960, "Apple Core" from
+  M 76.
+- IC 1318 has magnitude 14.9 (SAC's), not Gamma Cygni's 2.23.
+- Removed: LBN 663, wrongly tied to Maffei 1 and otherwise below the LBN
+  catalogue's cut.
+
 ## 1797702593 (2026-12-19)
 
 15,682 targets (+0). Sources unchanged. Compared with 1797558320: added 0,

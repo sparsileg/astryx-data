@@ -1,0 +1,202 @@
+# Individual type lookups
+
+Written by `bin/build_report.py` from `bin/lookups.txt`. Quoted words were found in the
+abstract or the full text of the source on 2026-12-24. A catalogue is named by what it
+says about the nebula; references are at the end.
+
+## Type should change
+
+- **C 4, NGC 7023, vdB 139, LBN 487** (Iris Nebula): BRTNB → **REFNB**. Settled. Magakian, vdB and Cederblad's observed spectrum (continuous) all say reflection. [1211.7252v3](https://arxiv.org/abs/1211.7252v3): "NGC 7023 reflection nebula". CED: C.
+- **C 68, NGC 6729** (R CrA Nebula): BRTNB → **REFNB**. Mixed. Reflection nebula of R CrA (Magakian CN); its observed spectrum also has emission. [0911.3653v1](https://arxiv.org/abs/0911.3653v1): "associated reflection nebula NGC 6729". CED: C+E.
+- **IC 420, vdB 44, LBN 963**: BRTNB → **REFNB**. Settled. vdB 44: Magakian and vdB agree, Lynds' colour is blue.
+- **IC 423, LBN 913**: BRTNB → **REFNB**. Settled. Magakian C, Lynds' colour is blue.
+- **IC 424, LBN 914**: BRTNB → **REFNB**. Settled. Magakian C, Lynds' colour is blue.
+- **IC 426, LBN 921**: BRTNB → **REFNB**. Settled. Magakian C, Lynds' colour is blue.
+- **IC 430**: BRTNB → **REFNB**. Settled. Magakian C; spectra show the light of V883 Ori reflected. [astro-ph/9305012v1](https://arxiv.org/abs/astro-ph/9305012v1): "spectra of the reflection nebulosity illuminated by two heavily embedded IRAS sources".
+- **IC 444, Sh 2-249, vdB 75, LBN 840, LBN 841**: REFNB → **BRTNB**. Settled. Two nebulae in one group: Sh 2-249 (80', LBN 841) is an H II region, WISE class K; IC 444 = vdB 75 = LBN 840 (8') is a reflection nebula inside it and stays REFNB. The link between them should go. WISE: G189.009+04.018 (S249), G188.539+03.666.
+- **IC 447, IC 2169, LBN 903** (Dreyer's Nebula): BRTNB → **REFNB**. Mixed. Papers call it a reflection nebula and its observed spectrum is continuous; Magakian says C+E. [2204.00444](https://arxiv.org/abs/2204.00444): "The reflection nebula IC 447". CED: C.
+- **IC 448, vdB 81, LBN 930**: BRTNB → **REFNB**. Settled. vdB 81: Magakian, vdB and the observed spectrum agree. CED: C.
+- **IC 2087, LBN 813**: BRTNB → **REFNB**. Settled. Paper, Magakian and observed spectrum agree. [0810.1298](https://arxiv.org/abs/0810.1298): "IC 2087 is a small, bright reflection nebula". CED: C.
+- **IC 2177, Sh 2-296, RCW 1, LBN 1027, LBN 1033** (Eagle Nebula, Seagull Nebula): REFNB → **BRTNB**. Settled. Sh 2-296 and the whole Seagull are an H II region (WISE class K, observed emission spectrum); the reflection part is vdB 93, a small part. [web page](https://www.eso.org/public/news/eso1306/): "an example of what astronomers refer to as an HII region". CED: E.
+- **IC 2631**: BRTNB → **REFNB**. Settled. Magakian C and ESO agree. [web page](https://www.eso.org/public/news/eso1605/): "reflection nebula".
+- **IC 4591, LBN 1096**: BRTNB → **REFNB**. Settled. Magakian C, Lynds' colour is blue.
+- **IC 4601**: BRTNB → **REFNB**. Settled. vdB 102 and 103: Magakian, vdB and observed spectrum agree. CED: C.
+- **IC 4603, vdB 105, LBN 1109** (Rho Ophiuchi Complex): BRTNB → **REFNB**. Settled. vdB 105: Magakian, vdB and observed spectrum agree. CED: C.
+- **IC 4604, vdB 106, LBN 1112** (Rho Ophiuchi Nebula, rho Oph Nebula): BRTNB → **REFNB**. Settled. vdB 106: Magakian, vdB and observed spectrum agree. CED: C.
+- **IC 4605, vdB 108, LBN 1110**: BRTNB → **REFNB**. Settled. vdB 108: Magakian, vdB and observed spectrum agree. CED: C.
+- **IC 4690, NGC 6589, vdB 118, LBN 46**: BRTNB → **REFNB**. Mixed. NGC 6589 = vdB 118: vdB says reflection, Magakian C+E, Lynds' colour is blue. Its neighbour NGC 6590 (vdB 119), the same kind, is REFNB already.
+- **IC 4954, LBN 153**: BRTNB → **REFNB**. Mixed. Papers call the pair reflection nebulae; Magakian C+E; Lynds' colour is blue. [0708.1854v2](https://arxiv.org/abs/0708.1854v2): "reflection nebulae IC4954 and IC4955".
+- **IC 4955**: BRTNB → **REFNB**. Mixed. As IC 4954, the other nebula of the pair. [0708.1854v2](https://arxiv.org/abs/0708.1854v2): "reflection nebulae IC4954 and IC4955".
+- **IC 5134**: BRTNB → **REFNB**. Settled. A part of NGC 7129, at the position of vdB 146. [0907.4252v1](https://arxiv.org/abs/0907.4252v1): "reflection nebula NGC 7129".
+- **NGC 1432, vdB 21, LBN 772** (Maia Nebula): BRTNB → **REFNB**. Settled. vdB 21, the Maia Nebula in the Pleiades: Magakian and vdB agree, Lynds' colour is blue.
+- **NGC 1435, vdB 22** (Merope Nebula, Tempel's Nebula): BRTNB → **REFNB**. Settled. vdB 22, the Merope Nebula: Magakian, vdB and Cederblad's observed spectrum agree. CED: C.
+- **LBN 770**: BRTNB → **REFNB**. Settled. The nebulosity of the whole Pleiades (vdB 20 to 23, Lynds' colour blue).
+- **LBN 472**: BRTNB → **REFNB**. Settled. Lynds names it DG 174, which Magakian classes C; colour blue.
+- **LBN 788**: BRTNB → **REFNB**. Settled. Magakian CN (DG Tau) and observed spectrum continuous. CED: C.
+- **LBN 814**: BRTNB → **REFNB**. Settled. Magakian C (star HD 28149), Lynds' colour is blue.
+- **LBN 879**: BRTNB → **REFNB**. Mixed. The nebula of FU Ori (Magakian CN); observed spectrum has both. CED: C+E.
+- **NGC 2183, LBN 996**: BRTNB → **REFNB**. Settled. Magakian CN and observed spectrum continuous. CED: C.
+- **NGC 2185, vdB 73, LBN 997**: BRTNB → **REFNB**. Settled. vdB 73: Magakian, vdB and observed spectrum agree. CED: C.
+- **Sh 2-222**: BRTNB → **REFNB**. Settled. NGC 1579, the Northern Trifid: polarization and spectrum show a reflection nebula that Sharpless took for an H II region. [0809.2276](https://arxiv.org/abs/0809.2276): "[mis]identified as the H II region S222". CED: C.
+- **Sh 2-238**: BRTNB → **REFNB**. Settled. NGC 1555, Hind's Variable Nebula, which is REFNB already; Magakian names it Sh 238.
+- **NGC 3503**: REFNB → **BRTNB**. Mixed. A blister H II region in radio studies; Magakian C+E. [1111.3943v1](https://arxiv.org/abs/1111.3943v1): "HII region NGC 3503".
+- **Sh 2-185, vdB 5, LBN 625** (Gamma Cassiopeiae Nebula): REFNB → **BRTNB**. Mixed. The 2-degree nebula of Gamma Cas (vdB 5) is an H II region; IC 59 and IC 63 inside it are the reflecting parts. [2101.06312](https://arxiv.org/abs/2101.06312): "Sh 2-185 is an H II region".
+- **IC 63, LBN 623**: BRTNB → **REFNB**. Conflicting, mixed. Papers call it a reflection nebula, like its twin IC 59 (REFNB); but its bright rim shines in H-alpha and pictures show it mostly red. The owner may prefer to keep it. [2401.06941v1](https://arxiv.org/abs/2401.06941v1): "reflection nebulae IC 59 and IC 63". [2304.13669v1](https://arxiv.org/abs/2304.13669v1): "nearby reflection nebula IC 63". CED: E.
+- **Sh 2-297, vdB 94, LBN 1039**: BRTNB/REFNB → **BRTNB**. Mixed. One nebula with two types: Sh 2-297 is BRTNB, its twin vdB 94 REFNB. H II region in WISE; Magakian C+E though Cederblad saw a continuous spectrum. WISE: G225.470-02.587 (S297).
+- **vdB 88**: REFNB → **BRTNB**. Mixed. Same nebula as Sh 2-293 (BRTNB; the rows aren't linked): H II region in WISE, Magakian C+E. WISE: G224.149-02.913 (S293).
+- **vdB 90**: REFNB → **BRTNB**. Mixed. Same nebula as Sh 2-295 (BRTNB; the rows aren't linked): H II region in WISE, Magakian C+E. WISE: G224.405-02.740 (S295).
+- **vdB 93**: REFNB → **BRTNB**. Mixed. Same nebula as Sh 2-292 (BRTNB; the rows aren't linked): H II region in WISE, Magakian C+E. WISE: G223.765-01.861 (S292).
+- **IC 2144**: BRTNB → **REFNB**. Settled. Keck spectra show the light of MWC 778 reflected; the authors warn it can be mistaken for an H II region. [0809.4252](https://arxiv.org/abs/0809.4252): "It is in fact a complex reflection nebulosity".
+- **Sh 2-191, LBN 663** (Maffei 1): BRTNB → **GALXY**. Settled. The galaxy Maffei 1. LBN 663 is Lynds' own 'S 191' but lies 25' east; LBN 659 is at Maffei 1's place. Check that link. [astro-ph/0301414v1](https://arxiv.org/abs/astro-ph/0301414v1): "elliptical galaxy Maffei 1". SIMBAD: GiG.
+- **Sh 2-197**: BRTNB → **GALXY**. Settled. The galaxy Maffei 2, which has SIMBAD's identifier SH 2-197. SIMBAD: GiG. NED: Maffei 2: G.
+- **Sh 2-6** (Bug Nebula): BRTNB → **PLNNB**. Settled. NGC 6302, the Bug Nebula, which is PLNNB already. Sharpless' position is 16' off. HASH: PN G349.5+01.0 NGC 6302 (True). SIMBAD: PN.
+- **Abell 21, Sh 2-274** (Medusa Nebula): BRTNB/PLNNB → **PLNNB**. Settled. The Medusa, Abell 21, already PLNNB under that name. HASH: PN G205.1+14.2 Abell 21 (True).
+- **Abell 31, Sh 2-290**: BRTNB/PLNNB → **PLNNB**. Settled. Abell 31, already PLNNB under that name. HASH: PN G219.1+31.2 Abell 31 (True).
+- **Abell 35, Sh 2-313**: BRTNB/PLNNB → **BRTNB**. Conflicting. One nebula with two types. HASH leaves Abell 35 out, and the paper says the star ionizes gas it is passing through; others still call it a planetary (SIMBAD). [1210.7614](https://arxiv.org/abs/1210.7614): "the star, ionizes the ambient interstellar matter, mimicking a planetary nebula". HASH: not listed as True, Likely or Possible.
+- **Sh 2-42, LBN 56**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G013.3+01.1 Sh 2-42 (True). SIMBAD: PN.
+- **Sh 2-52**: BRTNB → **PLNNB**. Conflicting. SIMBAD identifies it with Abell 65, a true planetary in HASH, already in the database; but Sharpless' position is 17' off. SIMBAD: PN, PN A66 65. HASH: PN G017.3-21.9 Abell 65 (True).
+- **Sh 2-71, LBN 103**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G035.9-01.1 Sh 2-71 (True). SIMBAD: PN.
+- **Sh 2-78**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G046.8+03.8 Sh 2-78 (True). SIMBAD: PN.
+- **Sh 2-95**: BRTNB → **PLNNB**. Settled. NGC 6842, which is PLNNB already. HASH: PN G065.9+00.5 NGC 6842 (True). SIMBAD: PN.
+- **Sh 2-116, Abell 71**: BRTNB → **PLNNB**. Settled. Abell 71, a true planetary. HASH: PN G084.9+04.4 Abell 71 (True). SIMBAD: PN.
+- **Sh 2-123, LBN 414**: BRTNB → **PLNNB**. Settled. HASH: a true planetary (SIMBAD still says H II region). HASH: PN G091.0-06.3 Sh2-123 (True).
+- **Sh 2-176, LBN 597**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G120.2-05.3 Sh 2-176 (True). SIMBAD: PN.
+- **Sh 2-188, LBN 633**: BRTNB → **PLNNB**. Settled. The Shrimp, a true planetary. HASH: PN G128.0-04.1 Sh 2-188 (True). SIMBAD: PN.
+- **Sh 2-189**: BRTNB → **PLNNB**. Settled. Abell 3, which is PLNNB already. HASH: PN G131.5+02.6 Abell 3 (True). SIMBAD: PN.
+- **Sh 2-200, LBN 674**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G138.1+04.1 Sh 2-200 (True). SIMBAD: PN.
+- **Sh 2-215**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G158.3-05.6a Sh 2-215 (True).
+- **Sh 2-216, LBN 744**: BRTNB → **PLNNB**. Settled. HASH: a true planetary. HASH: PN G158.6+00.7 Sh 2-216 (True). SIMBAD: PN.
+- **Sh 2-221, LBN 754**: BRTNB → **SNREM**. Settled. The supernova remnant HB9, in the database as SNR G160.9+02.6. Matched on position and size; no paper seen that names S 221. GREEN: G160.9+2.6 (HB9), centres 20' apart, 120' against 140' x 120'.
+- **Sh 2-94, LBN 148**: BRTNB → **SNREM**. Settled. A filament of the remnant G65.3+5.7, like Sh 2-91, which is SNREM already. [astro-ph/0409692](https://arxiv.org/abs/astro-ph/0409692): "S91 and S94 filaments were dense".
+- **HDW 3**: SNREM → **PLNNB**. Settled. HDW 3 = HaWe 4 is a true planetary; typed as a supernova remnant now, and not in Green. HASH: PN G149.4-09.2 HaWe 4 (True).
+- **Sh 2-223, LBN 768**: SNREM → **BRTNB**. Settled. OA 184: once listed as a remnant, dropped from Green's catalogue in 2009 as an H II region. [1810.07584v1](https://arxiv.org/abs/1810.07584v1): "OA 184, an H II region". [1207.6892](https://arxiv.org/abs/1207.6892): "have been identified as HII regions".
+- **Abell 77**: PLNNB → **BRTNB**. Settled. Abell 77 is the compact H II region Sh 2-128, which is BRTNB already; HASH leaves it out. WISE: G097.515+03.173, G097.528+03.184 (S128). SIMBAD: HII.
+- **NGC 6813**: PLNNB → **BRTNB**. Conflicting. HASH doesn't have it as a planetary; WISE has a candidate H II region exactly there. No paper with a spectrum found. HASH: not listed as True, Likely or Possible. SIMBAD: ISM. WISE: G062.577+02.389, class C (candidate H II region with radio emission) 0.2' away.
+- **IC 1318, Sh 2-108, LBN 234** (Butterfly Nebula, Butterfly Nebula (Single Star)): Stars → **BRTNB**. Settled. IC 1318 = Sh 2-108, the Gamma Cygni Nebula, typed as a star. H II region in WISE. Not one of the 990: found while checking names. WISE: G078.147+01.820 (S108).
+
+## No change, evidence found
+
+- **C 31, IC 405, vdB 34, LBN 795** (Flaming Star Nebula): stays BRTNB. Mixed. vdB 34 stays BRTNB: H II region in WISE and an observed emission spectrum, with reflection as well. [astro-ph/0409291v1](https://arxiv.org/abs/astro-ph/0409291v1): "emission/reflection nebula IC 405". CED: E.
+- **IC 466**: stays BRTNB. Mixed. Same nebula as Sh 2-288, an H II region; Magakian C+E. WISE: G218.737+01.850 (S288).
+- **IC 1284, Sh 2-37, RCW 153**: stays BRTNB. Mixed. H II region with a reflection component (Magakian C+E, for NGC 6590 beside it). WISE: G011.662-01.692.
+- **IC 1287, vdB 124, LBN 76**: stays REFNB. Settled. vdB 124, observed spectrum continuous. The WISE region and the radio remnant G21.0-0.4 found by position lie behind it by chance. CED: C.
+- **IC 1871, Sh 2-201, LBN 675**: stays BRTNB. Settled. Sh 2-201 is a compact H II region; Magakian's object 1' away is the young star LW Cas. WISE: G138.494+01.634 (S201). [astro-ph/0311110](https://arxiv.org/abs/astro-ph/0311110): "radio continuum observations of S 201 star forming region".
+- **IC 2172, NGC 2282, vdB 85**: stays BRTNB. Mixed. NGC 2282 = vdB 85: papers treat it as an H II region with H-alpha, vdB and Magakian as reflection. [1806.00005v1](https://arxiv.org/abs/1806.00005v1): "Galactic H II regions, namely NGC~2282".
+- **IC 2599**: stays BRTNB. Mixed. The H II region of NGC 3324; Magakian C+E. [2504.17842v1](https://arxiv.org/abs/2504.17842v1): "nearby HII region NGC 3324".
+- **IC 2872**: stays BRTNB. Settled. Part of the Running Chicken H II region; Magakian's entry by position is one faint cloud in it. [web page](https://www.eso.org/public/images/potw2450a/): "IC 2872".
+- **IC 4700, NGC 6590, NGC 6595, vdB 119, LBN 43**: stays REFNB. Mixed. NGC 6590 = vdB 119: vdB says reflection, Magakian C+E.
+- **NGC 2316**: stays BRTNB. Mixed. A young cluster in an H II region; Magakian CN (cometary). [2312.17699](https://arxiv.org/abs/2312.17699): "located in an H ii region".
+- **NGC 2317**: stays BRTNB. Mixed. Same place as NGC 2316. [2312.17699](https://arxiv.org/abs/2312.17699): "located in an H ii region".
+- **NGC 1579, LBN 766**: stays CL+NB. Settled. Reflection nebula with a young cluster; CL+NB says nothing about the kind of nebula and can stay. [0809.2276](https://arxiv.org/abs/0809.2276): "reflection nebula".
+- **NGC 3576**: stays BRTNB. Settled. Giant H II region; Magakian's object found by position is a small cometary nebula near it. [astro-ph/9903092v1](https://arxiv.org/abs/astro-ph/9903092v1): "optically visible, luminous HII regions".
+- **NGC 3324**: stays CL+NB. Mixed. Cluster in an H II region; Magakian C+E. [2504.17842v1](https://arxiv.org/abs/2504.17842v1): "nearby HII region NGC 3324".
+- **NGC 6726**: stays REFNB. Mixed. Magakian C+E, observed spectrum continuous. CED: C.
+- **NGC 6727**: stays REFNB. Mixed. As NGC 6726, the other half of the pair.
+- **NGC 6820, Sh 2-86, LBN 135**: stays BRTNB. Settled. H II region Sh 2-86; Magakian's CN nebula is a small object in it. WISE: G059.557-00.186 (S86).
+- **Sh 2-9, LBN 1101**: stays BRTNB. Mixed. H II region around sigma Sco by Sharpless, reflection too by Magakian (C+E). vdB 104, the same star's nebula with another size, stays REFNB.
+- **Sh 2-82, LBN 129** (Little Cocoon Nebula): stays BRTNB. Mixed. H II region with a blue reflection rim. [1605.01467v1](https://arxiv.org/abs/1605.01467v1): "HII region Sh2-82".
+- **IC 59, LBN 620** (Gamma Cassiopeiae Nebula): stays REFNB. Mixed. Papers call it a reflection nebula though its observed spectrum has emission lines. [2401.06941v1](https://arxiv.org/abs/2401.06941v1): "reflection nebulae IC 59 and IC 63". CED: E.
+- **Sh 2-241, LBN 824**: stays BRTNB. Mixed. H II region; Magakian C+E. WISE: G180.872+04.112 (S241).
+- **Sh 2-263, LBN 866**: stays BRTNB. Mixed. Red H II region by Sharpless around the blue core vdB 38, which stays REFNB; the catalogues give both nearly the same size.
+- **Sh 2-288, LBN 1013**: stays BRTNB. Mixed. H II region; Magakian C+E. WISE: G218.737+01.850 (S288).
+- **Sh 2-292**: stays BRTNB. Mixed. H II region, the head of the Seagull; Magakian C+E. WISE: G223.765-01.861 (S292).
+- **Sh 2-293, LBN 1030**: stays BRTNB. Mixed. H II region; Magakian C+E. WISE: G224.149-02.913 (S293).
+- **Sh 2-295, LBN 1035**: stays BRTNB. Mixed. H II region; Magakian C+E. WISE: G224.405-02.740 (S295).
+- **vdB 38**: stays REFNB. Mixed. The blue core of Sh 2-263: vdB, Magakian C+E.
+- **vdB 104, LBN 1104**: stays REFNB. Mixed. vdB, Magakian C+E; see Sh 2-9.
+- **vdB 30**: stays REFNB. Mixed. vdB, Magakian C+E (alpha Cam).
+- **vdB 87, LBN 1023**: stays REFNB. Mixed. vdB, Magakian C+E.
+- **RCW 61**: stays BRTNB. Mixed. H-alpha region in the RCW catalogue; Magakian C+E.
+- **Sh 2-68, LBN 93**: stays BRTNB. Conflicting. SIMBAD and this paper say planetary; HASH leaves it out. HASH decides, so no change. [0910.2200v1](https://arxiv.org/abs/0910.2200v1): "Sh 2-68 is inferred to be perhaps the only documented case so far of such a PN". HASH: not listed as True, Likely or Possible.
+- **Sh 2-174, LBN 598**: stays BRTNB. Conflicting. Disputed; HASH leaves it out, so no change. [1412.5658v1](https://arxiv.org/abs/1412.5658v1): "believed to be either a planetary nebula (PN) or ionized, ambient interstellar medium".
+- **Sh 2-179**: stays BRTNB. Conflicting. SIMBAD says planetary; not in HASH's export. No change. SIMBAD: PN (BV 5-2).
+- **Abell 11**: stays BRTNB. Conflicting. SIMBAD says galaxy, HASH doesn't list it, NED doesn't know the name. Probably not a nebula; worth a look. SIMBAD: G. HASH: not listed.
+- **Sh 2-96, LBN 150**: stays BRTNB. Conflicting. Lies in the same remnant and is often listed with it, but no paper seen names it. No change. GREEN: inside G65.3+5.7.
+- **Sh 2-28**: stays BRTNB. Conflicting. Overlaps both a WISE H II region and the remnant G6.5-0.4; no change. WISE: G006.616-00.717.
+- **Sh 2-34, LBN 38**: stays BRTNB. Conflicting. Contains 13 WISE H II regions and overlaps the remnant W30; no change. GREEN: G8.7-0.1 (W30).
+- **LBN 240**: stays BRTNB. Conflicting. Overlaps the Gamma Cygni remnant; no change. GREEN: G78.2+2.1: 'spectra indicate a SNR superposed on a HII region'.
+- **Abell 17**: stays PLNNB. Conflicting. HASH doesn't have it as a planetary and nothing says what it is; no change. SIMBAD: PN?. HASH: not listed as True, Likely or Possible.
+- **C 19, IC 5146, LBN 424** (Cocoon Nebula): stays CL+NB. Settled. Cluster with nebula; a small WISE H II region covers its centre. WISE: G094.389-05.513.
+- **C 50, NGC 2239, NGC 2244, LBN 949** (Satellite Cluster): stays CL+NB. Settled. The Rosette's cluster. [1707.05074v1](https://arxiv.org/abs/1707.05074v1): "HII region ionized mainly by the stellar cluster NGC 2244". CED: E.
+- **C 100, IC 2944** (Running Chicken Nebula, lam Cen Nebula): stays CL+NB. Settled. Cluster in an H II region. [2508.15115v1](https://arxiv.org/abs/2508.15115v1): "IC 2944 HII region".
+- **IC 434, LBN 954** (Flame Nebula, Orion B): stays BRTNB. Settled. H II region behind the Horsehead. [1501.02256v1](https://arxiv.org/abs/1501.02256v1): "IC 434 HII region".
+- **IC 1310, LBN 181**: stays CL+NB. Conflicting. A 50 to 60 million year old open cluster; no evidence of a nebula of its own except Lynds' LBN 181. OPNCL may be right. [2404.04435v1](https://arxiv.org/abs/2404.04435v1): "Berkeley 50".
+- **IC 1396A, LBN 452** (Elephant's Trunk Nebula): stays BRTNB. Settled. A dark globule with a bright rim in the H II region IC 1396. [1208.1471v1](https://arxiv.org/abs/1208.1471v1): "IC 1396 HII region".
+- **IC 1396B, LBN 451**: stays BRTNB. Settled. A dark globule in the H II region IC 1396. [1208.1471v1](https://arxiv.org/abs/1208.1471v1): "IC 1396 HII region".
+- **IC 1470**: stays BRTNB. Settled. The compact H II region Sh 2-156. WISE: G110.099+00.042 (S156). CED: E.
+- **IC 1590**: stays CL+NB. Settled. Cluster in the H II region NGC 281. [2106.15129v1](https://arxiv.org/abs/2106.15129v1): "H II region NGC 281".
+- **IC 1795, LBN 645** (Fish Head Nebula): stays BRTNB. Settled. Part of the W3/W4 H II regions. WISE: G133.678+01.212 (W3).
+- **IC 1848, LBN 667** (Soul Nebula): stays CL+NB. Settled. Cluster in the H II region W5. [1107.3358v1](https://arxiv.org/abs/1107.3358v1): "HII region IC 1848".
+- **IC 4628** (Prawn Nebula): stays BRTNB. Settled. Observed emission spectrum; contains WISE H II regions. CED: E.
+- **IC 4703** (Eagle Nebula, Star Queen): stays BRTNB. Settled. The nebula of M 16 (NGC 6611). WISE: G016.993+00.873 (M16).
+- **IC 4706**: stays BRTNB. Settled. A part of M 17. WISE: G015.097-00.729 (M17).
+- **IC 4707**: stays BRTNB. Settled. A part of M 17. WISE: G015.097-00.729 (M17).
+- **IC 5070, LBN 350** (Pelican Nebula): stays BRTNB. Settled. The Pelican, an H II region. [1802.07996v1](https://arxiv.org/abs/1802.07996v1): "star-forming HII region IC 5070".
+- **LBN 437** (Gecko Nebula): stays REFNB. Settled. Head of a cometary globule; the reflection nebula DG 187 around LkHa 233. [1304.1618](https://arxiv.org/abs/1304.1618): "reflection nebula".
+- **LBN 777** (Baby Eagle Nebula): stays REFNB. Settled. A dark globule (B 207) seen by scattered light. [1707.07925v1](https://arxiv.org/abs/1707.07925v1): "cometary globule".
+- **M 16, NGC 6611, LBN 67** (Eagle Nebula): stays BRTNB. Settled. M 16: observed emission spectrum. CED: E.
+- **M 17, NGC 6618** (Checkmark Nebula, Horseshoe Nebula): stays BRTNB. Settled. M 17: observed emission spectrum. CED: E.
+- **NGC 896**: stays BRTNB. Settled. The brightest part of W3/W4; WISE groups the sources in it with a known H II region. WISE: G133.678+01.212 (W3).
+- **NGC 1499, LBN 756** (California Nebula): stays BRTNB. Settled. Observed emission spectrum. CED: E.
+- **NGC 1624, LBN 722**: stays CL+NB. Settled. Cluster in the H II region Sh 2-212. [1010.2011v1](https://arxiv.org/abs/1010.2011v1): "H II region Sh2-212". CED: E.
+- **NGC 1931, LBN 810**: stays CL+NB. Settled. Cluster in the H II region Sh 2-237. WISE: G173.937+00.298 (S237).
+- **NGC 1973**: stays BRTNB. Conflicting. Papers call the Running Man both an H II region ionized by 42 Ori and a reflection nebula; none seen on NGC 1973 alone. [2005.03917](https://arxiv.org/abs/2005.03917): "NGC 1973, 1975, and 1977".
+- **NGC 1975**: stays BRTNB. Conflicting. As NGC 1973. [2005.03917](https://arxiv.org/abs/2005.03917): "NGC 1973, 1975, and 1977".
+- **NGC 1977** (the Running Man Nebula): stays CL+NB. Mixed. Cluster with a nebula of both kinds. [astro-ph/9706073v1](https://arxiv.org/abs/astro-ph/9706073v1): "H II region NGC 1977". [0809.4006v1](https://arxiv.org/abs/0809.4006v1): "reflection nebula NGC 1977". CED: C+E.
+- **NGC 1980** (Lower Sword): stays CL+NB. Settled. A cluster around iota Ori in the south of the Orion Nebula; Cederblad infers emission.
+- **NGC 2175**: stays CL+NB. Settled. Cluster in the H II region Sh 2-252. [1212.6594v1](https://arxiv.org/abs/1212.6594v1): "Sh2-252". CED: E.
+- **NGC 2246** (Rosette B): stays BRTNB. Settled. A part of the Rosette. WISE: G206.316-02.103 (Rosette).
+- **NGC 2264, LBN 911** (Christmas Tree Cluster, Cone Nebula (Conus N.)): stays CL+NB. Settled. Cluster in an H II region. WISE: G202.968+02.083 (S273). CED: E.
+- **NGC 2467, LBN 1065**: stays CL+NB. Settled. Cluster in an H II region. [0711.1515v2](https://arxiv.org/abs/0711.1515v2): "ionization fronts".
+- **NGC 2579**: stays CL+NB. Settled. Cluster in an H II region. [1304.6927v1](https://arxiv.org/abs/1304.6927v1): "Galactic HII region NGC 2579".
+- **NGC 2818A**: stays CL+NB. Settled. The cluster around the planetary NGC 2818. [2503.19287v1](https://arxiv.org/abs/2503.19287v1): "planetary nebula NGC 2818 with open cluster NGC 2818A".
+- **NGC 3247**: stays BRTNB. Settled. RCW 49, a giant H II region. [0904.0286v1](https://arxiv.org/abs/0904.0286v1): "HII region RCW 49".
+- **NGC 3603**: stays CL+NB. Settled. Cluster in a giant H II region. [1411.3094v1](https://arxiv.org/abs/1411.3094v1): "giant HII region NGC 3603".
+- **NGC 6164**: stays BRTNB. Settled. Nebula thrown off by HD 148937. [2312.03211v1](https://arxiv.org/abs/2312.03211v1): "emission nebula NGC 6164/5".
+- **NGC 6165**: stays BRTNB. Settled. The other lobe of NGC 6164. [2312.03211v1](https://arxiv.org/abs/2312.03211v1): "emission nebula NGC 6164/5".
+- **NGC 6188** (Rim Nebula): stays BRTNB. Settled. Bright rim ionized by NGC 6193. [1105.3629v1](https://arxiv.org/abs/1105.3629v1): "rim HII region NGC 6188".
+- **NGC 6250**: stays CL+NB. Conflicting. Papers treat it as an open cluster only. OPNCL may be right. [1612.05739v1](https://arxiv.org/abs/1612.05739v1): "open cluster NGC 6250".
+- **NGC 6334** (Cat's Paw Nebula): stays BRTNB. Settled. Giant H II region. [2604.15050v1](https://arxiv.org/abs/2604.15050v1): "NGC 6334 giant H II regions".
+- **NGC 6530**: stays CL+NB. Settled. The Lagoon's cluster. [2010.09365v1](https://arxiv.org/abs/2010.09365v1): "NGC~6530, which powers an HII region".
+- **NGC 6559, LBN 29**: stays BRTNB. Mixed. Observed emission spectrum, with reflection nebulae beside it. [0809.3380v1](https://arxiv.org/abs/0809.3380v1): "complex of emission and reflection nebulae". CED: E.
+- **NGC 6823**: stays CL+NB. Settled. The cluster in Sh 2-86. WISE: G059.557-00.186 (S86).
+- **Ou 4, LBN 449** (Squid Nebula): stays BRTNB. Settled. Ou 4, an outflow seen in [O III]; the authors can't rule out a planetary nebula. HASH doesn't list it. [1407.4617v1](https://arxiv.org/abs/1407.4617v1): "Ou4 is located inside the Sh 2-129 HII region".
+- **Sh 2-105** (Crescent Nebula): stays BRTNB. Settled. The Crescent, NGC 6888, the ring of WR 136. WISE: G075.4.
+- **Sh 2-129, LBN 428** (Flying Bat): stays BRTNB. Settled. H II region. [1407.4617v1](https://arxiv.org/abs/1407.4617v1): "Sh 2-129 HII region".
+- **Sh 2-199** (Soul Nebula): stays BRTNB. Settled. The Soul Nebula, W5. [0808.3284v1](https://arxiv.org/abs/0808.3284v1): "W5 H II region".
+- **Sh 2-276** (Barnard's Loop): stays BRTNB. Settled. Photoionized shell with observed emission lines. [1103.2789v1](https://arxiv.org/abs/1103.2789v1): "spectra of Barnard's Loop".
+- **Sh 2-136** (Ghost Nebula): stays REFNB. Settled. vdB 141, the Ghost: Magakian C, which names it Sh 136; not linked to vdB 141, also REFNB.
+- **Sh 2-33, LBN 37**: stays REFNB. Conflicting. Typed REFNB now. No paper seen; popular sources call it a dust cloud without H-alpha.
+
+## No evidence found
+
+- **LBN 128**: stays BRTNB. No evidence. The remnant at this place shows nothing in visible light, so it isn't Lynds' nebula. GREEN: G53.4+0.0, seen only in radio and X-rays.
+- **IC 336, LBN 773**: stays BRTNB. No evidence. One of Barnard's faint Taurus dust clouds; no paper found that says what kind.
+- **IC 341**: stays BRTNB. No evidence. One of Barnard's faint Taurus dust clouds; no paper found that says what kind.
+- **IC 353, LBN 774**: stays BRTNB. No evidence. One of Barnard's faint Taurus dust clouds; no paper found that says what kind.
+- **IC 354, LBN 776**: stays BRTNB. No evidence. One of Barnard's faint Taurus dust clouds; no paper found that says what kind.
+- **IC 360, LBN 786**: stays BRTNB. No evidence. One of Barnard's faint Taurus dust clouds; no paper found that says what kind.
+- **IC 1283, LBN 47**: stays BRTNB. No evidence. Part of the Sh 2-37 complex; Cederblad infers reflection from the star only.
+- **IC 1831**: stays BRTNB. No evidence. Contains WISE H II regions of W5 but no paper on it found.
+- **IC 1990**: stays BRTNB. No evidence. NED says only 'nebula'; no paper found.
+- **IC 1995**: stays BRTNB. No evidence. NED says only 'nebula'; Cederblad infers reflection from the star only.
+- **IC 4812**: stays BRTNB. No evidence. Popular sources call it a reflection nebula of the Corona Australis cloud; no paper seen, and Cederblad infers it from the star only. Probably REFNB.
+- **IC 5068, LBN 328**: stays BRTNB. No evidence. No paper found.
+- **NGC 1981** (Upper Sword): stays CL+NB. No evidence. A cluster; no paper seen that gives it a nebula. OPNCL may be right.
+- **NGC 6847, LBN 151**: stays CL+NB. No evidence. No paper found.
+- **NGC 6997**: stays CL+NB. No evidence. A cluster in front of the North America Nebula; no paper seen.
+- **WPS 46** (Vulcan Nebula): stays REFNB. No evidence. HASH has it only as a possible planetary; no paper found on its kind. HASH: PN G143.5+38.7 WPS 46 (Possible).
+- **Sh 2-14**: stays REFNB. No evidence. Typed REFNB now; no source found that says so, or the opposite.
+
+## References
+
+- Magakian: Magakian 2003, 2003A&A...399..141M (VizieR J/A+A/399/141)
+- vdB: van den Bergh 1966, 1966AJ.....71..990V (VizieR VII/21)
+- WISE: Anderson et al. 2014, 2014ApJS..212....1A (VizieR J/ApJS/212/1)
+- HASH: HASH PN database (hashpn.space, export 2026-12-17)
+- GREEN: Green 2024 (VizieR VII/297)
+- CED: Cederblad 1946 (VizieR VII/231), spectrum of the nebula
+- SIMBAD: SIMBAD (Sesame, 2026-12-24)
+- NED: NED (2026-12-24)
+- WR: research/wr-20261206
+- Bica: Bica et al. 1999, 1999AJ....117..238B; Bica & Dutra 2000, 2000AJ....119.1214B

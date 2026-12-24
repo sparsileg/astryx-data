@@ -1,0 +1,991 @@
+Nebula,Designations,Common,Type_now,Size_max,Catalogues_say,Because,WISE,Magakian,vdB,Cederblad,HASH,Green,WR,Lynds_colour,SIMBAD
+Sh 2-274,"Abell 21, Sh 2-274",Medusa Nebula,BRTNB/PLNNB,10,none,,,,,,PN G205.1+14.2 Abell 21=T (desig 1.0'),,,,"Abell 21=PN, Sh 2-274=PN"
+Sh 2-290,"Abell 31, Sh 2-290",,BRTNB/PLNNB,17,none,,,,,,PN G219.1+31.2 Abell 31=T (desig 1.3'),,,,"Abell 31=PN, Sh 2-290=PN"
+Sh 2-313,"Abell 35, Sh 2-313",,BRTNB/PLNNB,12.8,none,,,,,,,,,,"Abell 35=PN, Sh 2-313=PN"
+NGC 7023,"C 4, NGC 7023, vdB 139, LBN 487",Iris Nebula,BRTNB,10,reflection,Magakian C; vdB,,Mag 846=C (desig 0.4'),vdB 139=refl (desig 0.4'),Ced 187=C (desig 1.4'),,,,1,"NGC 7023=OpC, vdB 139=Ae*, LBN 487=OpC"
+Sh 2-155,"C 9, Sh 2-155, LBN 529",Cave Nebula,BRTNB,15,emission,WISE K,WISE G110.211+02.616=K (desig 1.7'),,,contains 1: Ced 207,,,,3,"Sh 2-155=HII, LBN 529=HII"
+NGC 7635,"C 11, NGC 7635, Sh 2-162, LBN 549",Bubble Nebula,BRTNB,40,emission,WISE K,WISE G112.212+00.229=K (desig 1.5'),,,Ced 210=E (desig 1.0'),,,,3,"NGC 7635=HII, Sh 2-162=HII, LBN 549=HII"
+IC 5146,"C 19, IC 5146, LBN 424",Cocoon Nebula,CL+NB,10,none,,inside 1: WISE G094.389-05.513,,,Ced 198=c (far 615.1'),,,,2,"IC 5146=OpC, LBN 424=OpC"
+NGC 7000,"C 20, NGC 7000, LBN 373","North America Nebula, North American Nebula",BRTNB,120,emission,WISE K,WISE G085.325-00.789=K (pos 24.4'),,,Ced 183d=C+E (far 640.7'),contains 1: PN G086.2-01.2 Ra 5,contains 1: G085.9-00.6,,3,"NGC 7000=Cl*, LBN 373=Cl*"
+NGC 6888,"C 27, NGC 6888, LBN 203",Crescent Nebula,BRTNB,20,emission,WR ring,,,,Ced 179=E (far 711.5'),,,WR 136,3,"NGC 6888=WR*, LBN 203=WR*"
+IC 405,"C 31, IC 405, vdB 34, LBN 795",Flaming Star Nebula,BRTNB,50,both,Magakian C+E; WISE K; vdB,WISE G172.080-02.258=K (pos 3.4'),Mag 95=C+E (desig 3.6'),vdB 34=refl (desig 3.6'),Ced 42=E (desig 3.5'),,,,3,"IC 405=Rad, vdB 34=Or*, LBN 795=Rad"
+NGC 2261,"C 46, NGC 2261, LBN 920","Hubble's Nebula, Hubble's Variable Nebula",REFNB,2,reflection,Magakian CN,,Mag 210=CN (desig 0.5'),,Ced 83=C+E (desig 1.0'),,,,2,"NGC 2261=Ae*, LBN 920=Ae*"
+NGC 2237,"C 49, NGC 2237, Sh 2-275","Rosette A, Rosette Nebula, Skull Nebula",BRTNB,100,emission,WISE K,WISE G206.316-02.103=K (desig 1.8'),,,Ced 76b=E (pos 9.0'); contains 1: Ced 76a,,,,,"NGC 2237=Cl*, Sh 2-275=HII"
+NGC 2239,"C 50, NGC 2239, NGC 2244, LBN 949",Satellite Cluster,CL+NB,24,none,,inside 1: WISE G206.316-02.103,,,Ced 76b=E (desig 6.0'),,,,3,"NGC 2239=OpC, NGC 2244=OpC, LBN 949=HII"
+NGC 6729,"C 68, NGC 6729",R CrA Nebula,BRTNB,25,reflection,Magakian CN,,"Mag 784=CN (desig 0.5'); contains 3: Mag 783, Mag 782",,"Ced 165c=C+E (desig 1.0'); contains 2: Ced 165b, Ced 165a",,,,,NGC 6729=ISM
+NGC 3372,"C 92, NGC 3372","Carina Nebula, Eta Carinae Nebula, Keyhole Nebula, eta Car Nebula",BRTNB,120,emission,WISE K,WISE G287.524-00.735=K (pos 10.4'); contains 1: WISE G287.814-00.817,contains 1: Mag 518,,Ced 109a=E (desig 12.5'),contains 1: PN G287.5+00.1 Pre 20,,,,NGC 3372=HII
+IC 2944,"C 100, IC 2944","Running Chicken Nebula, lam Cen Nebula",CL+NB,35,none,,inside 1: WISE G294.793-01.330,,,Ced 118=c (desig 0.4'),,,,,IC 2944=OpC
+NGC 2070,"C 103, NGC 2070","30 Dor Cluster, 30 Doradus, Looped Nebula, Tarantula Nebula, Tarantula Nebula (LMC), True Lovers' Knot",BRTNB,16,none,,,,,,,,,,NGC 2070=Cl*
+NGC 281,"IC 11, NGC 281, LBN 616",PacMan Nebula,BRTNB,35,emission,WISE K,WISE G123.155-06.306=K (pos 3.5'),,,Ced 3=E (desig 2.8'); Ced 2=- (far 269.0'),,,,3,"IC 11=ISM, NGC 281=HII, LBN 616=HII"
+IC 59,"IC 59, LBN 620",Gamma Cassiopeiae Nebula,REFNB,10,none,,,Mag 15=C+E (far 26.2'),inside 1: vdB 5,Ced 4a=E (desig 3.2'),,,,1,"IC 59=RNe, LBN 620=RNe"
+IC 63,"IC 63, LBN 623",,BRTNB,10,none,,,Mag 15=C+E (far 23.3'),inside 1: vdB 5,Ced 4b=E (desig 7.5'),,,,2,"IC 63=HII, LBN 623=HII"
+IC 131,IC 131,,BRTNB,0.3,none,,,,,,,,,,IC 131=HII
+IC 132,IC 132,,BRTNB,0.67,none,,,,,,,,,,IC 132=HII
+IC 133,IC 133,,BRTNB,0.45,none,,,,,,,,,,IC 133=HII
+IC 135,IC 135,,BRTNB,0.4,none,,,,,,,,,,IC 135=ISM
+IC 142,IC 142,,BRTNB,0.5,none,,,,,,,,,,IC 142=HII
+IC 143,IC 143,,BRTNB,0.3,none,,,,,,,,,,IC 143=ISM
+IC 336,"IC 336, LBN 773",,BRTNB,150,none,,,Mag 51=C (far 104.8'); Mag 53=C (far 120.0'); Mag 52=C (far 123.5'); +1 more,,Ced 19a=c (desig 63.3'); inside 1: Ced 19g,,,,1,"IC 336=HII, LBN 773=HII"
+IC 341,IC 341,,BRTNB,134.9,none,,,,,Ced 19b=c (desig 15.3'); contains 1: Ced 19a; inside 1: Ced 19g,,,,,IC 341=?
+IC 348,"IC 348, IC 1985, vdB 19, LBN 758",omi Per Cloud,CL+NB,10,reflection,Magakian C; vdB,,Mag 49=C (desig 0.2'); Mag 50=C (desig 9.9'),vdB 19=refl (desig 0.1'),Ced 20=C (desig 0.3'); inside 1: Ced 18b,,,,2,"IC 348=OpC, vdB 19=Y*O, LBN 758=OpC"
+IC 349,IC 349,"Barnard's Merope Nebula, Merope Nebula Part",REFNB,25.7,reflection,Magakian C; vdB,,Mag 53=C (desig 0.6'),vdB 22=refl (pos 0.5'),"Ced 19i=c (desig 10.7'); inside 2: Ced 19g, Ced 19j",,,,,IC 349=RNe
+IC 353,"IC 353, LBN 774",,BRTNB,181.97,none,,,,,Ced 24=c (desig 11.9'); contains 1: Ced 22; inside 1: Ced 19g,,,,1,"IC 353=GNe, LBN 774=HII"
+IC 354,"IC 354, LBN 776",,BRTNB,128.82,none,,,,,Ced 19q=c (desig 16.7'); inside 1: Ced 19g,,,,1,"IC 354=ISM, LBN 776=HII"
+IC 359A,IC 359A,,REFNB,15,reflection,Magakian CN,,Mag 63=CN (pos 0.3'),,contains 1: Ced 30,,,,,IC 359A=RNe
+IC 360,"IC 360, LBN 786",,BRTNB,180,none,,,,,Ced 29=- (desig 68.8'),,,,3,"IC 360=ISM, LBN 786=ISM"
+IC 410,"IC 410, Sh 2-236, LBN 807",Tadpole Nebula,BRTNB,55,emission,WISE K,WISE G173.599+02.803=K (far 271.1'); WISE G173.588-01.606=K (pos 6.7'),,,Ced 43=c (desig 9.0'),,,,3,"IC 410=Cl*, Sh 2-236=HII, LBN 807=Cl*"
+IC 417,"IC 417, Sh 2-234, LBN 804",Spider Nebula,BRTNB,13,emission,WISE K,WISE G173.375-00.209=K (desig 0.9'),,,Ced 46=- (pos 1.8'),,,,3,"IC 417=HII, Sh 2-234=HII, LBN 804=HII"
+IC 420,"IC 420, vdB 44, LBN 963",,BRTNB,6.03,reflection,Magakian C; vdB,,Mag 107=C (desig 1.4'),vdB 44=refl (desig 1.5'); inside 1: vdB 36,,,,,1,"IC 420=RNe, vdB 44=**, LBN 963=RNe"
+IC 423,"IC 423, LBN 913",,BRTNB,6,reflection,Magakian C,,Mag 109=C (desig 0.1'),,Ced 52=- (desig 0.6'),,,,1,"IC 423=MoC, LBN 913=MoC"
+IC 424,"IC 424, LBN 914",,BRTNB,2.5,reflection,Magakian C,,Mag 110=C (desig 0.5'),,,,,,1,"IC 424=RNe, LBN 914=RNe"
+IC 426,"IC 426, LBN 921",,BRTNB,10,reflection,Magakian C,,Mag 112=C (desig 0.4'),,Ced 55j=c (desig 5.5'),,,,1,"IC 426=MoC, LBN 921=MoC"
+IC 430,IC 430,,BRTNB,11,reflection,Magakian C,,Mag 122=C (desig 2.4'); contains 1: Mag 121,inside 1: vdB 36,Ced 55k=c (desig 0.7'),,,,,IC 430=RNe
+IC 431,"IC 431, vdB 50, LBN 944",,REFNB,8,reflection,Magakian C; vdB,,Mag 130=C (desig 0.6'),vdB 50=refl (desig 0.5'),Ced 55l=c (desig 0.1'),,,,1,"IC 431=RNe, vdB 50=*, LBN 944=RNe"
+IC 432,"IC 432, vdB 51, LBN 946",,REFNB,10,reflection,Magakian C; vdB,,Mag 133=C (desig 0.5'),vdB 51=refl (desig 0.3'),Ced 55m=c (desig 0.9'),,,,1,"IC 432=RNe, vdB 51=V*, LBN 946=RNe"
+IC 434,"IC 434, LBN 954","Flame Nebula, Orion B",BRTNB,90,none,,contains 1: WISE G206.466-16.349,"contains 2: Mag 135, Mag 141","contains 2: vdB 52, vdB 57","Ced 55n=C+E (desig 2.4'); contains 3: Ced 55o, Ced 55q",,,,1,"IC 434=HII, LBN 954=RNe"
+IC 435,"IC 435, vdB 57",,REFNB,3.98,reflection,Magakian C; vdB,,Mag 141=C (desig 0.0'),vdB 57=refl (desig 0.2'),Ced 55q=C (desig 1.4'),,,,,"IC 435=RNe, vdB 57=Or*"
+IC 444,"IC 444, Sh 2-249, vdB 75, LBN 840, LBN 841",,REFNB,80,both,Magakian C; WISE K; vdB,WISE G189.009+04.018=K (desig 35.9'); WISE G188.539+03.666=K (pos 1.5'),Mag 190=C (desig 11.6'); Mag 189=C (pos 0.6'),vdB 75=refl (desig 11.7'),Ced 74=c (desig 26.8'); contains 1: Ced 73,,,,13,"IC 444=RNe, Sh 2-249=HII, vdB 75=*, LBN 840=RNe, LBN 841=HII"
+IC 446,"IC 446, IC 2167, LBN 898",,CL+NB,5,reflection,Magakian C,,Mag 196=C (desig 0.3'),,Ced 77=C (desig 2.3'),,,,1,"IC 446=Cl*, IC 2167=Cl*, LBN 898=Cl*"
+IC 447,"IC 447, IC 2169, LBN 903",Dreyer's Nebula,BRTNB,25,both,Magakian C+E,,"Mag 197=C+E (desig 1.0'); contains 3: Mag 195, Mag 199","contains 3: vdB 77, vdB 78",Ced 78=C (desig 7.6'),,,,1,"IC 447=HII, IC 2169=HII, LBN 903=HII"
+IC 448,"IC 448, vdB 81, LBN 930",,BRTNB,15,reflection,Magakian C; vdB,,Mag 203=C (desig 4.0'),vdB 81=refl (desig 4.0'),Ced 79=C (desig 5.3'),,inside 1: G205.5+00.5,,1,"IC 448=HII, vdB 81=sg*, LBN 930=HII"
+IC 466,IC 466,,BRTNB,1,both,Magakian C+E,inside 1: WISE G218.737+01.850,Mag 249=C+E (desig 0.2'),,Ced 92=- (desig 0.6'),,,,,IC 466=HII
+IC 1274,"IC 1274, LBN 33",,BRTNB,20,emission,WISE K,WISE G007.294-02.044=K (pos 0.3'); contains 1: WISE G007.205-02.180,,,Ced 154d=c (desig 1.3'),,inside 1: G007.5-01.7,,3,"IC 1274=HII, LBN 33=HII"
+IC 1275,IC 1275,,BRTNB,20,emission,WISE K,WISE G007.205-02.180=K (pos 1.7'); contains 1: WISE G007.294-02.044,,,Ced 154e=c (desig 6.3'); contains 1: Ced 154d,,inside 1: G007.5-01.7,,,IC 1275=HII
+IC 1283,"IC 1283, LBN 47",,BRTNB,15,none,,inside 1: WISE G011.662-01.692,"contains 2: Mag 757, Mag 758","contains 2: vdB 118, vdB 119",Ced 157c=c (desig 1.9'); inside 1: Ced 157d,,,,3,"IC 1283=HII, LBN 47=HII"
+IC 1284,"IC 1284, Sh 2-37, RCW 153",,BRTNB,20,both,Magakian C+E; WISE K,WISE G011.662-01.692=K (desig 2.9'),Mag 758=C+E (desig 13.8'),,Ced 157d=c (desig 0.5'); contains 1: Ced 157c,,,,,"IC 1284=GNe, Sh 2-37=RNe, RCW 153=HII"
+IC 1287,"IC 1287, vdB 124, LBN 76",,REFNB,20,both,Magakian C; WISE K; vdB,WISE G020.966-00.455=K (pos 7.0'),Mag 773=C (desig 0.3'),vdB 124=refl (desig 0.2'),Ced 163=C (desig 0.1'),,G021.0-00.4=SNR (pos 3.6'),,1,"IC 1287=GNe, vdB 124=SB*, LBN 76=HII"
+IC 1310,"IC 1310, LBN 181",,CL+NB,15,none,,,,,Ced 178=- (desig 0.4'),,,,3,"IC 1310=OpC, LBN 181=OpC"
+IC 1396,"IC 1396, Sh 2-131",,CL+NB,170,emission,WISE K,WISE G099.484+03.801=K (desig 12.3'),contains 1: Mag 863,contains 1: vdB 142,,"contains 2: PN G098.9+03.0 IPHASX J214032.5+564751, PN G100.3+02.8 Cr 1",,,,"IC 1396=OpC, Sh 2-131=HII"
+IC 1396A,"IC 1396A, LBN 452",Elephant's Trunk Nebula,BRTNB,14,none,,inside 1: WISE G099.484+03.801,,,,,,,3,"IC 1396A=MoC, LBN 452=MoC"
+IC 1396B,"IC 1396B, LBN 451",,BRTNB,12,none,,inside 1: WISE G099.484+03.801,,,,,,,3,"IC 1396B=MoC, LBN 451=MoC"
+IC 1470,IC 1470,,BRTNB,1.8,none,,inside 1: WISE G110.099+00.042,,,Ced 208=E (desig 0.3'),,,,,IC 1470=HII
+IC 1590,IC 1590,,CL+NB,6.3,none,,inside 1: WISE G123.155-06.306,,,inside 1: Ced 3,,,,,IC 1590=OpC
+IC 1644,IC 1644,,BRTNB,0.8,none,,,,,,,,,,IC 1644=Em*
+IC 1795,"IC 1795, LBN 645",Fish Head Nebula,BRTNB,12,none,,,,,Ced 6a=- (pos 2.8'); Ced 6c=- (pos 2.8'),,,,3,"IC 1795=HII, LBN 645=HII"
+IC 1805,"IC 1805, LBN 654",Heart Nebula,CL+NB,60,emission,WISE K,WISE G134.970+00.699=K (pos 20.1'),,,Ced 7=E (desig 4.7'),,,,3,"IC 1805=OpC, LBN 654=OpC"
+IC 1831,IC 1831,,BRTNB,120.23,none,,"contains 4: WISE G136.084+02.087, WISE G136.119+02.118",,,Ced 8=- (desig 60.9'),,,,,IC 1831=?
+IC 1848,"IC 1848, LBN 667",Soul Nebula,CL+NB,40,none,,contains 1: WISE G136.884+00.911,,,"Ced 9a=e (desig 2.0'); contains 2: Ced 9b, Ced 9c",,,,3,"IC 1848=OpC, LBN 667=OpC"
+IC 1871,"IC 1871, Sh 2-201, LBN 675",,BRTNB,5,reflection,Magakian CN,WISE G138.494+01.634=K (far 45.2'),Mag 29=CN (pos 1.0'),,Ced 11=c (far 65.9'),,,,3,"IC 1871=HII, Sh 2-201=HII, LBN 675=HII"
+IC 1990,IC 1990,,BRTNB,0.25,none,,,,"inside 2: vdB 23, vdB 21",Ced 19m=c (far 18.2'); inside 1: Ced 19g,,,,,IC 1990=ISM
+IC 1995,IC 1995,,BRTNB,2,none,,,,,Ced 22=c (desig 0.6'); inside 1: Ced 19g,,,,,IC 1995=ISM
+IC 2087,"IC 2087, LBN 813",,BRTNB,4,reflection,Magakian C,,Mag 79=C (desig 0.5'),,Ced 38=C (desig 0.7'),,,,3,"IC 2087=Or*, LBN 813=Or*"
+IC 2105,IC 2105,,CL+NB,0.65,none,,,,,,,,,,IC 2105=HII
+IC 2111,IC 2111,,CL+NB,0.65,none,,,,,,,,,,IC 2111=HII
+NGC 1748,"IC 2114, NGC 1748",,BRTNB,0.9,none,,,,,,,,,,"IC 2114=As*, NGC 1748=As*"
+IC 2116,IC 2116,,BRTNB,0.6,none,,,,,,,,,,IC 2116=Em*
+IC 2117,IC 2117,,CL+NB,1,none,,,,,,,,,,IC 2117=GNe
+NGC 1909,"IC 2118, NGC 1909, vdB 36, LBN 959","Witch Head Nebula, the Witch Head Nebula",REFNB,180,reflection,vdB,,Mag 93=C (far 153.0'); contains 1: Mag 91,vdB 36=refl (desig 153.6'),Ced 41a=C (pos 28.7'); contains 1: Ced 41b,contains 1: PN G205.8-26.7 MaC 2-1,,,1,"IC 2118=RNe, NGC 1909=RNe, vdB 36=s*b, LBN 959=RNe"
+NGC 1935,"IC 2126, NGC 1935",,BRTNB,1.2,none,,,,,,,,,,"IC 2126=As*, NGC 1935=As*"
+NGC 1936,"IC 2127, NGC 1936",,BRTNB,1,none,,,,,,,,,,"IC 2127=EmO, NGC 1936=EmO"
+IC 2128,IC 2128,,CL+NB,4.8,none,,,,,,,,,,IC 2128=HII
+IC 2144,IC 2144,,BRTNB,1,none,,,,,,,,,,IC 2144=HII
+IC 2145,IC 2145,,BRTNB,0.19,none,,,,,,,,,,IC 2145=Cl*
+IC 2162,"IC 2162, Sh 2-256, LBN 859",,BRTNB,4,emission,WISE K,WISE G192.638-00.008=K (pos 0.7'),,,Ced 72=- (desig 2.4'),,,,3,"IC 2162=HII, Sh 2-256=HII, LBN 859=HII"
+NGC 2282,"IC 2172, NGC 2282, vdB 85",,BRTNB,3,reflection,Magakian C; vdB,inside 1: WISE G211.245-00.424,Mag 217=C (desig 0.2'),vdB 85=refl (desig 0.0'),Ced 87=c (desig 0.7'),,,,,"IC 2172=RNe, NGC 2282=RNe, vdB 85=RNe"
+IC 2177,"IC 2177, Sh 2-296, RCW 1, LBN 1027, LBN 1033","Eagle Nebula, Seagull Nebula",REFNB,200,both,WISE K; vdB,"WISE G224.895-02.059=K (desig 69.9'); WISE G223.765-01.861=K (pos 1.2'); contains 2: WISE G224.405-02.740, WISE G224.149-02.913","contains 11: Mag 246, Mag 239","vdB 93=refl (pos 3.0'); contains 5: vdB 91, vdB 95","Ced 89c=E (desig 15.6'); contains 4: Ced 89d, Ced 89b","contains 2: PN G222.9-01.1 PHR J0705-0924, PN G225.1-01.9 Sa 2-4",,,3,"IC 2177=RNe, Sh 2-296=HII, RCW 1=HII, LBN 1027=RNe, LBN 1033=HII"
+IC 2220,IC 2220,"Butterfly Nebula, Toby Jug Nebula",REFNB,5,reflection,"Magakian C,CN?",,"Mag 302=C,CN? (desig 0.2')",,,,,,,IC 2220=RNe
+IC 2599,IC 2599,,BRTNB,20,both,Magakian C+E,inside 1: WISE G286.260-00.155,Mag 514=C+E (pos 0.1'); contains 1: Mag 512,,contains 1: Ced 108,,,,,IC 2599=HII
+IC 2631,IC 2631,,BRTNB,2,reflection,Magakian C,,Mag 537=C (desig 0.2'),,Ced 112=c (pos 0.5'),,,,,IC 2631=RNe
+IC 2872,IC 2872,,BRTNB,15.14,reflection,Magakian C,,Mag 552=C (pos 1.6'),,Ced 115=- (desig 1.7'),,,,,IC 2872=**
+IC 2948,"IC 2948, RCW 62",Thackeray's Globules,CL+NB,50,emission,WISE K,WISE G294.793-01.330=K (desig 24.1'); WISE G295.015-01.861=K (pos 10.4'),,,,,,,,"IC 2948=OpC, RCW 62=OpC"
+IC 2966,IC 2966,,REFNB,3,reflection,Magakian C,,Mag 567=C (desig 0.3'),,Ced 121=- (desig 1.4'),,,,,IC 2966=RNe
+IC 3329,IC 3329,,BRTNB,3,none,,,,,,,,,,IC 3329=GiG
+NGC 5367,"IC 4347, NGC 5367",,REFNB,2,reflection,Magakian C,,Mag 613=C (desig 0.2'),,,,,,,NGC 5367=RNe
+IC 4591,"IC 4591, LBN 1096",,BRTNB,12,reflection,Magakian C,,Mag 656=C (desig 0.0'),,Ced 127=c (desig 0.5'),,,,1,"IC 4591=HII, LBN 1096=HII"
+IC 4592,"IC 4592, vdB 100, LBN 1113",,REFNB,60,reflection,Magakian C; vdB,,Mag 655=C (desig 0.4'),vdB 100=refl (desig 0.3'),Ced 128=C (desig 0.3'),,,,1,"IC 4592=RNe, vdB 100=**, LBN 1113=RNe"
+IC 4601,IC 4601,,BRTNB,20,reflection,Magakian C; vdB,,Mag 661=C (desig 3.2'); Mag 662=C (desig 3.8'),vdB 103=refl (pos 3.7'); vdB 102=refl (pos 3.9'),Ced 129b=C (pos 4.2'); Ced 129c=C (pos 4.5'),,,,,IC 4601=GNe
+IC 4603,"IC 4603, vdB 105, LBN 1109",Rho Ophiuchi Complex,BRTNB,20,reflection,Magakian C; vdB,,Mag 665=C (desig 0.5'),vdB 105=refl (desig 0.4'),Ced 131a=C (desig 0.9'); inside 1: Ced 131b,,,,1,"IC 4603=GNe, vdB 105=Or*, LBN 1109=GNe"
+IC 4604,"IC 4604, vdB 106, LBN 1112","Rho Ophiuchi Nebula, rho Oph Nebula",BRTNB,60,reflection,Magakian C; vdB,,Mag 666=C (desig 1.3'),vdB 106=refl (desig 1.3'),Ced 131b=C (desig 1.5'),,,,1,"IC 4604=GNe, vdB 106=**, LBN 1112=HII"
+IC 4605,"IC 4605, vdB 108, LBN 1110",,BRTNB,30,reflection,Magakian C; vdB,,Mag 669=C (desig 0.5'),vdB 108=refl (desig 0.4'); inside 1: vdB 107,Ced 133=C (desig 3.6'),,,,1,"IC 4605=GNe, vdB 108=*, LBN 1110=GNe"
+IC 4606,"IC 4606, LBN 1107",Antares Nebula,REFNB,30,reflection,Magakian C,,Mag 668=C (pos 0.8'),inside 1: vdB 107,Ced 134=c (far 32.0'); inside 1: Ced 132,,,,3,"IC 4606=HII, LBN 1107=HII"
+IC 4628,IC 4628,Prawn Nebula,BRTNB,89.13,none,,"contains 4: WISE G345.235+01.408, WISE G345.284+01.463","contains 3: Mag 692, Mag 691",,Ced 137b=E (desig 47.6'),"contains 4: PN G344.4+01.8a MPA J1654-4036, PN G344.4+01.8 MPA J1654-4041",,,,IC 4628=SB*
+IC 4684,"IC 4684, vdB 115, LBN 34",,REFNB,3,reflection,Magakian C; vdB,,Mag 750=C (desig 0.4'),vdB 115=refl (desig 0.3'),Ced 154b=c (desig 0.4'),,inside 1: G007.5-01.7,,1,"IC 4684=RNe, vdB 115=*, LBN 34=RNe"
+IC 4685,IC 4685,,BRTNB,15,emission,WISE K,WISE G006.930-02.130=K (pos 1.7'),,,Ced 154c=c (desig 0.9'),,,,,IC 4685=ISM
+NGC 6589,"IC 4690, NGC 6589, vdB 118, LBN 46",,BRTNB,4,both,Magakian C+E; vdB,inside 1: WISE G011.662-01.692,Mag 757=C+E (desig 0.5'),vdB 118=refl (desig 0.6'),Ced 157a=c (desig 8.4'),,,,1,"NGC 6589=IR, vdB 118=*, LBN 46=RNe"
+NGC 6590,"IC 4700, NGC 6590, NGC 6595, vdB 119, LBN 43",,REFNB,11,both,Magakian C+E; vdB,inside 1: WISE G011.662-01.692,Mag 758=C+E (desig 0.1'),vdB 119=refl (desig 0.1'),Ced 157b=c (desig 1.4'),,,,1,"NGC 6590=RNe, NGC 6595=OpC, vdB 119=RNe, LBN 43=IR"
+IC 4701,"IC 4701, RCW 157, LBN 55",,BRTNB,60,emission,WISE K,"WISE G014.207-00.193=K (pos 6.1'); contains 15: WISE G014.174+00.022, WISE G014.392-00.106",contains 1: Mag 759,contains 1: vdB 120,Ced 158=- (desig 4.8'),"contains 2: PN G014.2+00.2 MSX6C G014.2361+00.2138, PN G014.5+00.0 ",contains 1: G014.1-00.1,,3,"IC 4701=Rad, RCW 157=HII, LBN 55=Rad"
+IC 4703,IC 4703,"Eagle Nebula, Star Queen, Star Queen Nebula",BRTNB,5.05,none,,inside 1: WISE G016.993+00.873,,,inside 1: Ced 159,,,,,IC 4703=OpC
+IC 4706,IC 4706,,BRTNB,3.47,none,,inside 1: WISE G015.097-00.729,,,Ced 160a=c (desig 1.4'); inside 1: Ced 161,,,,,
+IC 4707,IC 4707,,BRTNB,3.47,none,,inside 1: WISE G015.097-00.729,,,Ced 160b=c (desig 3.5'); inside 1: Ced 161,,,,,
+IC 4812,IC 4812,,BRTNB,10,none,,,,,Ced 165a=c (desig 0.3'),,,,,IC 4812=GNe
+IC 4954,"IC 4954, LBN 153",,BRTNB,3,both,Magakian C+E,,Mag 808=C+E (desig 1.4'),,Ced 175a=c (pos 0.3'); Ced 175b=c (pos 0.3'); contains 1: Ced 175c,,,,1,"IC 4954=HII, LBN 153=HII"
+IC 4955,IC 4955,,BRTNB,2.09,both,Magakian C+E,,Mag 808=C+E (desig 2.6'),,,,,,,IC 4955=HII
+IC 5068,"IC 5068, LBN 328",,BRTNB,40,none,,,,,Ced 183b=c+e (far 659.9'),,,,3,"IC 5068=HII, LBN 328=HII"
+IC 5070,"IC 5070, LBN 350",Pelican Nebula,BRTNB,60,none,,contains 1: WISE G085.055-00.158; inside 1: WISE G085.325-00.789,,,Ced 183c=c+e (far 645.5'),,,,3,"IC 5070=HII, LBN 350=HII"
+IC 5076,"IC 5076, vdB 137, LBN 394",,REFNB,7,reflection,Magakian C; vdB,,Mag 838=C (desig 2.9'),vdB 137=refl (desig 3.0'),Ced 185=c (far 615.8'),,,,1,"IC 5076=RNe, vdB 137=s*b, LBN 394=RNe"
+IC 5134,IC 5134,,BRTNB,7.59,reflection,Magakian C; vdB,,Mag 871=C (pos 0.1'); contains 1: Mag 870,vdB 146=refl (pos 0.9'),,,,,,
+LBN 12,LBN 12,,BRTNB,65,none,,,,,,,,,3,LBN 12=HII
+LBN 20,LBN 20,,BRTNB,50,none,,,,,,,,,3,LBN 20=HII
+LBN 21,LBN 21,,BRTNB,18,none,,,,,,,,,3,LBN 21=HII
+LBN 30,LBN 30,,BRTNB,140,none,,,,,,,,,3,LBN 30=HII
+LBN 32,LBN 32,,BRTNB,65,none,,,,,,,,,3,LBN 32=HII
+LBN 35,LBN 35,,BRTNB,20,none,,,,,,,,,3,LBN 35=HII
+LBN 39,LBN 39,,BRTNB,70,none,,,,,,,,,3,LBN 39=HII
+LBN 68,LBN 68,,BRTNB,35,none,,,,,,,,,3,LBN 68=HII
+LBN 71,LBN 71,,BRTNB,80,none,,,,,,"contains 5: PN G018.1+01.5 MPA J1818-1224, PN G018.2+01.6 DeGaPe 28",,,3,LBN 71=HII
+LBN 83,LBN 83,,BRTNB,10,none,,,,,,,,,2,LBN 83=HII
+LBN 87,LBN 87,,BRTNB,10,none,,,,,,,,,2,LBN 87=HII
+LBN 97,LBN 97,,BRTNB,10,none,,,,,,,,,2,LBN 97=HII
+LBN 98,LBN 98,,REFNB,22,none,,,Mag 772=C (far 16.4'),,,,,,1,LBN 98=RNe
+LBN 128,LBN 128,,BRTNB,10,none,,,,,,,G053.4+00.0=SNR (pos 2.1'),,3,LBN 128=HII
+LBN 156,LBN 156,,BRTNB,22,none,,,,,,,,,3,LBN 156=HII
+LBN 158,LBN 158,,BRTNB,16,none,,,,,,,,,3,LBN 158=HII
+LBN 159,LBN 159,,BRTNB,80,none,,"contains 5: WISE G069.922+01.511, WISE G070.280+01.583",,,,"contains 2: PN G070.2+01.6 2MASS J20011443+3331220, PN G070.0+01.8a IRAS 19581+3320",contains 1: G069.7+01.0,,3,LBN 159=HII
+LBN 164,LBN 164,,BRTNB,33,none,,,,,,,,,3,LBN 164=HII
+LBN 166,LBN 166,,BRTNB,40,none,,,,,,,,,3,LBN 166=HII
+LBN 171,LBN 171,,BRTNB,20,none,,inside 1: WISE G071.764+03.076,,,,,,,3,LBN 171=HII
+LBN 172,LBN 172,,BRTNB,43,none,,,,,,,,,3,LBN 172=HII
+LBN 174,LBN 174,,BRTNB,80,none,,,contains 1: Mag 809,,,contains 1: PN G072.0+02.2 Ou 6,,,3,LBN 174=HII
+LBN 175,LBN 175,,BRTNB,53,none,,,,,,,,,3,LBN 175=HII
+LBN 177,LBN 177,,BRTNB,20,none,,,,,,,,,3,LBN 177=HII
+LBN 179,LBN 179,,BRTNB,25,none,,,,,,,,,3,LBN 179=HII
+LBN 182,LBN 182,,BRTNB,90,none,,,contains 1: Mag 811,,,contains 1: PN G073.4+01.5 IRAS 20084+3604,,,3,LBN 182=HII
+LBN 187,LBN 187,,BRTNB,80,none,,,,,contains 1: Ced 177,contains 1: PN G073.6+02.8 IPHASX J200522.0++36594,,,3,LBN 187=HII
+LBN 189,LBN 189,,BRTNB,60,none,,,,,contains 1: Ced 177,,,,3,LBN 189=HII
+LBN 190,LBN 190,,BRTNB,60,none,,,,,,,,,3,LBN 190=HII
+LBN 192,LBN 192,,BRTNB,10,none,,,,,,,,,3,LBN 192=HII
+LBN 199,LBN 199,,BRTNB,35,none,,,,,,,,,3,LBN 199=HII
+LBN 206,LBN 206,,BRTNB,50,none,,,,,,contains 1: PN G075.5+01.7 Ju 1,,,3,LBN 206=HII
+LBN 208,LBN 208,,BRTNB,120,none,,,,,contains 1: Ced 176a,contains 1: PN G074.8+02.9 StDr 6,,,3,LBN 208=HII
+LBN 213,LBN 213,,BRTNB,20,none,,,,,,,,,3,LBN 213=HII
+LBN 215,LBN 215,,BRTNB,40,none,,,,,,,,,3,LBN 215=HII
+LBN 216,LBN 216,,BRTNB,45,none,,,,,contains 1: Ced 176a,,,,3,LBN 216=HII
+LBN 217,LBN 217,,BRTNB,15,none,,,,,,,,,3,LBN 217=HII
+LBN 223,LBN 223,,BRTNB,20,none,,,,,,,,,3,LBN 223=HII
+LBN 227,LBN 227,,BRTNB,100,none,,,,,,contains 1: PN G077.6+04.3 Pa 6,,,3,LBN 227=HII
+LBN 233,LBN 233,,BRTNB,160,none,,,,,,"contains 3: PN G077.6+04.3 Pa 6, PN G077.5+03.7 KjPn 1",,,3,LBN 233=HII
+LBN 236,LBN 236,,BRTNB,90,none,,contains 1: WISE G078.378+02.785; inside 1: WISE G078.714+03.115,,,,"contains 2: PN G077.7+03.1 KjPn 2, PN G077.5+03.7 KjPn 1",,,3,LBN 236=HII
+LBN 237,LBN 237,,BRTNB,53,none,,,,,,,,,3,LBN 237=HII
+LBN 238,LBN 238,,BRTNB,10,none,,,,,,,,,3,LBN 238=HII
+LBN 239,LBN 239,,BRTNB,60,none,,inside 1: WISE G078.714+03.115,,,,,,,3,LBN 239=HII
+LBN 240,LBN 240,,BRTNB,120,none,,"contains 4: WISE G078.378+02.785, WISE G078.147+01.820",contains 1: Mag 818,,,contains 1: PN G077.7+03.1 KjPn 2,G078.2+02.1=SNR (pos 18.6'),,3,LBN 240=HII
+LBN 241,LBN 241,,BRTNB,40,none,,"inside 2: WISE G078.698+01.902, WISE G078.714+03.115",contains 1: Mag 818,,,,inside 1: G078.2+02.1,,3,LBN 241=HII
+LBN 242,LBN 242,,BRTNB,20,none,,,,,,,,,3,LBN 242=HII
+LBN 243,LBN 243,,BRTNB,30,none,,,,,,,,,3,LBN 243=HII
+LBN 245,LBN 245,,BRTNB,45,none,,,contains 1: Mag 828,,,contains 1: PN G078.9+00.7 Sd 1,,,3,LBN 245=HII
+LBN 249,LBN 249,,BRTNB,50,none,,contains 1: WISE G078.516+01.187; inside 1: WISE G078.698+01.902,,,,,,,3,LBN 249=HII
+LBN 250,LBN 250,,BRTNB,50,none,,,,,,,,,3,LBN 250=HII
+LBN 251,LBN 251,,BRTNB,45,emission,WISE K,WISE G078.964+03.656=K (pos 3.0'); inside 1: WISE G078.714+03.115,contains 1: Mag 815,,,,,,3,LBN 251=HII
+LBN 252,LBN 252,,BRTNB,18,none,,,,,,,,,3,LBN 252=HII
+LBN 253,LBN 253,,BRTNB,20,none,,inside 1: WISE G078.698+01.902,,,,,,,3,LBN 253=HII
+LBN 255,LBN 255,,BRTNB,70,none,,,,,,,,,3,LBN 255=HII
+LBN 256,LBN 256,,BRTNB,12,none,,,,,,,,,3,LBN 256=HII
+LBN 257,LBN 257,,BRTNB,120,none,,"contains 4: WISE G079.293+01.296, WISE G079.296+00.270","contains 2: Mag 831, Mag 828",,,contains 1: PN G078.9+00.7 Sd 1,,,3,LBN 257=HII
+LBN 259,LBN 259,,BRTNB,60,none,,contains 1: WISE G078.964+03.656; inside 1: WISE G078.714+03.115,contains 1: Mag 815,,,,,,3,LBN 259=HII
+LBN 262,LBN 262,,BRTNB,80,none,,,,,,contains 1: PN G079.9+06.4 K 3-56,,,3,LBN 262=HII
+LBN 264,LBN 264,,BRTNB,70,none,,,,,,"contains 2: PN G079.6+05.8 M 4-17, PN G079.9+06.4 K 3-56",,,3,LBN 264=HII
+LBN 265,LBN 265,,BRTNB,40,none,,,,,,,,,3,LBN 265=HII
+LBN 266,LBN 266,,BRTNB,12,none,,,,,,,,,3,LBN 266=HII
+LBN 267,LBN 267,,BRTNB,60,none,,contains 1: WISE G079.293+01.296; inside 1: WISE G080.362+01.212,,,,,,,3,LBN 267=HII
+LBN 271,LBN 271,,BRTNB,40,none,,inside 1: WISE G079.915-00.504,,,,,,,3,LBN 271=HII
+LBN 272,LBN 272,,BRTNB,90,none,,,,,,,,,3,LBN 272=HII
+LBN 273,LBN 273,,BRTNB,22,none,,inside 1: WISE G080.079+02.145,,,,,,,3,LBN 273=HII
+LBN 275,LBN 275,,BRTNB,10,none,,inside 1: WISE G079.915-00.504,,,,,,,3,LBN 275=HII
+LBN 278,LBN 278,,BRTNB,30,none,,,,,,contains 1: PN G080.2+03.8 IPHAS J201954.23+430559.6,,,3,LBN 278=HII
+LBN 279,LBN 279,,BRTNB,70,emission,WISE K,WISE G080.079+02.145=K (pos 12.4'),"contains 4: Mag 825, Mag 822","contains 2: vdB 132, vdB 131",,,,,3,LBN 279=HII
+LBN 284,LBN 284,,BRTNB,25,none,,,,,,,,,3,LBN 284=HII
+LBN 286,LBN 286,,BRTNB,12,none,,inside 1: WISE G080.362+01.212,,,,,,,3,LBN 286=HII
+LBN 288,LBN 288,,BRTNB,45,emission,WISE K,WISE G080.362+01.212=K (pos 19.4'),,,,,,,3,LBN 288=HII
+LBN 291,LBN 291,,BRTNB,10,none,,,,,,,,,3,LBN 291=HII
+LBN 292,LBN 292,,BRTNB,90,none,,,contains 1: Mag 824,,,,,,3,LBN 292=HII
+LBN 294,LBN 294,,BRTNB,70,none,,,,,,,,,3,LBN 294=HII
+LBN 295,LBN 295,,BRTNB,15,none,,,,,,,,,3,LBN 295=HII
+LBN 297,LBN 297,,BRTNB,50,none,,,,,,,,,3,LBN 297=HII
+LBN 299,LBN 299,,BRTNB,50,none,,,,,,,,,3,LBN 299=HII
+LBN 300,LBN 300,,BRTNB,60,none,,,,,,,,,3,LBN 300=HII
+LBN 301,LBN 301,,BRTNB,20,none,,,,,,,,,3,LBN 301=HII
+LBN 302,LBN 302,,BRTNB,40,none,,,,,,,,,3,LBN 302=HII
+LBN 303,LBN 303,,BRTNB,40,none,,,,,,,,,3,LBN 303=HII
+LBN 305,LBN 305,,BRTNB,20,none,,,,,,,,,3,LBN 305=HII
+LBN 309,LBN 309,,BRTNB,42,none,,,contains 1: Mag 832,,,,,,3,LBN 309=HII
+LBN 310,LBN 310,,BRTNB,360,none,,,contains 1: Mag 816,,,"contains 9: PN G081.7+04.5 Br 9, PN G080.2+05.8 PM 1-320",contains 1: G082.2+05.3,,3,LBN 310=HII
+LBN 312,LBN 312,,BRTNB,40,none,,"contains 2: WISE G081.681+00.540, WISE G081.452+00.594; inside 1: WISE G081.920+00.138",,,,,,,3,LBN 312=HII
+LBN 313,LBN 313,,BRTNB,55,none,,,,,,,,,3,LBN 313=HII
+LBN 314,LBN 314,,BRTNB,30,none,,,,,,contains 1: PN G081.7+04.5 Br 9,inside 1: G082.2+05.3,,3,LBN 314=HII
+LBN 315,LBN 315,,BRTNB,90,none,,contains 1: WISE G082.036+02.330,,,,contains 1: PN G082.5+02.4 StDr Objet 2,,,3,LBN 315=HII
+LBN 317,LBN 317,,BRTNB,23,none,,,,,,,,,3,LBN 317=HII
+LBN 320,LBN 320,,BRTNB,90,none,,,,,,,contains 1: G083.0-00.3,,3,LBN 320=HII
+LBN 321,LBN 321,,BRTNB,85,none,,,,,contains 1: Ced 179,contains 1: PN G082.5-06.2 Kn 25,,,3,LBN 321=HII
+LBN 323,LBN 323,,BRTNB,20,none,,,,,,,,,3,LBN 323=HII
+LBN 325,LBN 325,,BRTNB,25,none,,,contains 1: Mag 816,,,,,,3,LBN 325=HII
+LBN 326,LBN 326,,BRTNB,80,none,,,contains 1: Mag 816,,,,,,3,LBN 326=HII
+LBN 330,LBN 330,,BRTNB,40,none,,,,,,contains 1: PN G083.3+02.9 IPHAS J203346.47+450840.1,,,3,LBN 330=HII
+LBN 331,LBN 331,,BRTNB,120,none,,,,,,,,,3,LBN 331=HII
+LBN 332,LBN 332,,BRTNB,40,none,,,,,,,,,3,LBN 332=HII
+LBN 334,LBN 334,,BRTNB,60,none,,,,,,,,,3,LBN 334=HII
+LBN 335,LBN 335,,BRTNB,10,none,,,,,,,,,3,LBN 335=HII
+LBN 336,LBN 336,,BRTNB,60,none,,,,,,contains 1: PN G083.7+05.7 KLSS 2-5,,,3,LBN 336=HII
+LBN 338,LBN 338,,BRTNB,40,none,,,,,,,,,3,LBN 338=HII
+LBN 339,LBN 339,,BRTNB,50,none,,,,,,,,,3,LBN 339=HII
+LBN 343,LBN 343,,BRTNB,40,none,,,,,,,,,3,LBN 343=HII
+LBN 348,LBN 348,,BRTNB,40,none,,inside 1: WISE G085.325-00.789,,,,,,,3,LBN 348=HII
+LBN 349,LBN 349,,BRTNB,45,none,,inside 1: WISE G085.325-00.789,,,,,,,3,LBN 349=HII
+LBN 352,LBN 352,,BRTNB,85,none,,,,,,contains 1: PN G084.9+04.4 Abell 71,,,3,LBN 352=HII
+LBN 354,LBN 354,,BRTNB,60,none,,inside 1: WISE G085.325-00.789,,,,,,,3,LBN 354=HII
+LBN 356,LBN 356,,BRTNB,50,none,,,,,,,,,3,LBN 356=HII
+LBN 358,LBN 358,,BRTNB,60,emission,WISE K,WISE G084.741+03.873=K (pos 9.5'); contains 1: WISE G085.192+03.902,,,,,,,3,LBN 358=HII
+LBN 359,LBN 359,,BRTNB,60,none,,"contains 2: WISE G085.055-00.158, WISE G085.241+00.021; inside 1: WISE G085.325-00.789",,,,,,,3,LBN 359=HII
+LBN 361,LBN 361,,BRTNB,80,none,,,,,,contains 1: PN G084.9+02.1 Br 4,,,3,LBN 361=HII
+LBN 362,LBN 362,,BRTNB,60,none,,"contains 2: WISE G085.192+03.902, WISE G084.741+03.873",,,,contains 1: PN G084.9+04.4 Abell 71,,,3,LBN 362=HII
+LBN 365,LBN 365,,BRTNB,100,none,,,,,,,,,3,LBN 365=HII
+LBN 367,LBN 367,,BRTNB,150,none,,"contains 2: WISE G085.192+03.902, WISE G084.741+03.873",,,,"contains 3: PN G084.9+04.4 Abell 71, PN G086.4+04.0 Pa 55",,,3,LBN 367=HII
+LBN 368,LBN 368,,BRTNB,10,none,,,,,,,,,3,LBN 368=HII
+LBN 370,LBN 370,,BRTNB,60,none,,,,,,,,,3,LBN 370=HII
+LBN 371,LBN 371,,BRTNB,120,none,,"contains 2: WISE G085.241+00.021, WISE G085.055-00.158; inside 1: WISE G085.325-00.789",,,,,"contains 2: G085.9-00.6, G085.4+00.7",,3,LBN 371=HII
+LBN 372,LBN 372,,BRTNB,30,none,,,,,,,,,3,LBN 372=HII
+LBN 375,LBN 375,,BRTNB,25,none,,,,,,,,,3,LBN 375=HII
+LBN 376,LBN 376,,BRTNB,50,none,,,,,,,,,3,LBN 376=HII
+LBN 377,LBN 377,,BRTNB,105,none,,,,,,,,,3,LBN 377=HII
+LBN 378,LBN 378,,BRTNB,90,none,,inside 1: WISE G085.325-00.789,,,,,contains 1: G085.9-00.6,,3,LBN 378=HII
+LBN 381,LBN 381,,BRTNB,100,none,,,,,,contains 1: PN G086.1+05.4 We 1-10,,,3,LBN 381=HII
+LBN 382,LBN 382,,BRTNB,240,none,,,contains 1: Mag 829,contains 1: vdB 134,,"contains 3: PN G086.1+05.4 We 1-10, PN G086.4+04.0 Pa 55",,,3,LBN 382=HII
+LBN 383,LBN 383,,BRTNB,20,none,,,,,,,,,3,LBN 383=HII
+LBN 384,LBN 384,,BRTNB,120,none,,,,,,,contains 1: G085.9-00.6,,3,LBN 384=HII
+LBN 385,LBN 385,,BRTNB,70,none,,,,,,contains 1: PN G086.2-01.2 Ra 5,,,3,LBN 385=HII
+LBN 386,LBN 386,,BRTNB,50,none,,,,,,,,,3,LBN 386=HII
+LBN 387,LBN 387,,BRTNB,80,none,,,,,,,,,3,LBN 387=HII
+LBN 389,LBN 389,,BRTNB,15,none,,,,,,contains 1: PN G086.9-03.4 Ou 5,,,3,LBN 389=HII
+LBN 390,LBN 390,,BRTNB,20,none,,,,,,,,,3,LBN 390=HII
+LBN 393,LBN 393,,BRTNB,25,none,,,,,,,,,3,LBN 393=HII
+LBN 400,LBN 400,,BRTNB,90,none,,,,,,,,,3,LBN 400=HII
+LBN 401,LBN 401,,BRTNB,100,none,,,,,,,,,3,LBN 401=HII
+LBN 402,LBN 402,,BRTNB,60,none,,,,,,,,,3,LBN 402=HII
+LBN 421,LBN 421,,BRTNB,30,none,,,,,,,,,3,LBN 421=HII
+LBN 423,LBN 423,,BRTNB,12,none,,inside 1: WISE G094.494-01.513,,,,,,,3,LBN 423=HII
+LBN 429,LBN 429,,BRTNB,100,none,,,,,,,,,3,LBN 429=HII
+LBN 430,LBN 430,,BRTNB,50,none,,,,,,,,,3,LBN 430=HII
+LBN 437,LBN 437,Gecko Nebula,REFNB,75,none,,,contains 1: Mag 896,,,,,,2,LBN 437=RNe
+LBN 438,LBN 438,,BRTNB,30,none,,,,,,,,,2,LBN 438=HII
+LBN 445,LBN 445,,BRTNB,60,none,,,,,,,,,3,LBN 445=HII
+LBN 453,LBN 453,,BRTNB,100,none,,,,,,,,,3,LBN 453=HII
+LBN 455,LBN 455,,BRTNB,150,emission,WISE K,WISE G099.484+03.801=K (pos 3.1'),contains 1: Mag 863,contains 1: vdB 142,,contains 1: PN G098.9+03.0 IPHASX J214032.5+564751,,,3,LBN 455=HII
+LBN 456,LBN 456,,BRTNB,10,none,,inside 1: WISE G099.484+03.801,,,,,,,3,LBN 456=HII
+LBN 457,LBN 457,,BRTNB,90,none,,inside 1: WISE G099.484+03.801,,,,,,,3,LBN 457=HII
+LBN 460,LBN 460,,BRTNB,35,none,,,,inside 1: vdB 156,,,,,2,LBN 460=HII
+LBN 462,LBN 462,,BRTNB,30,none,,,,inside 1: vdB 156,,,,,2,LBN 462=HII
+LBN 471,LBN 471,,BRTNB,30,emission,WISE K,WISE G102.877-00.695=K (pos 4.8'),,,,,,,3,LBN 471=HII
+LBN 472,LBN 472,,BRTNB,30,reflection,Magakian C,,Mag 858=C (desig 0.1'),,,,,,1,LBN 472=Be*
+LBN 477,LBN 477,,BRTNB,40,none,,,,inside 1: vdB 156,,,,,2,LBN 477=HII
+LBN 479,LBN 479,,BRTNB,45,none,,,,,,,,,3,LBN 479=HII
+LBN 485,LBN 485,,BRTNB,10,none,,,,,,,,,3,LBN 485=HII
+LBN 491,LBN 491,,BRTNB,13,none,,,,,,,,,3,LBN 491=HII
+LBN 527,LBN 527,,BRTNB,14,none,,,,,,,,,3,LBN 527=HII
+LBN 533,LBN 533,,BRTNB,27,none,,,,,,,,,3,LBN 533=HII
+LBN 536,LBN 536,,BRTNB,80,none,,contains 1: WISE G111.286-00.660,,,,contains 1: PN G110.6-01.2 WeSb 6,,,3,LBN 536=HII
+LBN 540,LBN 540,,BRTNB,60,none,,contains 1: WISE G111.286-00.660,,,,,,,3,LBN 540=HII
+LBN 544,LBN 544,,BRTNB,20,none,,,,,,,,,3,LBN 544=HII
+LBN 561,LBN 561,,BRTNB,15,none,,,,,,,,,2,LBN 561=HII
+LBN 563,LBN 563,,BRTNB,60,none,,,,,,,,,2,LBN 563=HII
+LBN 564,LBN 564,,BRTNB,70,none,,,,,,,,,2,LBN 564=HII
+LBN 580,LBN 580,,BRTNB,10,none,,inside 1: WISE G118.345+04.856,,,,,,,3,LBN 580=HII
+LBN 584,LBN 584,,BRTNB,35,emission,WISE K,WISE G118.345+04.856=K (pos 18.2'),,,"contains 2: Ced 214b, Ced 214a",,,,3,LBN 584=HII
+LBN 586,LBN 586,,BRTNB,35,emission,WISE K,WISE G118.345+04.856=K (pos 11.9'),,,,,,,3,LBN 586=HII
+LBN 587,LBN 587,,BRTNB,95,none,,,,,Ced 215=C (pos 10.1'),,,,3,LBN 587=HII
+LBN 588,LBN 588,,BRTNB,25,none,,inside 1: WISE G118.345+04.856,,,contains 1: Ced 214b,,,,3,LBN 588=HII
+LBN 592,LBN 592,,BRTNB,20,emission,WISE K,WISE G119.437-00.916=K (pos 6.5'),,,,,,,3,LBN 592=HII
+LBN 607,LBN 607,,BRTNB,60,none,,,,,,contains 1: PN G122.1-04.9 Abell 2,,,2,LBN 607=HII
+LBN 608,LBN 608,,BRTNB,10,none,,,,,,,,,2,LBN 608=HII
+LBN 609,LBN 609,,BRTNB,20,none,,,,,,,,,2,LBN 609=HII
+LBN 611,LBN 611,,BRTNB,10,none,,,,,,,,,2,LBN 611=HII
+LBN 612,LBN 612,,BRTNB,13,none,,,contains 1: Mag 14,,,,,,2,LBN 612=HII
+LBN 646,LBN 646,,BRTNB,13,none,,contains 1: WISE G133.781+01.428,,,inside 1: Ced 6c,,,,3,LBN 646=HII
+LBN 647,LBN 647,,BRTNB,20,none,,,,,contains 1: Ced 6a; inside 1: Ced 6c,,,,3,LBN 647=HII
+LBN 653,LBN 653,,BRTNB,10,none,,,contains 1: Mag 21,,,,,,1,LBN 653=HII
+LBN 656,LBN 656,,BRTNB,55,none,,inside 1: WISE G134.970+00.699,,,,,,,3,LBN 656=HII
+LBN 657,LBN 657,,BRTNB,15,none,,inside 1: WISE G134.970+00.699,,,,,,,3,LBN 657=HII
+LBN 670,LBN 670,,BRTNB,25,none,,,,,,,,,3,LBN 670=HII
+LBN 672,LBN 672,,BRTNB,120,none,,contains 1: WISE G136.884+00.911,"contains 2: Mag 29, Mag 30",,"Ced 9a=e (pos 24.3'); contains 3: Ced 9c, Ced 9b",,,,3,LBN 672=HII
+LBN 673,LBN 673,,BRTNB,25,none,,,,,,,,,3,LBN 673=HII
+LBN 676,LBN 676,,BRTNB,20,none,,,,,,,,,3,LBN 676=HII
+LBN 705,LBN 705,,BRTNB,25,none,,contains 1: WISE G150.596-00.955,,,contains 1: Ced 25,,,,4,LBN 705=HII
+LBN 748,LBN 748,,BRTNB,40,none,,,,,,,,,1,LBN 748=HII
+LBN 752,LBN 752,,BRTNB,300,emission,WISE K,WISE G159.957-12.738=K (pos 43.8'),,,Ced 26=E (pos 41.5'),,,,3,LBN 752=HII
+LBN 770,LBN 770,,BRTNB,90,reflection,vdB,,"contains 4: Mag 52, Mag 53",vdB 21=refl (pos 10.3'); vdB 22=refl (pos 15.7'); vdB 23=refl (pos 21.1'); contains 1: vdB 20,"Ced 19f=c (pos 11.0'); contains 11: Ced 19d, Ced 19c; inside 1: Ced 19g",,,,1,LBN 770=HII
+LBN 777,LBN 777,Baby Eagle Nebula,REFNB,20,none,,,,,,,,,3,LBN 777=RNe
+LBN 791,LBN 791,,BRTNB,100,none,,contains 1: WISE G172.080-02.258,contains 1: Mag 95,contains 1: vdB 34,contains 1: Ced 42,,,,3,LBN 791=HII
+LBN 794,LBN 794,,BRTNB,55,none,,,,,,,,,3,LBN 794=HII
+LBN 796,LBN 796,,BRTNB,240,none,,"contains 2: WISE G172.080-02.258, WISE G173.588-01.606","contains 3: Mag 95, Mag 92","contains 2: vdB 34, vdB 39","contains 2: Ced 42, Ced 43",,,,3,LBN 796=HII
+LBN 801,LBN 801,,BRTNB,90,none,,,contains 1: Mag 305,,,,,,2,LBN 801=HII
+LBN 803,LBN 803,,BRTNB,12,none,,,,,,,,,3,LBN 803=HII
+LBN 811,LBN 811,,BRTNB,60,none,,,,,,,,,2,LBN 811=HII
+LBN 827,LBN 827,,REFNB,10,none,,inside 1: WISE G182.349+00.148,,,,,,,3,LBN 827=RNe
+LBN 829,LBN 829,,BRTNB,22,none,,,,,,,,,4,LBN 829=HII
+LBN 835,LBN 835,,BRTNB,20,none,,,,,,,,,4,LBN 835=HII
+LBN 836,LBN 836,,BRTNB,80,none,,,,,,,,,4,LBN 836=HII
+LBN 845,LBN 845,,REFNB,40,none,,inside 1: WISE G189.009+04.018,,,,,,,3,LBN 845=RNe
+LBN 856,LBN 856,,BRTNB,15,none,,,,,,,,,3,LBN 856=HII
+LBN 862,LBN 862,,BRTNB,30,emission,WISE K,WISE G194.138-01.996=K (pos 6.0'),,,contains 1: Ced 64,,,,3,LBN 862=HII
+LBN 864,LBN 864,,BRTNB,30,emission,WISE K,WISE G194.138-01.996=K (pos 0.0'),,,contains 1: Ced 64,,,,3,LBN 864=HII
+LBN 865,LBN 865,,BRTNB,270,emission,WISE K,WISE G195.335-12.122=K (pos 17.7'),,,contains 1: Ced 54,contains 1: PN G196.6-10.9 NGC 2022,,,3,LBN 865=HII
+LBN 871,LBN 871,,BRTNB,30,none,,,,,,,,,4,LBN 871=HII
+LBN 872,LBN 872,,BRTNB,40,none,,,,,,,,,4,LBN 872=HII
+LBN 878,LBN 878,,BRTNB,30,none,,,contains 1: Mag 144,,contains 1: Ced 59,,,,3,LBN 878=HII
+LBN 880,LBN 880,,BRTNB,40,none,,,,,,,,,4,LBN 880=HII
+LBN 881,LBN 881,,BRTNB,45,none,,,,,,,,,4,LBN 881=HII
+LBN 882,LBN 882,,BRTNB,40,none,,,,,,,,,4,LBN 882=HII
+LBN 883,LBN 883,,BRTNB,40,none,,,,,,,,,4,LBN 883=HII
+LBN 884,LBN 884,,BRTNB,50,none,,,,,,,,,4,LBN 884=HII
+LBN 885,LBN 885,,BRTNB,70,none,,,contains 1: Mag 103,,,,,,3,LBN 885=HII
+LBN 888,LBN 888,,BRTNB,55,none,,,,,,,,,4,LBN 888=HII
+LBN 890,LBN 890,,BRTNB,120,none,,,,,,,,,3,LBN 890=HII
+LBN 899,LBN 899,,BRTNB,30,none,,contains 1: WISE G201.535+01.597,,,,,,,3,LBN 899=HII
+LBN 906,LBN 906,,BRTNB,40,none,,,,,,,,,2,LBN 906=HII
+LBN 907,LBN 907,,BRTNB,10,none,,,,inside 1: vdB 36,,,,,1,LBN 907=HII
+LBN 909,LBN 909,,BRTNB,35,none,,,,,,,,,1,LBN 909=HII
+LBN 910,LBN 910,,BRTNB,45,none,,,,inside 1: vdB 36,,,,,1,LBN 910=HII
+LBN 912,LBN 912,,BRTNB,45,emission,WISE K,WISE G202.968+02.083=K (pos 5.7'),,,Ced 84b=E (pos 5.5'),,,,3,LBN 912=HII
+LBN 915,LBN 915,,BRTNB,60,none,,,,inside 1: vdB 36,,,,,1,LBN 915=HII
+LBN 917,LBN 917,,BRTNB,70,none,,,,,,,,,1,LBN 917=HII
+LBN 919,LBN 919,,BRTNB,50,none,,,,inside 1: vdB 36,,,,,1,LBN 919=HII
+LBN 922,LBN 922,,BRTNB,180,none,,contains 1: WISE G202.968+02.083,contains 1: Mag 210,,"contains 4: Ced 83, Ced 84a",contains 1: PN G204.8+02.7 Ri 1,,,3,LBN 922=HII
+LBN 924,LBN 924,,BRTNB,15,none,,,,,,,,,3,LBN 924=HII
+LBN 932,LBN 932,,BRTNB,55,none,,,contains 1: Mag 203,contains 1: vdB 81,contains 1: Ced 79,,inside 1: G205.5+00.5,,3,LBN 932=HII
+LBN 933,LBN 933,,REFNB,420,reflection,"Magakian C,CN?",contains 1: WISE G206.466-16.349,"Mag 152=C,CN? (desig 6.6'); contains 19: Mag 153, Mag 149","contains 9: vdB 60, vdB 59","contains 12: Ced 55v, Ced 55t",,,,3,LBN 933=RNe
+LBN 934,LBN 934,,BRTNB,140,none,,,"contains 5: Mag 152, Mag 153","contains 2: vdB 60, vdB 59","contains 4: Ced 55v, Ced 55t",,,,3,LBN 934=HII
+LBN 935,LBN 935,,BRTNB,15,none,,,,,inside 1: Ced 55h,,,,1,LBN 935=HII
+LBN 936,LBN 936,,BRTNB,11,none,,,,,,,inside 1: G205.5+00.5,,3,LBN 936=HII
+LBN 937,LBN 937,,BRTNB,200,none,,,,inside 1: vdB 36,,,,,1,LBN 937=HII
+LBN 941,LBN 941,,BRTNB,18,none,,,,,,,,,3,LBN 941=HII
+LBN 942,LBN 942,,BRTNB,100,none,,,,inside 1: vdB 36,,,,,1,LBN 942=HII
+LBN 943,LBN 943,,BRTNB,30,none,,,,,,,inside 1: G205.5+00.5,,3,LBN 943=HII
+LBN 945,LBN 945,,BRTNB,90,none,,,,inside 1: vdB 36,,,,,1,LBN 945=HII
+LBN 947,LBN 947,,BRTNB,60,none,,,,,,,inside 1: G205.5+00.5,,3,LBN 947=HII
+LBN 950,LBN 950,,BRTNB,70,none,,,contains 1: Mag 120,,,,,,3,LBN 950=HII
+LBN 951,LBN 951,,BRTNB,15,none,,,,,,,inside 1: G205.5+00.5,,3,LBN 951=HII
+LBN 952,LBN 952,,BRTNB,200,none,,,"contains 2: Mag 208, Mag 207",,"contains 2: Ced 85, Ced 82",,inside 1: G205.5+00.5,,3,LBN 952=HII
+LBN 955,LBN 955,,BRTNB,40,none,,,,,,,,,3,LBN 955=HII
+LBN 958,LBN 958,,BRTNB,60,none,,,,,,,,,4,LBN 958=HII
+LBN 960,LBN 960,,BRTNB,30,none,,,,inside 1: vdB 36,,,,,3,LBN 960=PM*
+LBN 961,LBN 961,,BRTNB,30,none,,,,inside 1: vdB 36,,,,,1,LBN 961=HII
+LBN 962,LBN 962,,BRTNB,50,none,,,,,,,,,4,LBN 962=HII
+LBN 964,LBN 964,,BRTNB,110,none,,,,inside 1: vdB 36,,,,,1,LBN 964=HII
+LBN 967,LBN 967,,BRTNB,15,none,,,,,,,,,4,LBN 967=HII
+LBN 968,LBN 968,,REFNB,20,none,,,,inside 1: vdB 36,,,,,3,LBN 968=RNe
+LBN 969,LBN 969,,BRTNB,15,none,,,,inside 1: vdB 36,,,,,1,LBN 969=HII
+LBN 971,LBN 971,,BRTNB,25,none,,,,,,,,,3,LBN 971=HII
+LBN 972,LBN 972,,BRTNB,10,none,,,,,,,,,3,LBN 972=HII
+LBN 973,LBN 973,,BRTNB,20,none,,,,,,,,,3,LBN 973=HII
+LBN 976,LBN 976,,BRTNB,160,none,,,,,,,,,3,LBN 976=HII
+LBN 982,LBN 982,,BRTNB,50,none,,,,,,,,,4,LBN 982=HII
+LBN 985,LBN 985,,BRTNB,60,none,,,,,,,,,4,LBN 985=HII
+LBN 986,LBN 986,,BRTNB,20,none,,inside 1: WISE G212.021-01.309,,,,,,,3,LBN 986=HII
+LBN 987,LBN 987,,BRTNB,20,emission,WISE K,WISE G212.021-01.309=K (pos 7.0'),,,,,,,3,LBN 987=HII
+LBN 988,LBN 988,,BRTNB,180,none,,,,,,,,,4,LBN 988=HII
+LBN 989,LBN 989,,BRTNB,60,none,,,,,,,,,4,LBN 989=HII
+LBN 999,LBN 999,,REFNB,15,reflection,Magakian C,,Mag 177=C (desig 6.4'),,,,,,3,LBN 999=RNe
+LBN 1022,LBN 1022,,REFNB,22,none,,,Mag 223=C (far 19.1'),,,,,,2,LBN 1022=RNe
+LBN 1036,LBN 1036,,BRTNB,60,none,,,,,,"contains 2: PN G225.4+00.4 PN We 2-37, PN G225.2+00.1 PHR J0714-1051",,,3,LBN 1036=HII
+LBN 1038,LBN 1038,,BRTNB,15,none,,inside 1: WISE G224.895-02.059,,,,,,,2,LBN 1038=HII
+LBN 1054,LBN 1054,,BRTNB,60,none,,,,,,contains 1: PN G235.3-03.9 M 1-12,,,4,LBN 1054=HII
+LBN 1057,LBN 1057,,BRTNB,33,none,,,,,,,,,4,LBN 1057=HII
+LBN 1060,LBN 1060,,BRTNB,180,none,,,"contains 8: Mag 270, Mag 269",,,contains 1: PN G238.1-04.6 PHR J0722-2431,,,4,LBN 1060=HII
+LBN 1061,LBN 1061,,BRTNB,20,none,,,,,,,,,4,LBN 1061=HII
+LBN 1066,LBN 1066,,BRTNB,10,none,,inside 1: WISE G243.244+00.406,,,,,,,3,LBN 1066=HII
+LBN 1071,LBN 1071,,BRTNB,80,none,,,,,,,,,3,LBN 1071=HII
+LBN 1073,LBN 1073,,BRTNB,50,none,,,,,,,,,3,LBN 1073=HII
+LBN 1074,LBN 1074,,BRTNB,70,none,,,,,,,,,3,LBN 1074=HII
+LBN 1075,LBN 1075,,BRTNB,60,none,,,,,,,,,3,LBN 1075=HII
+LBN 1076,LBN 1076,,BRTNB,70,none,,,,,,,,,3,LBN 1076=HII
+LBN 1078,LBN 1078,,BRTNB,210,none,,,,,,,,,3,LBN 1078=HII
+LBN 1083,LBN 1083,,BRTNB,300,none,,,,,,,,,4,LBN 1083=HII
+LBN 1085,LBN 1085,,BRTNB,20,none,,,,,,,,,3,LBN 1085=HII
+LBN 1094,LBN 1094,,REFNB,50,reflection,Magakian C,,Mag 645=C (desig 20.2'); contains 1: Mag 644,inside 1: vdB 99,contains 1: Ced 125d,,,,1,LBN 1094=RNe
+LBN 1095,LBN 1095,,BRTNB,60,none,,,,inside 1: vdB 99,,,,,1,LBN 1095=HII
+LBN 1100,LBN 1100,,BRTNB,30,none,,,,inside 1: vdB 107,,,,,4,LBN 1100=HII
+LBN 1102,LBN 1102,,BRTNB,80,none,,,,inside 1: vdB 107,,,,,4,LBN 1102=HII
+LBN 1105,LBN 1105,,BRTNB,12,none,,,,inside 1: vdB 104,inside 1: Ced 130,,,,4,LBN 1105=HII
+LBN 1106,LBN 1106,,BRTNB,20,none,,,,inside 1: vdB 104,inside 1: Ced 130,,,,4,LBN 1106=HII
+LBN 1114,LBN 1114,,BRTNB,220,none,,,"contains 4: Mag 655, Mag 660","contains 4: vdB 100, vdB 101","Ced 128=C (pos 43.3'); contains 3: Ced 129a, Ced 129b",,,,2,LBN 1114=HII
+LBN 1115,LBN 1115,,BRTNB,20,none,,,contains 1: Mag 662,contains 1: vdB 103,inside 1: Ced 129c,,,,1,LBN 1115=HII
+LBN 1117,LBN 1117,,BRTNB,80,none,,"contains 13: WISE G356.232+00.049, WISE G356.310-00.206",,,contains 1: Ced 147,"contains 4: PN G356.1+00.0 GPSR5 356.144+0.053, PN G355.7+00.1 MGE 355.7638+00.1424","contains 2: G355.6-00.0, G356.3-00.3",,3,LBN 1117=HII
+LBN 1120,LBN 1120,,BRTNB,23,emission,WISE K,WISE G358.464-01.897=K (pos 7.0'),contains 1: Mag 728,,,contains 1: PN G358.5-01.7 JaSt 64,,,4,LBN 1120=HII
+LBN 1122,LBN 1122,,BRTNB,60,none,,,,,,,,,3,LBN 1122=HII
+NGC 6523,"M 8, NGC 6523, NGC 6533, LBN 25","Dragon Nebula, Hourglass Nebula, Lagoon Nebula",BRTNB,90,emission,WISE K,"WISE G006.100-01.263=K (pos 9.6'); contains 6: WISE G005.987-01.191, WISE G006.142-00.641",,,Ced 152a=E (desig 1.0'),"contains 4: PN G005.6-01.1 IRAS 17597-2441, PN G005.9-01.6 IRAS 18025-2438",contains 1: G005.4-01.2,,2,"M 8=OpC, NGC 6523=Cl*, LBN 25=OpC"
+NGC 6611,"M 16, NGC 6611, LBN 67",Eagle Nebula,BRTNB,120,none,,"contains 12: WISE G016.993+00.873, WISE G017.414+00.377",,,Ced 159=E (desig 2.2'),"contains 11: PN G017.3+00.5 HRDS G017.364+0.519, PN G016.4+01.0 ","contains 2: G016.7+00.1, G017.0-00.0",,3,"M 16=OpC, NGC 6611=OpC, LBN 67=OpC"
+NGC 6618,"M 17, NGC 6618","Checkmark Nebula, Horseshoe Nebula, Lobster Nebula, Swan Nebula, Swan or Omega Nebula, omega Nebula",BRTNB,12.6,none,,inside 1: WISE G015.097-00.729,,,Ced 161=E (desig 0.1'),,,,,"M 17=OpC, NGC 6618=OpC"
+NGC 6514,"M 20, NGC 6514, LBN 27",Trifid Nebula,BRTNB,28,emission,WISE K,WISE G007.015-00.271=K (pos 4.3'),contains 1: Mag 740,,Ced 151=E (desig 3.8'),,contains 1: G007.0-00.1,,3,"M 20=OpC, NGC 6514=OpC, LBN 27=OpC"
+NGC 1976,"M 42, NGC 1976, LBN 974","Great Orion Nebula, Orion Nebula, Trapezium Cluster",CL+NB,90,emission,WISE K,"WISE G209.107-19.510=K (pos 9.3'); contains 2: WISE G209.037-19.377, WISE G208.921-19.268",,inside 1: vdB 36,"Ced 55d=E (desig 0.6'); contains 6: Ced 55g, Ced 55a",,,,3,"M 42=HII, NGC 1976=HII, LBN 974=HII"
+NGC 1982,"M 43, NGC 1982","De Mairan's Nebula, De Mairans Nebula, Mairan's Nebula",BRTNB,20,emission,WISE K,WISE G208.921-19.268=K (pos 0.4'); contains 1: WISE G209.037-19.377; inside 1: WISE G209.107-19.510,,inside 1: vdB 36,Ced 55g=C+E (desig 0.1'); inside 1: Ced 55d,,,,,"M 43=HII, NGC 1982=HII"
+NGC 2068,"M 78, NGC 2068, vdB 59",,REFNB,6,reflection,Magakian C; vdB,,Mag 151=C (desig 1.0'),vdB 59=refl (desig 0.6'),Ced 55u=C (desig 1.5'); inside 1: Ced 55t,,,,,"M 78=RNe, NGC 2068=RNe, vdB 59=Y*O"
+NGC 248,NGC 248,,CL+NB,1.4,none,,,,,,,,,,NGC 248=Cl*
+NGC 249,NGC 249,,BRTNB,1.1,none,,,,,,,,,,NGC 249=HII
+NGC 261,NGC 261,,BRTNB,1.3,none,,,,,,,,,,NGC 261=HII
+NGC 460,NGC 460,,CL+NB,2.6,none,,,,,,,,,,NGC 460=Cl*
+NGC 588,NGC 588,,BRTNB,0.6,none,,,,,,,,,,NGC 588=HII
+NGC 595,NGC 595,,BRTNB,1.73,none,,,,,,,,,,NGC 595=HII
+NGC 604,NGC 604,,BRTNB,1.93,none,,,,,,,,,,NGC 604=HII
+NGC 896,NGC 896,,BRTNB,10,none,,,,,inside 1: Ced 6c,,,,,NGC 896=ISM
+NGC 1333,"NGC 1333, vdB 17, LBN 741",Embryo Nebula,CL+NB,19.5,reflection,Magakian C; vdB,,Mag 44=C (desig 3.8'); contains 1: Mag 41,vdB 17=refl (desig 5.9'),Ced 16=C (desig 4.6'),,,,1,"NGC 1333=OpC, vdB 17=Or*, LBN 741=OpC"
+NGC 1432,"NGC 1432, vdB 21, LBN 772",Maia Nebula,BRTNB,60,reflection,Magakian C; vdB,,"Mag 52=C (desig 0.1'); contains 3: Mag 51, Mag 53","vdB 21=refl (desig 0.2'); contains 3: vdB 20, vdB 22","Ced 19f=c (desig 0.7'); Ced 19e=c (pos 10.5'); contains 5: Ced 19h, Ced 19c; inside 1: Ced 19g",,,,1,"NGC 1432=HII, vdB 21=PM*, LBN 772=HII"
+NGC 1435,"NGC 1435, vdB 22","Merope Nebula, Tempel's Nebula",BRTNB,30,reflection,Magakian C; vdB,,Mag 53=C (desig 11.4'),vdB 22=refl (desig 11.3'),"Ced 19j=C (desig 2.7'); contains 2: Ced 19i, Ced 19k; inside 1: Ced 19g",,,,,"NGC 1435=ISM, vdB 22=Be*"
+NGC 1491,"NGC 1491, LBN 704",,BRTNB,9,emission,WISE K,WISE G150.596-00.955=K (pos 0.4'),,,Ced 25=E (desig 0.7'),,,,3,"NGC 1491=HII, LBN 704=HII"
+NGC 1499,"NGC 1499, LBN 756",California Nebula,BRTNB,160,none,,inside 1: WISE G159.957-12.738,,,Ced 26=E (desig 3.6'),,,,3,"NGC 1499=HII, LBN 756=HII"
+NGC 1555,"NGC 1555, vdB 28","Hind's Nebula, Hind's Variable Nebula",REFNB,1.82,reflection,Magakian CN; vdB,,Mag 66=CN (desig 0.5'),vdB 28=refl (desig 0.4'),Ced 32b=c (desig 1.5'); Ced 32c=c (pos 0.2'),,,,,"NGC 1555=HH, vdB 28=TT*"
+NGC 1579,"NGC 1579, LBN 766",,CL+NB,10.2,reflection,Magakian C,,Mag 70=C (desig 0.3'),,Ced 35=C (desig 1.1'),,,,1,"NGC 1579=OpC, LBN 766=HII"
+NGC 1624,"NGC 1624, LBN 722",,CL+NB,3,none,,inside 1: WISE G155.372+02.613,,,Ced 37=E (desig 2.0'),,,,3,"NGC 1624=OpC, LBN 722=HII"
+NGC 1714,NGC 1714,,CL+NB,1.1,none,,,,,,,,,,NGC 1714=EmO
+NGC 1715,NGC 1715,,BRTNB,1.1,none,,,,,,,,,,NGC 1715=EmO
+NGC 1722,NGC 1722,,CL+NB,2.5,none,,,,,,,,,,NGC 1722=HII
+NGC 1727,NGC 1727,,CL+NB,2.8,none,,,,,,,,,,NGC 1727=HII
+NGC 1736,NGC 1736,,BRTNB,1.9,none,,,,,,,,,,NGC 1736=EmO
+NGC 1737,NGC 1737,,BRTNB,1.1,none,,,,,,,,,,NGC 1737=HII
+NGC 1743,NGC 1743,,BRTNB,0.95,none,,,,,,,,,,NGC 1743=Cl*
+NGC 1745,NGC 1745,,BRTNB,1.2,none,,,,,,,,,,NGC 1745=Cl*
+NGC 1760,NGC 1760,,BRTNB,5.1,none,,,,,,,,,,NGC 1760=HII
+NGC 1763,NGC 1763,,CL+NB,5.2,none,,,,,,,,,,NGC 1763=As*
+NGC 1769,NGC 1769,,BRTNB,4.1,none,,,,,,,,,,NGC 1769=As*
+NGC 1770,NGC 1770,,CL+NB,4.1,none,,,,,,,,,,NGC 1770=HII
+NGC 1773,NGC 1773,,BRTNB,2.7,none,,,,,,,,,,NGC 1773=HII
+NGC 1788,"NGC 1788, vdB 33, LBN 916",,REFNB,2,reflection,Magakian C; vdB,,Mag 90=C (desig 1.0'),vdB 33=refl (desig 0.9'); inside 1: vdB 36,Ced 40=C (desig 0.5'),,,,1,"NGC 1788=RNe, vdB 33=TT*, LBN 916=RNe"
+NGC 1814,NGC 1814,,CL+NB,1.2,none,,,,,,,,,,NGC 1814=Cl*
+NGC 1829,NGC 1829,,CL+NB,1.8,none,,,,,,,,,,NGC 1829=Cl*
+NGC 1833,NGC 1833,,CL+NB,1.6,none,,,,,,,,,,NGC 1833=EmO
+NGC 1858,NGC 1858,,CL+NB,4.4,none,,,,,,,,,,NGC 1858=Cl*
+NGC 1869,NGC 1869,,CL+NB,2,none,,,,,,,,,,NGC 1869=As*
+NGC 1871,NGC 1871,,CL+NB,2.3,none,,,,,,,,,,NGC 1871=As*
+NGC 1873,NGC 1873,,CL+NB,2.8,none,,,,,,,,,,NGC 1873=As*
+NGC 1874,NGC 1874,,CL+NB,1.4,none,,,,,,,,,,NGC 1874=Cl*
+NGC 1876,NGC 1876,,CL+NB,1.5,none,,,,,,,,,,NGC 1876=Cl*
+NGC 1877,NGC 1877,,BRTNB,1.1,none,,,,,,,,,,NGC 1877=Cl*
+NGC 1880,NGC 1880,,BRTNB,1.2,none,,,,,,,,,,NGC 1880=Cl*
+NGC 1895,NGC 1895,,BRTNB,1.4,none,,,,,,,,,,NGC 1895=Cl*
+NGC 1899,NGC 1899,,BRTNB,1.1,none,,,,,,,,,,NGC 1899=HII
+NGC 1910,NGC 1910,,CL+NB,3.6,none,,,,,,,,,,NGC 1910=As*
+NGC 1914,NGC 1914,,CL+NB,1.5,none,,,,,,,,,,NGC 1914=As*
+NGC 1919,NGC 1919,,BRTNB,1.4,none,,,,,,,,,,NGC 1919=Cl*
+NGC 1920,NGC 1920,,BRTNB,1.2,none,,,,,,,,,,NGC 1920=Cl*
+NGC 1923,NGC 1923,,CL+NB,0.95,none,,,,,,,,,,NGC 1923=As*
+NGC 1931,"NGC 1931, LBN 810",,CL+NB,4.8,none,,inside 1: WISE G173.937+00.298,,,Ced 49=- (desig 0.3'),,,,3,"NGC 1931=OpC, LBN 810=OpC"
+NGC 1934,NGC 1934,,CL+NB,1.9,none,,,,,,,,,,NGC 1934=ISM
+NGC 1941,NGC 1941,,CL+NB,0.9,none,,,,,,,,,,NGC 1941=Cl*
+NGC 1945,NGC 1945,,BRTNB,10,none,,,,,,,,,,NGC 1945=EmO
+NGC 1948,NGC 1948,,CL+NB,7,none,,,,,,,,,,NGC 1948=As*
+NGC 1949,NGC 1949,,BRTNB,0.95,none,,,,,,,,,,NGC 1949=Cl*
+NGC 1955,NGC 1955,,BRTNB,4,none,,,,,,,,,,NGC 1955=As*
+NGC 1973,NGC 1973,,BRTNB,5,none,,,,inside 1: vdB 36,Ced 55b=c (desig 0.9'); inside 1: Ced 55e,,,,,NGC 1973=GNe
+NGC 1975,NGC 1975,,BRTNB,10,none,,,,inside 1: vdB 36,Ced 55c=- (desig 0.6'); contains 1: Ced 55b; inside 1: Ced 55e,,,,,NGC 1975=GNe
+NGC 1977,NGC 1977,the Running Man Nebula,CL+NB,10.2,none,,,,inside 1: vdB 36,Ced 55e=C+E (desig 2.4'); inside 1: Ced 55d,,,,,NGC 1977=OpC
+NGC 1980,NGC 1980,Lower Sword,CL+NB,14,none,,inside 1: WISE G209.107-19.510,,inside 1: vdB 36,Ced 55f=e (desig 1.1'); inside 1: Ced 55d,,,,,NGC 1980=OpC
+NGC 1981,NGC 1981,Upper Sword,CL+NB,9,none,,,,inside 1: vdB 36,,,,,,NGC 1981=OpC
+NGC 1985,NGC 1985,,REFNB,0.68,reflection,Magakian C,,Mag 117=C (desig 0.1'),,Ced 57=- (desig 0.4'),,,,,NGC 1985=RNe
+NGC 1999,"NGC 1999, vdB 46, LBN 979",,REFNB,2,reflection,Magakian C; vdB,,Mag 114=C (desig 0.2'),vdB 46=refl (desig 0.1'); inside 1: vdB 36,Ced 55i=- (desig 0.7'),,,,1,"NGC 1999=RNe, vdB 46=Ae*, LBN 979=RNe"
+NGC 2014,NGC 2014,,BRTNB,5.1,none,,,,,,,,,,NGC 2014=As*
+NGC 2018,NGC 2018,,BRTNB,2.8,none,,,,,,,,,,NGC 2018=As*
+NGC 2020,NGC 2020,,BRTNB,3.2,none,,,,,,,,,,NGC 2020=EmO
+NGC 2023,"NGC 2023, vdB 52, LBN 953",,REFNB,10,reflection,Magakian C; vdB,,Mag 135=C (desig 0.1'),vdB 52=refl (desig 0.0'),Ced 55o=C+E (desig 1.6'); inside 1: Ced 55n,,,,3,"NGC 2023=RNe, vdB 52=RNe, LBN 953=HII"
+NGC 2024,NGC 2024,"Flame Nebula, Tank tracks",BRTNB,30,emission,WISE K,WISE G206.466-16.349=K (pos 1.4'),,,Ced 55p=E (desig 2.3'),,,,,NGC 2024=Cl*
+NGC 2030,NGC 2030,,BRTNB,1.7,none,,,,,,,,,,NGC 2030=HII
+NGC 2032,NGC 2032,,BRTNB,2.8,none,,,,,,,,,,NGC 2032=HII
+NGC 2035,NGC 2035,,BRTNB,1.8,none,,,,,,,,,,NGC 2035=ISM
+NGC 2040,NGC 2040,,BRTNB,2.1,none,,,,,,,,,,NGC 2040=As*
+NGC 2048,NGC 2048,,BRTNB,1.4,none,,,,,,,,,,NGC 2048=EmO
+NGC 2052,NGC 2052,,BRTNB,18,none,,,,,,,,,,
+NGC 2064,"NGC 2064, LBN 1627",,REFNB,10,reflection,Magakian C,,Mag 148=C (desig 0.3'),,Ced 55s=- (desig 1.0'),,,,,NGC 2064=RNe
+NGC 2067,NGC 2067,,REFNB,8,reflection,Magakian C,,Mag 149=C (desig 0.4'),inside 1: vdB 59,Ced 55t=c (desig 1.6'),,,,,NGC 2067=RNe
+NGC 2069,NGC 2069,,BRTNB,5,none,,,,,,,,,,NGC 2069=ISM
+NGC 2071,"NGC 2071, vdB 60, LBN 938",,CL+NB,7,reflection,Magakian C; vdB,,Mag 153=C (desig 0.6'),vdB 60=refl (desig 0.6'),Ced 55v=C (desig 0.8'),,,,2,"NGC 2071=RNe, vdB 60=Y*O, LBN 938=RNe"
+NGC 2074,NGC 2074,,CL+NB,4,none,,,,,,,,,,NGC 2074=As*
+NGC 2075,NGC 2075,,CL+NB,2.2,none,,,,,,,,,,NGC 2075=Cl*
+NGC 2077,NGC 2077,,BRTNB,1.3,none,,,,,,,,,,NGC 2077=Cl*
+NGC 2078,NGC 2078,,BRTNB,1.2,none,,,,,,,,,,NGC 2078=EmO
+NGC 2079,NGC 2079,,BRTNB,1.1,none,,,,,,,,,,NGC 2079=Cl*
+NGC 2080,NGC 2080,Ghost Head Nebula,BRTNB,1.7,none,,,,,,,,,,NGC 2080=HII
+NGC 2081,NGC 2081,,CL+NB,8.5,none,,,,,,,,,,NGC 2081=HII
+NGC 2083,NGC 2083,,BRTNB,2,none,,,,,,,,,,NGC 2083=Cl*
+NGC 2084,NGC 2084,,BRTNB,1.7,none,,,,,,,,,,NGC 2084=Cl*
+NGC 2085,NGC 2085,,BRTNB,0.95,none,,,,,,,,,,NGC 2085=Cl*
+NGC 2086,NGC 2086,,BRTNB,0.85,none,,,,,,,,,,NGC 2086=Cl*
+NGC 2103,NGC 2103,,BRTNB,4,none,,,,,,,,,,NGC 2103=As*
+NGC 2113,NGC 2113,,CL+NB,1.1,none,,,,,,,,,,NGC 2113=Cl*
+NGC 2122,NGC 2122,,CL+NB,6,none,,,,,,,,,,NGC 2122=As*
+NGC 2149,"NGC 2149, vdB 66",,REFNB,3,reflection,Magakian C; vdB,,Mag 169=C (desig 0.6'),vdB 66=refl (desig 6.7'),,,,,,"NGC 2149=RNe, vdB 66=*"
+NGC 2163,"NGC 2163, LBN 855",,REFNB,3,reflection,Magakian CN,,Mag 172=CN (desig 0.2'),,Ced 62=C (desig 2.6'),,,,1,"NGC 2163=RNe, LBN 855=RNe"
+NGC 2170,"NGC 2170, vdB 67, LBN 994",,REFNB,2,reflection,Magakian C; vdB,inside 1: WISE G213.703-12.601,Mag 173=C (desig 0.6'),vdB 67=refl (desig 0.4'),Ced 63=c (desig 0.3'),,,,1,"NGC 2170=RNe, vdB 67=Y*O, LBN 994=RNe"
+NGC 2174,"NGC 2174, Sh 2-252",Monkey Head Nebula,BRTNB,40,emission,WISE K,WISE G189.830+00.417=K (desig 6.4'),,,"contains 2: Ced 67a, Ced 67b",,,,,"NGC 2174=HII, Sh 2-252=OpC"
+NGC 2175,NGC 2175,,CL+NB,5.4,none,,,,,Ced 67a=E (desig 0.3'),,,,,NGC 2175=OpC
+NGC 2182,"NGC 2182, vdB 72, LBN 998",,REFNB,3,reflection,Magakian C; vdB,,Mag 179=C (desig 0.3'),vdB 72=refl (desig 0.3'),Ced 68=c (desig 1.1'),,,,1,"NGC 2182=RNe, vdB 72=**, LBN 998=RNe"
+NGC 2183,"NGC 2183, LBN 996",,BRTNB,12,reflection,Magakian CN,,Mag 181=CN (desig 0.3'); contains 1: Mag 182,contains 1: vdB 73,Ced 69=C (desig 0.6'); contains 1: Ced 70,,,,1,"NGC 2183=RNe, LBN 996=RNe"
+NGC 2185,"NGC 2185, vdB 73, LBN 997",,BRTNB,2,reflection,Magakian C; vdB,,Mag 182=C (desig 2.0'),vdB 73=refl (desig 2.1'),Ced 70=C (desig 2.0'),,,,1,"NGC 2185=RNe, vdB 73=Y*O, LBN 997=RNe"
+NGC 2238,"NGC 2238, LBN 948",Rosette Nebula,BRTNB,80,emission,WISE K,WISE G206.316-02.103=K (pos 18.4'),,,Ced 76a=- (desig 2.2'); contains 1: Ced 76b,,,,3,"NGC 2238=HII, LBN 948=HII"
+NGC 2245,"NGC 2245, LBN 904",,REFNB,2,reflection,Magakian CN,,Mag 202=CN (desig 0.3'),,Ced 80=C (desig 0.4'),,,,2,"NGC 2245=RNe, LBN 904=RNe"
+NGC 2246,NGC 2246,Rosette B,BRTNB,10,none,,inside 1: WISE G206.316-02.103,,,inside 1: Ced 76b,,,,,NGC 2246=GNe
+NGC 2247,"NGC 2247, vdB 82, LBN 901",,REFNB,2,reflection,Magakian C; vdB,,Mag 204=C (desig 0.3'),vdB 82=refl (desig 0.4'),Ced 81=C (desig 1.0'),,,,2,"NGC 2247=RNe, vdB 82=Ae*, LBN 901=RNe"
+NGC 2264,"NGC 2264, LBN 911","Christmas Tree Cluster, Cone Nebula (Conus N.)",CL+NB,11.4,none,,inside 1: WISE G202.968+02.083,,,Ced 84b=E (desig 0.5'),,,,3,"NGC 2264=OpC, LBN 911=OpC"
+NGC 2316,NGC 2316,,BRTNB,4,reflection,Magakian CN,,Mag 231=CN (desig 0.3'),,,,,,,NGC 2316=Cl*
+NGC 2317,NGC 2317,,BRTNB,4,reflection,Magakian CN,,Mag 231=CN (pos 0.3'),,,,,,,
+NGC 2327,NGC 2327,,REFNB,1,reflection,"Magakian C,CN?",inside 1: WISE G224.895-02.059,"Mag 243=C,CN? (desig 0.2')",,Ced 89b=- (desig 0.6'),,,,,NGC 2327=RNe
+NGC 2359,"NGC 2359, LBN 1041","Duck Nebula, Thor's Helmet",BRTNB,10,emission,WISE K; WR ring,WISE G227.760-00.127=K (pos 0.5'),,,Ced 94b=E (far 14.7'),,,WR 7,3,"NGC 2359=HII, LBN 1041=HII"
+NGC 2467,"NGC 2467, LBN 1065",,CL+NB,4.2,none,,inside 1: WISE G243.244+00.406,,,Ced 103=- (desig 3.2'),,,,3,"NGC 2467=OpC, LBN 1065=OpC"
+NGC 2579,NGC 2579,,CL+NB,3.3,none,,inside 1: WISE G254.682+00.220,,,,,,,,NGC 2579=OpC
+NGC 2626,NGC 2626,,REFNB,5,reflection,Magakian C,,Mag 375=C (desig 0.9'),,Ced 106h=c (desig 1.6'),,,,,NGC 2626=RNe
+NGC 2818A,NGC 2818A,,CL+NB,6.9,none,,,,,,PN G261.9+08.5 NGC 2818=T (desig 0.6'),,,,NGC 2818A=PN
+NGC 2847,NGC 2847,,BRTNB,0.4,none,,,,,,,,,,
+NGC 3180,NGC 3180,,BRTNB,6.75,none,,,,,,,,,,NGC 3180=GiG
+NGC 3181,NGC 3181,,BRTNB,2.84,none,,,,,,,,,,
+NGC 3199,NGC 3199,,BRTNB,20,emission,WR ring,,,,Ced 107=c (desig 5.7'),,,WR 18,,NGC 3199=HII
+NGC 3247,NGC 3247,,BRTNB,5,none,,inside 1: WISE G284.253-00.348,,,,,,,,NGC 3247=OpC
+NGC 3324,NGC 3324,,CL+NB,4.8,both,Magakian C+E,inside 1: WISE G286.260-00.155,Mag 514=C+E (desig 7.0'),,Ced 108=e (desig 1.3'),,,,,NGC 3324=OpC
+NGC 3503,NGC 3503,,REFNB,3,both,Magakian C+E,,Mag 529=C+E (desig 0.3'),,Ced 109b=e (far 52.5'),,,,,NGC 3503=RNe
+NGC 3576,NGC 3576,,BRTNB,3,reflection,Magakian CN,inside 1: WISE G291.281-00.726,Mag 541=CN (pos 0.1'),,Ced 113a=c (desig 2.5'),,,,,NGC 3576=HII
+NGC 3579,NGC 3579,,BRTNB,20,emission,WISE K,WISE G291.281-00.726=K (pos 4.9'),"contains 3: Mag 540, Mag 541",,"Ced 113b=c (desig 1.5'); Ced 113d=c (pos 2.3'); contains 4: Ced 113e, Ced 113c",,,,,NGC 3579=ISM
+NGC 3603,NGC 3603,,CL+NB,3.3,none,,inside 1: WISE G291.614-00.525,,,,,,,,NGC 3603=OpC
+NGC 5447,"NGC 5447, NGC 5450",,BRTNB,1.3,none,,,,,,,,,,"NGC 5447=HII, NGC 5450=HII"
+NGC 5451,NGC 5451,,BRTNB,0.52,none,,,,,,,,,,NGC 5451=PoG
+NGC 5453,NGC 5453,,BRTNB,1,none,,,,,,,,,,NGC 5453=HII
+NGC 5455,NGC 5455,,BRTNB,0.63,none,,,,,,,,,,NGC 5455=H2G
+NGC 5458,NGC 5458,,BRTNB,1.3,none,,,,,,,,,,NGC 5458=HII
+NGC 5457E,"NGC 5461, NGC 5457E",,BRTNB,1.62,none,,,,,,,,,,NGC 5461=HII
+NGC 5462,NGC 5462,,BRTNB,0.13,none,,,,,,,,,,NGC 5462=HII
+NGC 5471,NGC 5471,,BRTNB,0.82,none,,,,,,,,,,NGC 5471=EmG
+NGC 6164,NGC 6164,,BRTNB,1.41,none,,inside 1: WISE G336.446-00.198,,,Ced 135a=e (desig 1.0'),,,,,NGC 6164=SB*
+NGC 6165,NGC 6165,,BRTNB,2.5,none,,inside 1: WISE G336.446-00.198,,,Ced 135b=e (desig 0.7'),,,,,NGC 6165=SB*
+NGC 6188,NGC 6188,Rim Nebula,BRTNB,20,none,,,contains 1: Mag 677,,Ced 136a=- (far 21.6'),,,,,NGC 6188=ISM
+NGC 6250,NGC 6250,,CL+NB,9.6,none,,,,,,,,,,NGC 6250=OpC
+NGC 6334,NGC 6334,Cat's Paw Nebula,BRTNB,110,none,,"contains 21: WISE G351.130+00.449, WISE G351.170+00.704","contains 5: Mag 719, Mag 720",,Ced 140=c (desig 5.3'),,"contains 2: G351.2+00.1, G351.7+00.8",,,NGC 6334=HII
+NGC 6357,NGC 6357,"Lobster Nebula, War and Peace Nebula, the War and Peace Nebula",CL+NB,40,emission,WISE K,WISE G353.092+00.857=K (pos 5.0'); contains 1: WISE G353.195+00.910,,,Ced 142=E (desig 0.5'),,,,,NGC 6357=OpC
+NGC 6526,NGC 6526,,BRTNB,40,emission,WISE K,WISE G005.987-01.191=K (pos 5.9'); WISE G006.100-01.263=K (pos 8.5'),,,Ced 152a=E (pos 6.0'),,,,,NGC 6526=RNe
+NGC 6530,NGC 6530,,CL+NB,6,none,,inside 1: WISE G006.100-01.263,,,inside 1: Ced 152a,,,,,NGC 6530=OpC
+NGC 6559,"NGC 6559, LBN 29",,BRTNB,15,none,,,,,Ced 154f=E (desig 0.8'),,,,3,"NGC 6559=GNe, LBN 29=HII"
+NGC 6726,NGC 6726,,REFNB,9,both,Magakian C+E,,Mag 783=C+E (desig 0.6'); contains 1: Mag 784,,Ced 165b=C (pos 0.4'); contains 1: Ced 165c,,,,,NGC 6726=RNe
+NGC 6727,NGC 6727,,REFNB,80,both,Magakian C+E,,"Mag 783=C+E (desig 1.1'); contains 3: Mag 784, Mag 781",,"contains 3: Ced 165b, Ced 165c",,,,,NGC 6727=RNe
+NGC 6820,"NGC 6820, Sh 2-86, LBN 135",,BRTNB,40,both,Magakian CN; WISE K,WISE G059.557-00.186=K (desig 25.3'); contains 1: WISE G059.321-00.223,Mag 799=CN (pos 0.2'),,Ced 170=- (desig 0.2'),,,,3,"NGC 6820=GNe, Sh 2-86=HII, LBN 135=HII"
+NGC 6823,NGC 6823,,CL+NB,6,none,,,,,,,,,,NGC 6823=OpC
+NGC 6847,"NGC 6847, LBN 151",,CL+NB,10,none,,,,,,,,,3,"NGC 6847=OpC, LBN 151=OpC"
+NGC 6857,"NGC 6857, Sh 2-100, LBN 161",,BRTNB,4,emission,WISE K,WISE G070.280+01.583=K (pos 0.1'); WISE G070.293+01.599=K (pos 1.2'); contains 1: WISE G070.304+01.595,,,,,,,3,"NGC 6857=HII, Sh 2-100=HII, LBN 161=HII"
+NGC 6914,"NGC 6914, LBN 274",,REFNB,3,reflection,Magakian C,,Mag 824=C (desig 0.4'); Mag 825=C (desig 5.9'); Mag 821=C (far 12.1'),,,,,,1,"NGC 6914=HII, LBN 274=HII"
+NGC 6997,NGC 6997,,CL+NB,6.9,none,,inside 1: WISE G085.325-00.789,,,,,,,,NGC 6997=OpC
+NGC 7129,"NGC 7129, vdB 146, LBN 497",Small Cluster Nebula,CL+NB,2.1,reflection,Magakian C; Magakian CN; vdB,,Mag 871=C (desig 0.6'); Mag 867=CN (desig 3.7'),vdB 146=refl (desig 0.8'),Ced 196=c (far 370.4'),,,,2,"NGC 7129=OpC, vdB 146=Ae*, LBN 497=OpC"
+NGC 7380,"NGC 7380, Sh 2-142, LBN 511",Wizard Nebula,CL+NB,30,emission,WISE K,WISE G107.034-00.801=K (desig 8.0'),,,"Ced 206=E (desig 15.5'); inside 2: Ced 195b, Ced 195a",,,,3,"NGC 7380=OpC, Sh 2-142=HII, LBN 511=HII"
+NGC 7538,"NGC 7538, LBN 542",,CL+NB,8,emission,WISE K,WISE G111.558+00.804=K (pos 1.4'),,,Ced 209=- (desig 0.4'),,,,3,"NGC 7538=OpC, LBN 542=OpC"
+NGC 7822,"NGC 7822, Sh 2-171, LBN 581, LBN 589",Question Mark Nebula,BRTNB,180,emission,WISE K,WISE G118.345+04.856=K (desig 8.5'),contains 1: Mag 913,,Ced 215=C (desig 83.9'); Ced 214b=c (pos 0.0'); contains 1: Ced 214a,contains 1: PN G119.2+04.6 Te 10,,,3,"NGC 7822=HII, Sh 2-171=HII, LBN 581=HII, LBN 589=HII"
+LBN 449,"Ou 4, LBN 449",Squid Nebula,BRTNB,72,none,,,,,,,,,3,LBN 449=HII
+RCW 47,RCW 47,,BRTNB,25,none,,,,,,,,,,RCW 47=HII
+RCW 50,RCW 50,,BRTNB,12,none,,,,,,,,,,RCW 50=HII
+RCW 58,RCW 58,,BRTNB,7,emission,WR ring,,,,,,,WR 40,,RCW 58=WR*
+RCW 59,RCW 59,,BRTNB,180,none,,,,,contains 1: Ced 120,"contains 4: PN G292.4+04.1 PB 8, PN G292.5+03.9 PHR J1133-5721",,,,RCW 59=HII
+RCW 102,RCW 102,,BRTNB,12,none,,,,,,,,,,RCW 102=HII
+RCW 104,RCW 104,,BRTNB,20,emission,WISE K; WR ring,WISE G332.849-01.498=K (desig 5.6'),,,,,,WR 75,,RCW 104=HII
+RCW 106,RCW 106,,BRTNB,35,emission,WISE K,"WISE G332.762-00.595=K (pos 7.4'); contains 2: WISE G332.657-00.622, WISE G333.011-00.441",,,,,,,,RCW 106=HII
+RCW 126,RCW 126,,BRTNB,16,none,,"contains 2: WISE G350.505+00.956, WISE G350.482+00.951",,,,,,,,RCW 126=HII
+Sh 2-1,"Sh 2-1, LBN 1093",,BRTNB,150,none,,,"contains 5: Mag 639, Mag 644",inside 1: vdB 99,"contains 4: Ced 125b, Ced 125d",,,,1,"Sh 2-1=HII, LBN 1093=HII"
+Sh 2-2,Sh 2-2,,BRTNB,60,none,,,,,contains 1: Ced 138,"contains 4: PN G347.4+01.8 PHR J1704-3819, PN G347.7+02.0 Vd 1-8",,,,Sh 2-2=HII
+Sh 2-3,"Sh 2-3, RCW 120",,BRTNB,7.3,emission,WISE K,WISE G348.261+00.485=K (desig 2.2'),,,,,,,,"Sh 2-3=HII, RCW 120=HII"
+Sh 2-4,Sh 2-4,,BRTNB,5,none,,,,,,,,,,Sh 2-4=HII
+Sh 2-5,"Sh 2-5, RCW 123",,BRTNB,32,none,,,,,,,,,,"Sh 2-5=HII, RCW 123=HII"
+Sh 2-6,Sh 2-6,Bug Nebula,BRTNB,4,none,,,,,,PN G349.5+01.0 NGC 6302=T (far 15.9'),,,,Sh 2-6=PN
+Sh 2-7,"Sh 2-7, LBN 1099",,BRTNB,240,none,,,,,contains 1: Ced 125e,,,,3,"Sh 2-7=HII, LBN 1099=HII"
+Sh 2-8,Sh 2-8,Catpaw Nebula,BRTNB,120,emission,WISE K,"WISE G351.367+00.640=K (desig 14.7'); WISE G351.311+00.663=K (desig 15.1'); WISE G351.383+00.737=K (desig 20.5'); contains 21: WISE G351.130+00.449, WISE G351.170+00.704","contains 5: Mag 720, Mag 719",,contains 1: Ced 140,,"contains 2: G351.2+00.1, G351.7+00.8",,,Sh 2-8=HII
+Sh 2-9,"Sh 2-9, LBN 1101",,BRTNB,35,both,Magakian C+E,,Mag 663=C+E (desig 18.9'),inside 1: vdB 104,inside 1: Ced 130,,,,4,"Sh 2-9=bC*, LBN 1101=bC*"
+Sh 2-10,Sh 2-10,,BRTNB,60,none,,,,,,"contains 2: PN G352.3+01.9 Pre 12, PN G352.6+02.2 PPA J1717-3349",,,,Sh 2-10=HII
+Sh 2-11,Sh 2-11,War and Peace Nebula,BRTNB,90,emission,WISE K,"WISE G353.195+00.910=K (desig 22.2'); contains 8: WISE G353.038+00.581, WISE G353.092+00.857",,,contains 1: Ced 142,,,,,Sh 2-11=OpC
+Sh 2-12,"Sh 2-12, LBN 1116",,BRTNB,120,none,,"contains 18: WISE G355.803-00.274, WISE G355.680+00.006",,,contains 1: Ced 147,"contains 7: PN G355.6-00.3 RPZM 26, PN G355.7+00.1 MGE 355.7638+00.1424","contains 3: G355.6-00.0, G356.3-00.3",,3,"Sh 2-12=HII, LBN 1116=HII"
+Sh 2-13,"Sh 2-13, RCW 133",,BRTNB,40,emission,WISE K,WISE G355.924+01.634=K (desig 2.0'),,,,contains 1: PN G355.8+01.7 MPA J1728-3132,,,,"Sh 2-13=HII, RCW 133=HII"
+Sh 2-14,Sh 2-14,,REFNB,2,none,,,,,,,,,,Sh 2-14=HII
+Sh 2-15,"Sh 2-15, LBN 1121",,BRTNB,30,emission,WISE K,WISE G358.464-01.897=K (desig 14.6'),"contains 2: Mag 731, Mag 732",,,,,,4,"Sh 2-15=HII, LBN 1121=HII"
+Sh 2-16,"Sh 2-16, LBN 1124",,BRTNB,14,none,,contains 1: WISE G359.740-00.412,,,,,,,4,"Sh 2-16=HII, LBN 1124=HII"
+Sh 2-17,Sh 2-17,,BRTNB,25,emission,WISE K,WISE G000.003+00.127=K (desig 13.4'),,,,PN G000.0-00.0 SSTGC 588220=L (pos 1.8'); contains 1: PN G359.9-00.1 SSTGC 580183,contains 1: G000.0+00.0,,,Sh 2-17=HII
+Sh 2-18,"Sh 2-18, LBN 1125",,BRTNB,4,none,,,,,,,,,4,"Sh 2-18=HII, LBN 1125=HII"
+Sh 2-19,"Sh 2-19, LBN 2",,BRTNB,12,emission,WISE K,WISE G000.120-00.556=K (desig 16.8'); contains 1: WISE G000.328-00.804,,,,,,,4,"Sh 2-19=HII, LBN 2=HII"
+Sh 2-20,Sh 2-20,,BRTNB,10,none,,WISE G000.314-00.205=K (far 28.0'); WISE G000.314-00.194=K (far 28.5'),,,,,,,,Sh 2-20=HII
+Sh 2-21,"Sh 2-21, LBN 4",,BRTNB,5,none,,,,,,,,,4,"Sh 2-21=HII, LBN 4=HII"
+Sh 2-22,"Sh 2-22, LBN 14",,BRTNB,60,none,,"contains 3: WISE G004.409+00.110, WISE G004.343+00.115",,,,,,,3,"Sh 2-22=HII, LBN 14=HII"
+Sh 2-23,Sh 2-23,,BRTNB,50,none,,,,,,,,,,Sh 2-23=HII
+Sh 2-24,"Sh 2-24, LBN 17",,BRTNB,30,none,,,,,,,,,3,"Sh 2-24=HII, LBN 17=HII"
+Sh 2-25,"Sh 2-25, LBN 26",Lagoon Nebula,BRTNB,90,emission,WISE K,WISE G006.100-01.263=K (pos 16.5'); contains 1: WISE G005.987-01.191,contains 1: Mag 744,,contains 1: Ced 152a,"contains 6: PN G005.9-01.6 IRAS 18025-2438, PN G006.4-01.9 Mul 17",,,3,"Sh 2-25=OpC, LBN 26=HII"
+Sh 2-26,Sh 2-26,,BRTNB,20,none,,,,,,,inside 1: G006.4-00.1,,,Sh 2-26=HII
+Sh 2-27,"Sh 2-27, LBN 24",,BRTNB,480,none,,,,,,,,,3,"Sh 2-27=HII, LBN 24=HII"
+Sh 2-28,Sh 2-28,,BRTNB,40,emission,WISE K,"WISE G006.616-00.717=K (pos 8.5'); contains 2: WISE G006.373-00.482, WISE G006.270-00.576",,,,,G006.5-00.4=SNR (pos 7.1'),,,Sh 2-28=HII
+Sh 2-29,Sh 2-29,,BRTNB,40,emission,WISE K,WISE G006.930-02.130=K (desig 15.5'); contains 1: WISE G007.205-02.180,,,"contains 3: Ced 154f, Ced 154e",contains 1: PN G006.7-02.2 M 1-41,,,,Sh 2-29=HII
+Sh 2-30,Sh 2-30,Trifid Nebula,BRTNB,20,emission,WISE K,WISE G007.015-00.271=K (desig 14.9'),,,inside 1: Ced 151,,,,,Sh 2-30=HII
+Sh 2-31,Sh 2-31,,BRTNB,8,none,,WISE G007.205-02.180=K (far 15.8'),,,,,inside 1: G007.5-01.7,,,Sh 2-31=HII
+Sh 2-32,Sh 2-32,,BRTNB,8,none,,WISE G007.294-02.044=K (far 14.9'),,,,,inside 1: G007.5-01.7,,,Sh 2-32=HII
+Sh 2-33,"Sh 2-33, LBN 37",,REFNB,35,none,,,,,,,,,2,"Sh 2-33=HII, LBN 37=HII"
+Sh 2-34,"Sh 2-34, LBN 38",,BRTNB,90,none,,"contains 13: WISE G008.668-00.351, WISE G008.664-00.340",contains 1: Mag 748,contains 1: vdB 113,,contains 1: PN G008.9+00.2 FP J1804-2105,G008.7-00.1=SNR (pos 18.5'),,3,"Sh 2-34=HII, LBN 38=HII"
+Sh 2-35,"Sh 2-35, LBN 42",,BRTNB,20,none,,,,,,contains 1: PN G010.8-01.7 DeGaPe 49,,,3,"Sh 2-35=HII, LBN 42=HII"
+Sh 2-36,"Sh 2-36, LBN 45",,BRTNB,45,none,,,,,,,,,3,"Sh 2-36=HII, LBN 45=HII"
+Sh 2-38,"Sh 2-38, LBN 48",,BRTNB,3,emission,WISE K,WISE G011.893+00.748=K (desig 1.7'),,,,,,,3,"Sh 2-38=HII, LBN 48=HII"
+Sh 2-39,Sh 2-39,,BRTNB,3,emission,WISE K,WISE G012.476-01.102=K (desig 1.9'); WISE G012.474-01.140=K (desig 4.0'),,,,,,,,Sh 2-39=HII
+Sh 2-40,"Sh 2-40, LBN 49",,BRTNB,15,emission,WISE K,WISE G012.742+00.390=K (desig 3.1'); contains 1: WISE G012.774+00.330,,,,,,,3,"Sh 2-40=HII, LBN 49=HII"
+Sh 2-41,"Sh 2-41, LBN 51",,BRTNB,90,none,,"contains 16: WISE G012.523-00.611, WISE G012.907-00.277",,,,"contains 5: PN G012.5-01.1 GPSR 012.585-1.151, PN G013.3-00.8 MGE 013.3211-00.8896","contains 3: G013.1-00.5, G012.8-00.0",,4,"Sh 2-41=HII, LBN 51=HII"
+Sh 2-42,"Sh 2-42, LBN 56",,BRTNB,3,none,,,,,,PN G013.3+01.1 Sh 2-42=T (desig 1.6'),,,3,"Sh 2-42=PN, LBN 56=PN"
+Sh 2-43,Sh 2-43,,BRTNB,15,none,,,,,,,,,,Sh 2-43=HII
+Sh 2-44,Sh 2-44,,BRTNB,60,emission,WISE K,"WISE G014.207-00.193=K (pos 7.7'); contains 16: WISE G013.992-00.131, WISE G014.174+00.022",contains 1: Mag 759,contains 1: vdB 120,contains 1: Ced 158,contains 1: PN G014.2+00.2 MSX6C G014.2361+00.2138,contains 1: G014.1-00.1,,,Sh 2-44=HII
+Sh 2-45,Sh 2-45,Swan Nebula,BRTNB,60,emission,WISE K,WISE G015.097-00.729=K (pos 0.9'),,,"Ced 161=E (pos 0.0'); contains 2: Ced 160b, Ced 160a",,,,,Sh 2-45=HII
+Sh 2-46,"Sh 2-46, RCW 158, LBN 58",,BRTNB,30,emission,WISE K,WISE G015.128+03.310=K (desig 1.2'),,,,,,,3,"Sh 2-46=HII, RCW 158=HII, LBN 58=HII"
+Sh 2-47,"Sh 2-47, LBN 59",,BRTNB,5,none,,WISE G015.097-00.729=K (far 54.2'); inside 1: WISE G015.212+00.167,,,,,,,3,"Sh 2-47=HII, LBN 59=HII"
+Sh 2-48,"Sh 2-48, LBN 64",,BRTNB,10,emission,WISE K,WISE G016.648-00.357=K (desig 2.0'),,,,,,,4,"Sh 2-48=HII, LBN 64=HII"
+Sh 2-49,Sh 2-49,Eagle Nebula,BRTNB,90,emission,WISE K,"WISE G016.993+00.873=K (pos 13.7'); contains 2: WISE G016.861+00.115, WISE G017.414+00.377",,,Ced 159=E (pos 11.4'),"contains 5: PN G016.4+01.0 , PN G017.3+00.5 HRDS G017.364+0.519",contains 1: G016.7+00.1,,,Sh 2-49=HII
+Sh 2-50,"Sh 2-50, LBN 62",,BRTNB,35,emission,WISE K,WISE G016.856-01.156=K (desig 6.5'),,,,,,,4,"Sh 2-50=HII, LBN 62=HII"
+Sh 2-51,"Sh 2-51, LBN 65",,BRTNB,35,none,,,,,,,,,4,"Sh 2-51=HII, LBN 65=HII"
+Sh 2-52,Sh 2-52,,BRTNB,2,none,,,,,,PN G017.3-21.9 Abell 65=T (far 17.0'),,,,Sh 2-52=PN
+Sh 2-53,Sh 2-53,,BRTNB,15,emission,WISE K,"WISE G018.253-00.298=K (desig 3.8'); WISE G018.144-00.281=K (pos 3.3'); contains 2: WISE G018.096-00.322, WISE G018.187-00.415",,,,,,,,Sh 2-53=HII
+Sh 2-54,"Sh 2-54, LBN 72",,BRTNB,140,emission,WISE K,WISE G018.669+01.965=K (desig 0.7'),,,,"contains 2: PN G018.2+01.6 DeGaPe 28, PN G018.1+01.5 MPA J1818-1224",,,3,"Sh 2-54=HII, LBN 72=HII"
+Sh 2-55,"Sh 2-55, LBN 74",,BRTNB,5,none,,,,,,,,,4,"Sh 2-55=HII, LBN 74=HII"
+Sh 2-56,"Sh 2-56, LBN 77",,BRTNB,7,none,,inside 1: WISE G022.090-00.117,,,,,,,4,"Sh 2-56=HII, LBN 77=HII"
+Sh 2-57,"Sh 2-57, LBN 78",,BRTNB,2,emission,WISE K,WISE G022.879+00.645=K (desig 1.8'),,,,,,,4,"Sh 2-57=HII, LBN 78=HII"
+Sh 2-58,"Sh 2-58, LBN 79",,BRTNB,8,emission,WISE K,WISE G023.097+00.527=K (desig 2.2'),,,,,,,4,"Sh 2-58=HII, LBN 79=HII"
+Sh 2-59,"Sh 2-59, LBN 80",,BRTNB,20,emission,WISE K,"WISE G024.493-00.219=K (pos 4.1'); contains 3: WISE G024.507-00.225, WISE G024.557-00.132",,,,,,,4,"Sh 2-59=HII, LBN 80=HII"
+Sh 2-60,"Sh 2-60, LBN 82",,BRTNB,20,emission,WISE K,WISE G025.286+00.298=K (desig 5.3'); contains 1: WISE G025.220+00.289,,,,,,,4,"Sh 2-60=HII, LBN 82=HII"
+Sh 2-61,"Sh 2-61, LBN 84",,BRTNB,2,emission,WISE K,WISE G026.443+01.741=K (desig 6.8'),,,,,,,3,"Sh 2-61=Ae*, LBN 84=Ae*"
+Sh 2-62,"Sh 2-62, LBN 85",,BRTNB,4,emission,WISE K,WISE G026.796+03.529=K (desig 1.6'); WISE G026.802+03.526=K (desig 2.0'),,,,,,,4,"Sh 2-62=HII, LBN 85=HII"
+Sh 2-63,"Sh 2-63, LBN 86",,BRTNB,55,none,,,,,,,,,2,"Sh 2-63=HII, LBN 86=HII"
+Sh 2-64,"Sh 2-64, LBN 90",,BRTNB,20,emission,WISE K,WISE G028.746+03.458=K (desig 4.0'),,,,,,,3,"Sh 2-64=HII, LBN 90=HII"
+Sh 2-65,"Sh 2-65, LBN 91",,BRTNB,7,emission,WISE K,WISE G028.983-00.604=K (desig 9.3'); WISE G029.088-00.675=K (pos 2.4'),,,,,,,4,"Sh 2-65=HII, LBN 91=HII"
+Sh 2-66,"Sh 2-66, LBN 92",,BRTNB,8,emission,WISE K,WISE G030.468+00.394=K (pos 1.1'),,,,,,,1,"Sh 2-66=HII, LBN 92=HII"
+Sh 2-67,"Sh 2-67, LBN 94",,BRTNB,10,emission,WISE K,WISE G030.613-00.617=K (pos 0.6'),,,,,,,2,"Sh 2-67=HII, LBN 94=HII"
+Sh 2-68,"Sh 2-68, LBN 93",,BRTNB,8,none,,,Mag 767=CN (far 75.1'),,,,,,3,"Sh 2-68=PN, LBN 93=PN"
+Sh 2-69,"Sh 2-69, LBN 99",,BRTNB,20,emission,WISE K,WISE G031.881+01.417=K (desig 0.7'),,,,,,,3,"Sh 2-69=HII, LBN 99=HII"
+Sh 2-70,"Sh 2-70, LBN 102",,BRTNB,5,none,,,,,,,,,4,"Sh 2-70=HII, LBN 102=HII"
+Sh 2-71,"Sh 2-71, LBN 103",,BRTNB,3,none,,,,,,PN G035.9-01.1 Sh 2-71=T (desig 0.8'),,,3,"Sh 2-71=PN, LBN 103=PN"
+Sh 2-72,Sh 2-72,,BRTNB,25,emission,WISE K,WISE G036.267+00.697=K (far 143.3'); WISE G036.347-01.662=K (pos 3.6'),,,,,,,,Sh 2-72=HII
+Sh 2-73,"Sh 2-73, LBN 105",,BRTNB,75,none,,,,,,,,,2,"Sh 2-73=HII, LBN 105=HII"
+Sh 2-74,"Sh 2-74, LBN 109",,BRTNB,3,emission,WISE K,WISE G039.887-01.273=K (desig 1.5'); WISE G039.900-01.321=K (desig 1.8'),,,,,,,3,"Sh 2-74=HII, LBN 109=HII"
+Sh 2-75,Sh 2-75,,BRTNB,10,emission,WISE K,WISE G040.141+01.577=K (desig 4.0'),,,,,,,,Sh 2-75=HII
+Sh 2-76,"Sh 2-76, LBN 110",,BRTNB,7,emission,WISE K,WISE G040.503+02.537=K (desig 5.8'),,,,,,,4,"Sh 2-76=HII, LBN 110=HII"
+Sh 2-77,Sh 2-77,,BRTNB,8,none,,,,,,,,,,Sh 2-77=HII
+Sh 2-78,Sh 2-78,,BRTNB,12,none,,,,,,PN G046.8+03.8 Sh 2-78=T (desig 0.8'),,,,Sh 2-78=PN
+Sh 2-79,Sh 2-79,,BRTNB,40,none,,"contains 5: WISE G049.077-00.375, WISE G049.002-00.303",,,,,contains 1: G049.2-00.7,,,Sh 2-79=HII
+Sh 2-80,"Sh 2-80, LBN 127",,BRTNB,2,emission,WR ring,,,,,,,WR 124,4,"Sh 2-80=WR*, LBN 127=WR*"
+Sh 2-81,Sh 2-81,,BRTNB,10,none,,,,,,,,,,Sh 2-81=HII
+Sh 2-82,"Sh 2-82, LBN 129",Little Cocoon Nebula,BRTNB,7,both,Magakian C+E; WISE K,WISE G053.541-00.011=K (pos 1.7'),Mag 797=C+E (desig 0.4'),,,,,,3,"Sh 2-82=HII, LBN 129=HII"
+Sh 2-83,Sh 2-83,,BRTNB,2,emission,WISE K,WISE G055.114+02.422=K (desig 0.6'),,,,,,,,Sh 2-83=HII
+Sh 2-84,"Sh 2-84, LBN 131",,BRTNB,15,emission,WISE K,WISE G055.855-03.803=K (desig 1.2'),,inside 1: vdB 127,,,,,3,"Sh 2-84=HII, LBN 131=HII"
+Sh 2-85,Sh 2-85,,BRTNB,6,none,,,,,,,,,,Sh 2-85=HII
+Sh 2-87,"Sh 2-87, LBN 136",,BRTNB,10,emission,WISE K,WISE G060.881-00.135=K (desig 2.7'),,,,,,,4,"Sh 2-87=HII, LBN 136=HII"
+Sh 2-88,"Sh 2-88, LBN 149",,BRTNB,18,emission,WISE K,WISE G061.473+00.094=K (desig 12.7'),,,,PN G065.9+00.5 NGC 6842=T (far 266.0'),,,3,"Sh 2-88=HII, LBN 149=PN"
+Sh 2-89,Sh 2-89,,BRTNB,5,emission,WISE K,WISE G062.921+00.079=K (desig 2.1'),,,,,,,,Sh 2-89=HII
+Sh 2-90,"Sh 2-90, LBN 144",,BRTNB,5,emission,WISE K,WISE G063.164+00.449=K (desig 1.2'),,,,,,,3,"Sh 2-90=HII, LBN 144=HII"
+Sh 2-92,"Sh 2-92, LBN 145",,BRTNB,50,emission,WISE K,WISE G064.065+01.646=K (desig 0.8'),,,,,,,3,"Sh 2-92=HII, LBN 145=HII"
+Sh 2-93,"Sh 2-93, LBN 146",,BRTNB,1,emission,WISE K,WISE G064.130-00.475=K (desig 0.3'),,,,,,,3,"Sh 2-93=HII, LBN 146=HII"
+Sh 2-94,"Sh 2-94, LBN 148",,BRTNB,25,none,,,,,,,inside 1: G065.3+05.7,,3,"Sh 2-94=HII, LBN 148=HII"
+Sh 2-95,Sh 2-95,,BRTNB,1,none,,,,,,PN G065.9+00.5 NGC 6842=T (desig 0.5'),inside 1: G065.1+00.6,,,Sh 2-95=PN
+Sh 2-96,"Sh 2-96, LBN 150",,BRTNB,25,none,,,,,,,inside 1: G065.3+05.7,,4,"Sh 2-96=HII, LBN 150=HII"
+Sh 2-97,Sh 2-97,,BRTNB,10,none,,,,,,,,,,Sh 2-97=OpC
+Sh 2-98,"Sh 2-98, LBN 154",,BRTNB,15,emission,WISE K,WISE G068.144+00.915=K (desig 6.6'),,,,contains 1: PN G068.2+00.9 IPHASX J195919.0+312534,,,3,"Sh 2-98=HII, LBN 154=HII"
+Sh 2-99,"Sh 2-99, LBN 160",,BRTNB,5,none,,WISE G070.293+01.599=K (far 11.9'); WISE G070.280+01.583=K (far 12.0'); WISE G070.304+01.595=K (far 12.5'); +1 more,,,,,,,3,"Sh 2-99=HII, LBN 160=HII"
+Sh 2-101,"Sh 2-101, LBN 168",Tulip Nebula,BRTNB,16,emission,WISE K,WISE G071.764+03.076=K (desig 18.8'),,,Ced 173=- (pos 0.7'),,,,3,"Sh 2-101=HII, LBN 168=HII"
+Sh 2-102,"Sh 2-102, LBN 169",,BRTNB,40,none,,,,,,,,,4,"Sh 2-102=HII, LBN 169=HII"
+Sh 2-104,"Sh 2-104, LBN 195",,BRTNB,7,emission,WISE K,WISE G074.768+00.621=K (desig 1.4'),,,,,,,3,"Sh 2-104=HII, LBN 195=HII"
+Sh 2-105,Sh 2-105,Crescent Nebula,BRTNB,18,none,,,,,,,,,,Sh 2-105=HII
+Sh 2-106,Sh 2-106,,BRTNB,3,emission,WISE K,WISE G076.384-00.621=K (desig 1.0'); WISE G076.361-00.625=K (desig 2.3'),,,,,,,,Sh 2-106=HII
+Sh 2-107,"Sh 2-107, LBN 231",,BRTNB,5,emission,WISE K,WISE G077.384-03.659=K (desig 2.4'),,,,,,,3,"Sh 2-107=HII, LBN 231=HII"
+Sh 2-109,Sh 2-109,,BRTNB,1080,none,,"contains 44: WISE G079.296+00.270, WISE G079.915-00.504","contains 26: Mag 831, Mag 828","contains 8: vdB 136, vdB 131","contains 8: Ced 176a, Ced 177","contains 68: PN G078.9+00.7 Sd 1, PN G079.1-02.1 StDr 27","contains 9: G078.2+02.1, G076.9+01.0",,,Sh 2-109=HII
+Sh 2-110,"Sh 2-110, LBN 254",,BRTNB,50,none,,,,,,,,,3,"Sh 2-110=HII, LBN 254=HII"
+Sh 2-111,"Sh 2-111, LBN 287",,BRTNB,90,none,,,,,,contains 1: PN G081.6-17.5 El 1,,,3,"Sh 2-111=HII, LBN 287=HII"
+Sh 2-112,"Sh 2-112, LBN 337",,BRTNB,15,emission,WISE K,WISE G083.792+03.269=K (desig 0.7'),,,,,,,3,"Sh 2-112=HII, LBN 337=HII"
+Sh 2-113,"Sh 2-113, LBN 333",,BRTNB,15,none,,,,,,,,,3,"Sh 2-113=HII, LBN 333=HII"
+Sh 2-114,"Sh 2-114, LBN 347",,BRTNB,9,none,,,,,,,,,3,"Sh 2-114=HII, LBN 347=HII"
+Sh 2-115,"Sh 2-115, LBN 357",,BRTNB,30,emission,WISE K,WISE G084.741+03.873=K (desig 1.6'); WISE G085.192+03.902=K (desig 25.4'),,,,,,,3,"Sh 2-115=HII, LBN 357=HII"
+Sh 2-116,"Sh 2-116, Abell 71",,BRTNB,2,none,,,,,,PN G084.9+04.4 Abell 71=T (desig 0.9'),,,,"Sh 2-116=PN, Abell 71=PN"
+Sh 2-117,Sh 2-117,North American Nebula,BRTNB,240,emission,WISE K,"WISE G085.325-00.789=K (pos 15.7'); contains 2: WISE G085.055-00.158, WISE G085.241+00.021",contains 1: Mag 853,,,contains 1: PN G086.2-01.2 Ra 5,"contains 3: G085.9-00.6, G084.2-00.8",,,Sh 2-117=Cl*
+Sh 2-118,"Sh 2-118, LBN 405",,BRTNB,480,none,,,contains 1: Mag 862,,"contains 5: Ced 176f, Ced 176e","contains 3: PN G086.5-08.8 Hu 1-2, PN G084.6-07.9 Kn 26",,,4,"Sh 2-118=HII, LBN 405=HII"
+Sh 2-119,"Sh 2-119, LBN 391",,BRTNB,160,none,,,,,,contains 1: PN G086.9-03.4 Ou 5,,,3,"Sh 2-119=HII, LBN 391=HII"
+Sh 2-120,Sh 2-120,,BRTNB,1,emission,WISE K,WISE G090.213+02.040=K (desig 1.2'),,,,,,,,Sh 2-120=HII
+Sh 2-121,Sh 2-121,,BRTNB,1,emission,WISE K,WISE G090.226+01.718=K (desig 0.8'),,,,,,,,Sh 2-121=HII
+Sh 2-122,Sh 2-122,,BRTNB,40,none,,,,,,,,,,Sh 2-122=HII
+Sh 2-123,"Sh 2-123, LBN 414",,BRTNB,13,none,,,,,,PN G091.0-06.3 Sh2-123=T (desig 4.5'),,,4,"Sh 2-123=HII, LBN 414=HII"
+Sh 2-124,"Sh 2-124, LBN 426",,BRTNB,70,emission,WISE K,WISE G094.494-01.513=K (desig 1.8'),,,,,,,3,"Sh 2-124=HII, LBN 426=HII"
+Sh 2-125,Sh 2-125,Cocoon Nebula,BRTNB,9,emission,WISE K,WISE G094.389-05.513=K (desig 1.1'),,,,,,,,Sh 2-125=HII
+Sh 2-126,Sh 2-126,,BRTNB,160,none,,,,,,,,,,Sh 2-126=HII
+Sh 2-127,"Sh 2-127, LBN 436",,BRTNB,2,emission,WISE K,WISE G096.289+02.593=K (desig 0.2'),,,,,,,4,"Sh 2-127=HII, LBN 436=HII"
+Sh 2-128,"Sh 2-128, LBN 443",,BRTNB,1,emission,WISE K,WISE G097.515+03.173=K (desig 1.2'); WISE G097.528+03.184=K (desig 2.3'),,,,,,,3,"Sh 2-128=HII, LBN 443=HII"
+Sh 2-129,"Sh 2-129, LBN 428",Flying Bat,BRTNB,140,none,,,,,,,,,3,"Sh 2-129=HII, LBN 428=HII"
+Sh 2-130,Sh 2-130,,BRTNB,3,none,,,,,,,,,,Sh 2-130=HII
+Sh 2-132,"Sh 2-132, LBN 470",Lion Nebula,BRTNB,40,emission,WISE K; WR ring,WISE G102.877-00.695=K (desig 3.0'),,,,,,"WR 152, WR 153",2,"Sh 2-132=HII, LBN 470=HII"
+Sh 2-133,"Sh 2-133, LBN 476",,BRTNB,80,none,,,,,,,,,4,"Sh 2-133=HII, LBN 476=HII"
+Sh 2-134,"Sh 2-134, LBN 490",,BRTNB,160,none,,,contains 1: Mag 877,,"contains 3: Ced 199, Ced 190",contains 1: PN G102.5+02.6 Pa 166,,,3,"Sh 2-134=HII, LBN 490=HII"
+Sh 2-135,"Sh 2-135, LBN 492",,BRTNB,15,emission,WISE K,WISE G104.546+01.255=K (desig 3.3'),,,,,,,3,"Sh 2-135=HII, LBN 492=HII"
+Sh 2-136,Sh 2-136,Ghost Nebula,REFNB,38,reflection,Magakian C,,Mag 856=C (desig 0.6'),contains 1: vdB 141,,,,,,Sh 2-136=RNe
+Sh 2-137,"Sh 2-137, LBN 498",,BRTNB,90,none,,,contains 1: Mag 875,,,,,,4,"Sh 2-137=HII, LBN 498=HII"
+Sh 2-138,Sh 2-138,,BRTNB,1,none,,,,,inside 1: Ced 195a,,,,,Sh 2-138=HII
+Sh 2-139,"Sh 2-139, LBN 502",,BRTNB,10,emission,WISE K,WISE G105.779+00.048=K (desig 4.9'),,,"inside 2: Ced 195a, Ced 195b",,,,3,"Sh 2-139=HII, LBN 502=HII"
+Sh 2-140,"Sh 2-140, LBN 505",,BRTNB,30,emission,WISE K,WISE G106.605+05.252=K (desig 10.0'),,,contains 1: Ced 204,,,,3,"Sh 2-140=OpC, LBN 505=OpC"
+Sh 2-141,"Sh 2-141, LBN 509",,BRTNB,5,emission,WISE K,WISE G106.809+03.310=K (desig 1.5'),,,,,,,3,"Sh 2-141=bub, LBN 509=bub"
+Sh 2-143,Sh 2-143,,BRTNB,4,emission,WISE K,WISE G107.209-01.334=K (desig 7.8'),,,"inside 2: Ced 195b, Ced 195a",,,,,Sh 2-143=HII
+Sh 2-144,"Sh 2-144, LBN 512",,BRTNB,4,none,,,,,,,,,3,"Sh 2-144=HII, LBN 512=HII"
+Sh 2-145,Sh 2-145,,BRTNB,90,none,,,,,,,,,,Sh 2-145=HII
+Sh 2-146,"Sh 2-146, LBN 514",,BRTNB,2,emission,WISE K,WISE G108.191+00.586=K (desig 0.6'),,,,,,,4,"Sh 2-146=LP?, LBN 514=LP?"
+Sh 2-147,Sh 2-147,,BRTNB,2,none,,inside 1: WISE G108.273-01.066,,,,,inside 1: G108.2-00.6,,,Sh 2-147=HII
+Sh 2-148,Sh 2-148,,BRTNB,2,emission,WISE K,WISE G108.273-01.066=K (desig 4.9'); inside 1: WISE G108.375-01.056,,,,,inside 1: G108.2-00.6,,,Sh 2-148=HII
+Sh 2-149,"Sh 2-149, LBN 516",,BRTNB,1,emission,WISE K,WISE G108.375-01.056=K (desig 0.7'),,,,,inside 1: G108.2-00.6,,3,"Sh 2-149=HII, LBN 516=HII"
+Sh 2-150,"Sh 2-150, LBN 520",,BRTNB,40,emission,WISE K,WISE G108.503+06.356=K (desig 24.7'),contains 1: Mag 893,,,,,,3,"Sh 2-150=HII, LBN 520=HII"
+Sh 2-151,"Sh 2-151, LBN 517",,BRTNB,20,none,,,,,,,,,3,"Sh 2-151=HII, LBN 517=HII"
+Sh 2-152,"Sh 2-152, LBN 519",,BRTNB,2,none,,inside 1: WISE G108.764-00.952,,,,,,,3,"Sh 2-152=HII, LBN 519=HII"
+Sh 2-153,"Sh 2-153, LBN 518",,BRTNB,5,none,,,,,,,,,3,"Sh 2-153=HII, LBN 518=HII"
+Sh 2-154,"Sh 2-154, LBN 521",,BRTNB,60,none,,,,,,,,,3,"Sh 2-154=HII, LBN 521=HII"
+Sh 2-156,Sh 2-156,,BRTNB,2,emission,WISE K,WISE G110.099+00.042=K (desig 1.2'),,,inside 1: Ced 208,,,,,Sh 2-156=HII
+Sh 2-157,Sh 2-157,,BRTNB,60,emission,WISE K; WR ring,WISE G111.286-00.660=K (desig 0.3'),,,,,,WR 157,,Sh 2-157=HII
+Sh 2-158,"Sh 2-158, LBN 543",,BRTNB,10,emission,WISE K,WISE G111.558+00.804=K (pos 1.1'),,,Ced 209=- (pos 0.7'),,,,3,"Sh 2-158=OpC, LBN 543=Y*O"
+Sh 2-159,Sh 2-159,,BRTNB,7,emission,WISE K,WISE G111.612+00.371=K (desig 2.1'),,,,,,,,Sh 2-159=Y*O
+Sh 2-160,"Sh 2-160, LBN 551",,BRTNB,80,none,,,,,,,,,3,"Sh 2-160=HII, LBN 551=HII"
+Sh 2-161,"Sh 2-161, LBN 547",,BRTNB,55,emission,WISE K,WISE G111.946+01.336=K (desig 16.7'); contains 1: WISE G111.558+00.804,,,contains 1: Ced 209,,,,3,Sh 2-161=HII
+Sh 2-163,"Sh 2-163, LBN 557",,BRTNB,10,emission,WISE K,WISE G113.595-00.749=K (desig 6.5'),,,,,,,3,"Sh 2-163=HII, LBN 557=HII"
+Sh 2-164,"Sh 2-164, LBN 554",,BRTNB,3,emission,WISE K,WISE G113.900-01.613=K (desig 0.7'),,,,,,,3,"Sh 2-164=HII, LBN 554=HII"
+Sh 2-165,"Sh 2-165, LBN 565",,BRTNB,10,emission,WISE K,WISE G114.605-00.801=K (far 61.7'); WISE G114.626+00.219=K (pos 0.8'),,,,,inside 1: G114.3+00.3,,3,"Sh 2-165=HII, LBN 565=HII"
+Sh 2-166,"Sh 2-166, LBN 566",,BRTNB,10,emission,WISE K,WISE G114.626+00.219=K (far 59.9'); WISE G114.605-00.801=K (pos 1.8'),,,,,,,3,"Sh 2-166=HII, LBN 566=HII"
+Sh 2-167,Sh 2-167,,BRTNB,2,emission,WISE K,WISE G114.979+03.182=K (desig 1.5'); WISE G114.987+03.226=K (desig 4.0'),,,,,,,,Sh 2-167=HII
+Sh 2-168,"Sh 2-168, LBN 568",,BRTNB,7,emission,WISE K,WISE G115.785-01.561=K (desig 1.7'),,,,,,,2,"Sh 2-168=HII, LBN 568=HII"
+Sh 2-169,Sh 2-169,,BRTNB,5,emission,WISE K,WISE G115.885-01.707=K (desig 0.2'),,,,,,,,Sh 2-169=HII
+Sh 2-170,"Sh 2-170, LBN 577",,BRTNB,20,emission,WISE K,WISE G117.639+02.275=K (desig 0.8'),,,,,,,3,"Sh 2-170=HII, LBN 577=HII"
+Sh 2-172,Sh 2-172,,BRTNB,1,emission,WISE K,WISE G118.621-01.329=K (desig 0.9'),,,,,,,,Sh 2-172=HII
+Sh 2-173,"Sh 2-173, LBN 593",Phantom of the Opera Nebula,BRTNB,30,emission,WISE K,WISE G119.437-00.916=K (desig 1.0'),,,,,,,3,"Sh 2-173=HII, LBN 593=HII"
+Sh 2-174,"Sh 2-174, LBN 598",,BRTNB,10,none,,,,,,,,,3,"Sh 2-174=PN, LBN 598=PN"
+Sh 2-175,"Sh 2-175, LBN 596",,BRTNB,2,emission,WISE K,WISE G120.348+01.968=K (desig 1.2'),,,,,,,4,"Sh 2-175=HII, LBN 596=HII"
+Sh 2-176,"Sh 2-176, LBN 597",,BRTNB,10,none,,,,,,PN G120.2-05.3 Sh 2-176=T (desig 6.0'),,,4,"Sh 2-176=PN, LBN 597=PN"
+Sh 2-177,Sh 2-177,,BRTNB,40,none,,,,,,,,,,Sh 2-177=HII
+Sh 2-178,"Sh 2-178, LBN 617",,BRTNB,420,none,,,,,,,,,3,"Sh 2-178=HII, LBN 617=HII"
+Sh 2-179,Sh 2-179,,BRTNB,1,none,,,,,,,,,,Sh 2-179=PN
+Sh 2-180,Sh 2-180,,BRTNB,15,none,,,,,,,,,,Sh 2-180=HII
+Sh 2-181,"Sh 2-181, LBN 614",,BRTNB,15,none,,,,,,,,,4,"Sh 2-181=HII, LBN 614=HII"
+Sh 2-182,Sh 2-182,,BRTNB,2,none,,,,,,,,,,Sh 2-182=HII
+Sh 2-183,"Sh 2-183, LBN 618",,BRTNB,35,emission,WISE K,WISE G123.207+02.831=K (desig 0.8'),,,,,,,4,"Sh 2-183=HII, LBN 618=HII"
+Sh 2-184,"Sh 2-184, LBN 615",Pacman Nebula,BRTNB,40,emission,WISE K,WISE G123.155-06.306=K (desig 3.2'),,,Ced 3=E (pos 3.5'),,,,3,"Sh 2-184=HII, LBN 615=HII"
+Sh 2-185,"Sh 2-185, vdB 5, LBN 625",Gamma Cassiopeiae Nebula,REFNB,120,both,Magakian C+E; vdB,,Mag 15=C+E (desig 29.1'),vdB 5=refl (desig 29.1'),"contains 2: Ced 4b, Ced 4a",,,,3,"Sh 2-185=HII, vdB 5=HXB, LBN 625=HII"
+Sh 2-186,Sh 2-186,,BRTNB,1,none,,,,,,,,,,Sh 2-186=HII
+Sh 2-187,Sh 2-187,,BRTNB,10,emission,Magakian E+C?; WISE K,WISE G126.664-00.801=K (desig 1.0'),Mag 18=E+C? (desig 0.5'),,,,,,,Sh 2-187=HII
+Sh 2-188,"Sh 2-188, LBN 633",,BRTNB,10,none,,,,,,PN G128.0-04.1 Sh 2-188=T (desig 4.1'),,,3,"Sh 2-188=PN, LBN 633=PN"
+Sh 2-189,Sh 2-189,,BRTNB,2,none,,,,,,PN G131.5+02.6 Abell 3=T (desig 1.3'),,,,Sh 2-189=PN
+Sh 2-190,Sh 2-190,Heart Nebula,BRTNB,150,emission,WISE K,WISE G134.970+00.699=K (desig 17.7'); WISE G133.712+01.221=K (desig 67.6'); WISE G133.678+01.212=K (desig 69.5'); contains 1: WISE G133.781+01.428,,,"Ced 7=E (pos 9.7'); contains 2: Ced 6a, Ced 6c",contains 1: PN G135.6+01.0 WeBo 1,,,,Sh 2-190=OpC
+Sh 2-191,"Sh 2-191, LBN 663",Maffei 1,BRTNB,2,none,,,,,,,,,4,"Sh 2-191=GiG, LBN 663=RNe"
+Sh 2-192,"Sh 2-192, LBN 661",,BRTNB,1,emission,WISE K,WISE G136.084+02.087=K (desig 1.3'),,,,,,,3,"Sh 2-192=HII, LBN 661=HII"
+Sh 2-193,"Sh 2-193, LBN 660",,BRTNB,2,emission,WISE K,WISE G136.119+02.118=K (desig 1.4'),,,,,,,3,"Sh 2-193=HII, LBN 660=HII"
+Sh 2-194,Sh 2-194,,BRTNB,2,emission,WISE K,WISE G136.117+02.058=K (desig 0.7'),,,,,,,,Sh 2-194=HII
+Sh 2-195,"Sh 2-195, LBN 665",,BRTNB,3,none,,,,,,,,,4,"Sh 2-195=HII, LBN 665=HII"
+Sh 2-196,"Sh 2-196, LBN 664",,BRTNB,4,emission,WISE K,WISE G136.448+02.519=K (desig 2.9'),,,,,,,3,"Sh 2-196=HII, LBN 664=HII"
+Sh 2-197,Sh 2-197,,BRTNB,5,none,,,,,,,,,,Sh 2-197=GiG
+Sh 2-198,"Sh 2-198, LBN 669",,BRTNB,9,none,,,,,,,,,3,"Sh 2-198=HII, LBN 669=HII"
+Sh 2-199,Sh 2-199,Soul Nebula,BRTNB,120,none,,contains 1: WISE G136.884+00.911,"contains 2: Mag 29, Mag 30",,"Ced 9a=e (pos 24.0'); contains 3: Ced 9c, Ced 9d",,,,,Sh 2-199=OpC
+Sh 2-200,"Sh 2-200, LBN 674",,BRTNB,6,none,,,,,,PN G138.1+04.1 Sh 2-200=T (desig 1.9'),,,4,"Sh 2-200=PN, LBN 674=PN"
+Sh 2-202,"Sh 2-202, LBN 677",,BRTNB,170,none,,,contains 1: Mag 39,contains 1: vdB 14,,,,,4,"Sh 2-202=HII, LBN 677=HII"
+Sh 2-203,"Sh 2-203, LBN 685",,BRTNB,45,emission,WISE K,WISE G143.555-01.542=K (desig 19.3'),,,,,,,4,"Sh 2-203=HII, LBN 685=HII"
+Sh 2-204,"Sh 2-204, LBN 689",,BRTNB,40,none,,,,,,,,,4,"Sh 2-204=HII, LBN 689=HII"
+Sh 2-205,"Sh 2-205, LBN 701",,BRTNB,80,emission,WISE K,WISE G147.984-00.335=K (desig 24.6'),,,,,,,3,"Sh 2-205=HII, LBN 701=HII"
+Sh 2-206,"Sh 2-206, LBN 706",,BRTNB,50,emission,WISE K,WISE G150.596-00.955=K (desig 1.2'),,,contains 1: Ced 25,,,,4,"Sh 2-206=HII, LBN 706=HII"
+Sh 2-207,"Sh 2-207, LBN 708",,BRTNB,4,emission,WISE K,WISE G151.180+02.124=K (desig 3.1'),,,,,,,4,"Sh 2-207=HII, LBN 708=HII"
+Sh 2-208,Sh 2-208,,BRTNB,1,emission,WISE K,WISE G151.273+01.961=K (desig 2.9'),,,,,,,,Sh 2-208=OpC
+Sh 2-209,"Sh 2-209, LBN 710",,BRTNB,14,emission,WISE K,WISE G151.609-00.233=K (desig 1.0'),,,,,,,4,"Sh 2-209=HII, LBN 710=HII"
+Sh 2-210,"Sh 2-210, LBN 712",,BRTNB,20,emission,WISE K,WISE G152.687+02.889=K (desig 6.9'),,,,,,,4,"Sh 2-210=HII, LBN 712=HII"
+Sh 2-211,"Sh 2-211, LBN 717",,BRTNB,2,emission,WISE K,WISE G154.646+02.438=K (desig 3.9'),,,,,,,3,"Sh 2-211=HII, LBN 717=HII"
+Sh 2-212,Sh 2-212,,BRTNB,5,emission,WISE K,WISE G155.372+02.613=K (desig 4.5'),,,,,,,,Sh 2-212=HII
+Sh 2-213,"Sh 2-213, LBN 731",,BRTNB,1,none,,,,,,PN G157.0-03.6 LBN 157.08-03.61=P (pos 1.0'),,,3,"Sh 2-213=HII, LBN 731=HII"
+Sh 2-214,"Sh 2-214, LBN 735",,BRTNB,4,none,,,,,,,,,4,"Sh 2-214=HII, LBN 735=HII"
+Sh 2-215,Sh 2-215,,BRTNB,2,none,,,,,,PN G158.3-05.6a Sh 2-215=T (desig 1.3'),,,,Sh 2-215=HII
+Sh 2-216,"Sh 2-216, LBN 744",,BRTNB,80,none,,,,,,PN G158.6+00.7 Sh 2-216=T (desig 17.9'),,,3,"Sh 2-216=PN, LBN 744=PN"
+Sh 2-217,"Sh 2-217, LBN 745",,BRTNB,9,emission,WISE K,WISE G159.159+03.331=K (desig 1.1'),,,,,,,3,"Sh 2-217=HII, LBN 745=HII"
+Sh 2-218,"Sh 2-218, LBN 750",,BRTNB,70,none,,,,,,,,,3,"Sh 2-218=HII, LBN 750=HII"
+Sh 2-219,"Sh 2-219, LBN 747",,BRTNB,3,emission,WISE K,WISE G159.354+02.576=K (desig 0.7'),,,,,inside 1: G160.9+02.6,,3,"Sh 2-219=HII, LBN 747=HII"
+Sh 2-220,Sh 2-220,California Nebula,BRTNB,320,emission,WISE K,WISE G159.957-12.738=K (pos 28.9'),,,Ced 26=E (pos 35.9'),,,,,Sh 2-220=HII
+Sh 2-221,"Sh 2-221, LBN 754",,BRTNB,120,none,,,,,,,G160.9+02.6=SNR (pos 20.3'),,4,"Sh 2-221=HII, LBN 754=HII"
+Sh 2-222,Sh 2-222,,BRTNB,6,reflection,Magakian C,,Mag 70=C (desig 0.9'),,Ced 35=C (pos 1.6'),,,,,Sh 2-222=OpC
+Sh 2-225,"Sh 2-225, LBN 778",,BRTNB,10,emission,WISE K,WISE G168.171+03.054=K (desig 4.7'),,,,,,,4,"Sh 2-225=HII, LBN 778=HII"
+Sh 2-226,"Sh 2-226, LBN 780",,BRTNB,3,emission,WISE K,WISE G168.470-00.982=K (desig 1.9'),,,,,,,4,"Sh 2-226=HII, LBN 780=HII"
+Sh 2-227,"Sh 2-227, LBN 781",,BRTNB,20,emission,WISE K,WISE G168.750+00.873=K (desig 8.3'),,,,,,,4,"Sh 2-227=HII, LBN 781=HII"
+Sh 2-228,Sh 2-228,,BRTNB,8,emission,WISE K,WISE G169.180-00.905=K (desig 2.3'),,,,,,,,Sh 2-228=HII
+Sh 2-229,Sh 2-229,Flaming Star Nebula,BRTNB,65,emission,WISE K,WISE G172.080-02.258=K (desig 8.9'),contains 1: Mag 95,contains 1: vdB 34,Ced 42=E (pos 9.0'),,,,,Sh 2-229=HII
+Sh 2-230,Sh 2-230,,BRTNB,300,none,,"contains 4: WISE G173.588-01.606, WISE G173.375-00.209","contains 4: Mag 95, Mag 98","contains 2: vdB 34, vdB 39","contains 4: Ced 43, Ced 46","contains 3: PN G173.1-00.1 RaBel 1, PN G172.1+00.8 PN A66 9",,,,Sh 2-230=HII
+Sh 2-231,"Sh 2-231, LBN 808",,BRTNB,10,none,,,,,,,,,3,"Sh 2-231=Y*O, LBN 808=Y*O"
+Sh 2-232,"Sh 2-232, LBN 805",,BRTNB,40,none,,,,,,contains 1: PN G173.5+03.2 Pu 2,,,3,"Sh 2-232=HII, LBN 805=HII"
+Sh 2-233,"Sh 2-233, LBN 802",,BRTNB,2,none,,,,,,,,,3,"Sh 2-233=HII, LBN 802=HII"
+Sh 2-235,Sh 2-235,,BRTNB,7.8,emission,WISE K,WISE G173.588-01.606=K (far 265.8'); WISE G173.599+02.803=K (pos 1.2'),,,,,,,,Sh 2-235=HII
+Sh 2-237,Sh 2-237,Fly Nebula,BRTNB,7,emission,WISE K,WISE G173.937+00.298=K (desig 3.9'),,,contains 1: Ced 49,,,,,Sh 2-237=OpC
+Sh 2-238,Sh 2-238,,BRTNB,1,reflection,Magakian CN,,Mag 66=CN (desig 2.1'),inside 1: vdB 28,,,,,,Sh 2-238=HH
+Sh 2-239,"Sh 2-239, LBN 821",,BRTNB,5,none,,,,,,,,,3,"Sh 2-239=HII, LBN 821=HII"
+Sh 2-241,"Sh 2-241, LBN 824",,BRTNB,10,both,Magakian C+E; WISE K,WISE G180.872+04.112=K (desig 1.4'),Mag 167=C+E (desig 1.3'),,,,,,3,"Sh 2-241=HII, LBN 824=RNe"
+Sh 2-242,"Sh 2-242, LBN 826",,BRTNB,7,emission,WISE K,WISE G182.349+00.148=K (desig 2.4'),,,,,,,3,"Sh 2-242=HII, LBN 826=HII"
+Sh 2-243,"Sh 2-243, LBN 830",,BRTNB,6,none,,,contains 1: Mag 123,inside 1: vdB 47,,,,,3,"Sh 2-243=HII, LBN 830=HII"
+Sh 2-245,"Sh 2-245, LBN 839",,BRTNB,720,none,,,contains 1: Mag 62,,,,,,4,"Sh 2-245=HII, LBN 839=HII"
+Sh 2-246,"Sh 2-246, LBN 838",,BRTNB,65,none,,,,,,,,,3,"Sh 2-246=HII, LBN 838=HII"
+Sh 2-247,"Sh 2-247, LBN 843",,BRTNB,10,emission,WISE K,WISE G188.935+00.755=K (desig 2.6'),,,,,,,4,"Sh 2-247=HII, LBN 843=HII"
+Sh 2-250,"Sh 2-250, LBN 846",,BRTNB,10,none,,,,,,,,,3,"Sh 2-250=HII, LBN 846=HII"
+Sh 2-251,Sh 2-251,,BRTNB,35,none,,,,,,,,,,Sh 2-251=HII
+Sh 2-253,Sh 2-253,,BRTNB,5,none,,,,,,,,,,Sh 2-253=HII
+Sh 2-254,"Sh 2-254, LBN 858",,BRTNB,11,emission,WISE K,WISE G192.499-00.142=K (desig 0.6'),,,,,,,3,"Sh 2-254=HII, LBN 858=HII"
+Sh 2-255,Sh 2-255,,BRTNB,3,emission,WISE K,WISE G192.638-00.008=K (desig 0.3'),,,Ced 72=- (pos 1.4'),,,,,Sh 2-255=HII
+Sh 2-257,Sh 2-257,,BRTNB,3,emission,WISE K,WISE G192.584-00.043=K (desig 1.9'); WISE G192.578-00.083=K (desig 2.0'),,,,,,,,Sh 2-257=HII
+Sh 2-258,Sh 2-258,,BRTNB,1,emission,WISE K,WISE G192.720+00.038=K (desig 1.2'),,,,,,,,Sh 2-258=HII
+Sh 2-259,Sh 2-259,,BRTNB,2,none,,,,,,,,,,Sh 2-259=HII
+Sh 2-260,"Sh 2-260, LBN 860",,BRTNB,22,none,,,,,,,,,3,"Sh 2-260=HII, LBN 860=HII"
+Sh 2-261,"Sh 2-261, LBN 863",Lower's Nebula,BRTNB,30,emission,WISE K,WISE G194.138-01.996=K (pos 6.3'),,,Ced 64=E (pos 2.8'),,,,3,"Sh 2-261=HII, LBN 863=HII"
+Sh 2-262,"Sh 2-262, LBN 868",,BRTNB,20,none,,,,,,,,,4,"Sh 2-262=HII, LBN 868=HII"
+Sh 2-263,"Sh 2-263, LBN 866",,BRTNB,20,both,Magakian C+E; vdB,,Mag 97=C+E (desig 4.4'),vdB 38=refl (pos 4.6'),Ced 44=c (pos 6.4'),,,,1,"Sh 2-263=HII, LBN 866=HII"
+Sh 2-264,Sh 2-264,Orion's Head,BRTNB,390,emission,WISE K,WISE G195.335-12.122=K (desig 26.8'),"contains 3: Mag 144, Mag 104",,"contains 4: Ced 54, Ced 59","contains 2: PN G196.6-10.9 NGC 2022, PN G193.6-09.5 H 3-75",,,,Sh 2-264=HII
+Sh 2-265,"Sh 2-265, LBN 869",,BRTNB,70,none,,,,,,,,,4,"Sh 2-265=HII, LBN 869=HII"
+Sh 2-266,Sh 2-266,,BRTNB,1,none,,,,,,,,,,Sh 2-266=Ae*
+Sh 2-267,"Sh 2-267, LBN 875",,BRTNB,4,emission,WISE K,WISE G196.220-01.204=K (desig 1.5'),,,,,,,3,"Sh 2-267=HII, LBN 875=HII"
+Sh 2-268,Sh 2-268,,BRTNB,60,emission,WISE K,WISE G196.791-02.378=K (desig 37.3'),,,,,,,,Sh 2-268=HII
+Sh 2-269,"Sh 2-269, LBN 876",,BRTNB,4,emission,WISE K,WISE G196.448-01.673=K (desig 1.1'); inside 1: WISE G196.791-02.378,,,,,,,3,"Sh 2-269=HII, LBN 876=HII"
+Sh 2-270,"Sh 2-270, LBN 877",,BRTNB,1,emission,WISE K,WISE G196.833-03.106=K (desig 0.4'); inside 1: WISE G196.791-02.378,,,,,,,3,"Sh 2-270=HII, LBN 877=HII"
+Sh 2-271,Sh 2-271,,BRTNB,2,emission,WISE K,WISE G197.786-02.320=K (desig 4.1'); inside 1: WISE G196.791-02.378,,,,,,,,Sh 2-271=HII
+Sh 2-272,Sh 2-272,,BRTNB,1,none,,"inside 2: WISE G197.786-02.320, WISE G196.791-02.378",,,,,,,,Sh 2-272=HII
+Sh 2-273,Sh 2-273,Cone Nebula,BRTNB,250,emission,WISE K,WISE G202.968+02.083=K (desig 6.3'); contains 1: WISE G201.535+01.597,"contains 4: Mag 210, Mag 211",contains 1: vdB 82,"contains 6: Ced 84b, Ced 84c","contains 2: PN G201.7+02.5 K 4-48, PN G204.8+02.7 Ri 1",,,,Sh 2-273=OpC
+Sh 2-276,Sh 2-276,Barnard's Loop,BRTNB,600,none,,contains 1: WISE G206.466-16.349,"contains 20: Mag 151, Mag 147","contains 9: vdB 59, vdB 60","contains 13: Ced 55u, Ced 55v",,,,,Sh 2-276=HII
+Sh 2-277,Sh 2-277,Flame Nebula,BRTNB,120,emission,WISE K,WISE G206.466-16.349=K (desig 38.6'),"contains 5: Mag 135, Mag 141","contains 4: vdB 52, vdB 57","Ced 55n=C+E (pos 4.9'); contains 5: Ced 55o, Ced 55q",,,,,Sh 2-277=HII
+Sh 2-278,"Sh 2-278, LBN 956",,BRTNB,50,none,,,,inside 1: vdB 36,,,,,3,"Sh 2-278=HII, LBN 956=HII"
+Sh 2-279,Sh 2-279,,BRTNB,20,none,,,,inside 1: vdB 36,"Ced 55e=C+E (pos 2.5'); contains 2: Ced 55b, Ced 55c",,,,,Sh 2-279=HII
+Sh 2-280,"Sh 2-280, LBN 970",,BRTNB,40,emission,WISE K,WISE G208.741-02.634=K (desig 1.6'),,,,,,,3,"Sh 2-280=HII, LBN 970=HII"
+Sh 2-281,Sh 2-281,Orion Nebula,BRTNB,60,emission,WISE K,"WISE G209.107-19.510=K (pos 3.8'); contains 2: WISE G209.037-19.377, WISE G208.921-19.268",,inside 1: vdB 36,"Ced 55d=E (pos 7.8'); contains 3: Ced 55a, Ced 55g",,,,,Sh 2-281=HII
+Sh 2-282,"Sh 2-282, LBN 978",,BRTNB,40,emission,WISE K,WISE G210.187-02.169=K (desig 11.1'),,,,,,,3,"Sh 2-282=HII, LBN 978=HII"
+Sh 2-283,Sh 2-283,,BRTNB,3,emission,WISE K,WISE G210.788-02.545=K (desig 3.4'),,,,,,,,Sh 2-283=HII
+Sh 2-284,"Sh 2-284, LBN 983",,BRTNB,80,emission,WISE K,WISE G212.021-01.309=K (desig 1.6'),,,,,,,3,"Sh 2-284=HII, LBN 983=HII"
+Sh 2-285,Sh 2-285,,BRTNB,1,none,,WISE G216.729-00.113=K (far 180.0'),,,,,inside 1: G213.0-00.6,,,Sh 2-285=HII
+Sh 2-286,Sh 2-286,,BRTNB,6,emission,WISE K,WISE G217.297-01.393=K (desig 1.8'),,,,,,,,Sh 2-286=HII
+Sh 2-287,"Sh 2-287, LBN 1012",,BRTNB,12,emission,WISE K,WISE G218.131-00.397=K (desig 0.3'),,,,,,,4,"Sh 2-287=HII, LBN 1012=HII"
+Sh 2-288,"Sh 2-288, LBN 1013",,BRTNB,1,both,Magakian C+E; WISE K,WISE G218.737+01.850=K (desig 1.4'),Mag 249=C+E (desig 1.4'),,,,,,3,"Sh 2-288=HII, LBN 1013=HII"
+Sh 2-289,"Sh 2-289, LBN 1014",,BRTNB,11,emission,WISE K,WISE G218.808-04.558=K (desig 2.7'),,,,,,,2,"Sh 2-289=HII, LBN 1014=HII"
+Sh 2-291,"Sh 2-291, LBN 1020",,BRTNB,8,emission,WISE K,WISE G220.524-02.759=K (desig 1.0'),,,,,,,4,"Sh 2-291=HII, LBN 1020=HII"
+Sh 2-292,Sh 2-292,,BRTNB,21,both,Magakian C+E; WISE K; vdB,WISE G223.765-01.861=K (desig 4.2'),Mag 246=C+E (desig 0.3'),vdB 93=refl (pos 0.3'),,,,,,Sh 2-292=RNe
+Sh 2-293,"Sh 2-293, LBN 1030",,BRTNB,11,both,Magakian C+E; WISE K; vdB,WISE G224.149-02.913=K (desig 3.2'),Mag 233=C+E (desig 0.7'),vdB 88=refl (pos 0.7'),,,,,2,"Sh 2-293=Ae*, LBN 1030=Ae*"
+Sh 2-294,"Sh 2-294, LBN 1032",,BRTNB,8,emission,WISE K,WISE G224.158+01.213=K (desig 2.3'),,,,,,,3,"Sh 2-294=HII, LBN 1032=HII"
+Sh 2-295,"Sh 2-295, LBN 1035",,BRTNB,8,both,Magakian C+E; WISE K; vdB,WISE G224.405-02.740=K (desig 0.4'),Mag 236=C+E (desig 0.6'),vdB 90=refl (pos 0.6'),,,,,2,"Sh 2-295=HII, LBN 1035=HII"
+Sh 2-297,"Sh 2-297, vdB 94, LBN 1039",,BRTNB/REFNB,11.2,both,Magakian C+E; WISE K; vdB,WISE G225.470-02.587=K (desig 0.5'); inside 1: WISE G224.895-02.059,Mag 247=C+E (desig 0.1'),vdB 94=refl (desig 0.0'),Ced 90=C (desig 0.0'),,,,2,"Sh 2-297=HII, vdB 94=*, LBN 1039=HII"
+Sh 2-298,Sh 2-298,Thor's Helmet,BRTNB,22,emission,WISE K,WISE G227.760-00.127=K (desig 2.4'),,,,,,,,Sh 2-298=HII
+Sh 2-299,Sh 2-299,,BRTNB,1,none,,,,,,,,,,Sh 2-299=HII
+Sh 2-300,Sh 2-300,,BRTNB,3,emission,WISE K,WISE G231.142+01.503=K (desig 1.2'),,,,,,,,Sh 2-300=HII
+Sh 2-301,"Sh 2-301, RCW 6, LBN 1044",,BRTNB,8,emission,WISE K,WISE G231.481-04.401=K (desig 1.8'),,,,,,,3,"Sh 2-301=HII, RCW 6=HII, LBN 1044=HII"
+Sh 2-302,"Sh 2-302, RCW 7, LBN 1046",Snowman Nebula,BRTNB,20,emission,WISE K,WISE G232.594+00.851=K (desig 3.0'),,,,,,,3,"Sh 2-302=HII, RCW 7=HII, LBN 1046=HII"
+Sh 2-303,"Sh 2-303, LBN 1047",,BRTNB,90,none,,,,,,,,,3,"Sh 2-303=HII, LBN 1047=HII"
+Sh 2-304,"Sh 2-304, LBN 1049",,BRTNB,200,none,,,,,,,,,3,"Sh 2-304=HII, LBN 1049=HII"
+Sh 2-305,"Sh 2-305, LBN 1048",,BRTNB,4,emission,WISE K,WISE G233.753-00.193=K (desig 1.0'),,,,,,,4,"Sh 2-305=HII, LBN 1048=HII"
+Sh 2-306,"Sh 2-306, LBN 1050",,BRTNB,30,emission,WISE K,WISE G234.227-00.309=K (desig 6.2'),,,,,,,4,"Sh 2-306=HII, LBN 1050=HII"
+Sh 2-307,"Sh 2-307, RCW 12, LBN 1051",,BRTNB,4,emission,WISE K,WISE G234.576+00.833=K (desig 0.6'); WISE G234.644+00.834=K (desig 3.9'),,,,,,,4,"Sh 2-307=HII, RCW 12=HII, LBN 1051=HII"
+Sh 2-308,"Sh 2-308, LBN 1052",Dolphin Head Nebula,BRTNB,35,emission,WR ring,,,,,,,WR 6,3,"Sh 2-308=WR*, LBN 1052=WR*"
+Sh 2-309,"Sh 2-309, LBN 1053",,BRTNB,12,none,,,,,,,,,4,"Sh 2-309=HII, LBN 1053=HII"
+Sh 2-310,"Sh 2-310, LBN 1059",,BRTNB,480,none,,,"contains 13: Mag 257, Mag 258",contains 1: vdB 96,"contains 4: Ced 95, Ced 96a","contains 8: PN G237.3-08.4 BMP J0705-2528, PN G238.1-04.6 PHR J0722-2431",,,4,"Sh 2-310=HII, LBN 1059=HII"
+Sh 2-311,"Sh 2-311, LBN 1067",,BRTNB,16,emission,WISE K,WISE G243.244+00.406=K (desig 6.0'),,,contains 1: Ced 103,,,,3,"Sh 2-311=OpC, LBN 1067=OpC"
+Sh 2-312,"Sh 2-312, LBN 1077",,BRTNB,720,none,,,"contains 2: Mag 399, Mag 400",,,"contains 4: PN G253.5+10.7 K 1-2, PN G250.6+09.3 BMP J0844-2737",,,3,"Sh 2-312=HII, LBN 1077=HII"
+vdB 1,"vdB 1, LBN 578",,REFNB,8.6,reflection,Magakian C; vdB,,Mag 3=C (desig 0.0'),vdB 1=refl (desig 0.0'),,,,,1,"vdB 1=**, LBN 578=RNe"
+vdB 2,"vdB 2, LBN 590",,REFNB,3.4,reflection,Magakian C; vdB,,Mag 5=C (desig 0.1'),vdB 2=refl (desig 0.0'),Ced 1=c (desig 0.6'),,,,1,"vdB 2=*, LBN 590=RNe"
+vdB 3,"vdB 3, LBN 602",,REFNB,1.8,reflection,Magakian C; vdB,,Mag 8=C (desig 0.0'),vdB 3=refl (desig 0.0'),,,,,1,"vdB 3=*, LBN 602=RNe"
+vdB 4,vdB 4,,REFNB,8.4,reflection,Magakian C; vdB,,Mag 12=C (desig 0.0'),vdB 4=refl (desig 0.0'),,,,,,vdB 4=Ae*
+vdB 6,vdB 6,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 19=C (desig 0.0'),vdB 6=refl (desig 0.0'),,,,,,vdB 6=*
+vdB 7,vdB 7,,REFNB,6.2,reflection,Magakian C; vdB,,Mag 26=C (desig 0.1'); Mag 25=C (desig 2.8'),vdB 7=refl (desig 0.0'),,,,,,vdB 7=RNe
+vdB 8,"vdB 8, LBN 643",,REFNB,4.6,reflection,Magakian C; vdB,,Mag 27=C (desig 0.1'); Mag 28=C (far 64.6'),vdB 8=refl (desig 0.0'),,,,,1,"vdB 8=RNe, LBN 643=RNe"
+vdB 9,vdB 9,,REFNB,7.4,reflection,Magakian C; vdB,,Mag 28=C (desig 0.2'),vdB 9=refl (desig 0.0'),,,,,,vdB 9=cC*
+vdB 10,"vdB 10, LBN 680",,REFNB,16,reflection,Magakian C; vdB,,Mag 32=C (desig 0.1'),vdB 10=refl (desig 0.0'),,,,,1,"vdB 10=*, LBN 680=RNe"
+vdB 11,"vdB 11, LBN 678",,REFNB,6.2,reflection,Magakian C; vdB,,Mag 33=C (desig 0.1'),vdB 11=refl (desig 0.0'),,,,,1,"vdB 11=*, LBN 678=RNe"
+vdB 12,"vdB 12, LBN 734",,REFNB,4.6,reflection,Magakian C; vdB,,Mag 36=C (desig 0.1'),vdB 12=refl (desig 0.0'),Ced 12=c (desig 0.4'),,,,3,"vdB 12=*, LBN 734=RNe"
+vdB 13,vdB 13,,REFNB,4.6,reflection,Magakian C; vdB,,Mag 37=C (desig 0.0'),vdB 13=refl (desig 0.0'),Ced 13=- (desig 0.3'),,,,,vdB 13=Y*O
+vdB 14,"vdB 14, LBN 681",,REFNB,46,reflection,Magakian C; vdB,,Mag 39=C (desig 0.2'),vdB 14=refl (desig 0.0'),,,,,1,"vdB 14=s*b, LBN 681=HII"
+vdB 15,"vdB 15, LBN 684",,REFNB,54,reflection,Magakian C; vdB,,Mag 43=C (desig 0.1'),vdB 15=refl (desig 0.0'),Ced 14=c (desig 2.5'),,,,1,"vdB 15=sg*, LBN 684=HII"
+vdB 16,"vdB 16, LBN 746",,REFNB,9,reflection,Magakian C; vdB,,Mag 40=C (desig 0.1'),vdB 16=refl (desig 0.0'),Ced 15=c (desig 2.0'),,,,1,"vdB 16=*, LBN 746=RNe"
+vdB 18,"vdB 18, LBN 721",,REFNB,14.2,reflection,Magakian C; vdB,,Mag 46=C (desig 0.1'),vdB 18=refl (desig 0.0'),,,,,1,"vdB 18=a2*, LBN 721=RNe"
+vdB 20,vdB 20,,REFNB,22,reflection,Magakian C; vdB,,Mag 51=C (desig 0.1'),"vdB 20=refl (desig 0.0'); inside 2: vdB 21, vdB 22",Ced 19d=c (pos 0.9'); inside 1: Ced 19g,,,,,vdB 20=Be*
+vdB 23,vdB 23,,REFNB,34,reflection,Magakian C; vdB,,Mag 54=C (desig 0.1'),vdB 23=refl (desig 0.0'); inside 1: vdB 22,Ced 19l=c (pos 0.6'); inside 1: Ced 19g,,,,,vdB 23=Be*
+vdB 24,vdB 24,,REFNB,9,reflection,Magakian C; vdB,,Mag 55=C (desig 0.1'),vdB 24=refl (desig 0.0'),,,,,,vdB 24=Ae*
+vdB 25,vdB 25,,REFNB,8.6,reflection,Magakian C; vdB,,Mag 59=C (desig 0.1'),vdB 25=refl (desig 0.0'),,,,,,vdB 25=**
+vdB 26,"vdB 26, LBN 828",,REFNB,11.4,reflection,Magakian C; vdB,,Mag 60=C (desig 0.2'),vdB 26=refl (desig 0.0'),,,,,1,"vdB 26=*, LBN 828=RNe"
+vdB 27,"vdB 27, LBN 785",,REFNB,8.6,reflection,Magakian CN; vdB,,Mag 65=CN (desig 0.1'),vdB 27=refl (desig 0.0'),Ced 31=- (desig 0.9'),,,,3,"vdB 27=TT*, LBN 785=RNe"
+vdB 29,"vdB 29, LBN 792",,REFNB,13.6,reflection,Magakian C; vdB,,Mag 84=C (desig 0.1'),vdB 29=refl (desig 0.0'),,,,,1,"vdB 29=*, LBN 792=HII"
+vdB 30,vdB 30,,REFNB,46,both,Magakian C+E; vdB,,Mag 86=C+E (desig 0.1'),vdB 30=refl (desig 0.0'),,,,,,vdB 30=s*b
+vdB 31,"vdB 31, LBN 798",,REFNB,9,reflection,Magakian C; vdB,,Mag 87=C (desig 0.0'),vdB 31=refl (desig 0.0'),,,,,1,"vdB 31=Ae*, LBN 798=RNe"
+vdB 32,vdB 32,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 89=C (desig 0.1'),vdB 32=refl (desig 0.0'),,,,,,vdB 32=*
+vdB 35,vdB 35,,REFNB,4,reflection,Magakian C; vdB,,Mag 94=C (desig 0.2'),vdB 35=refl (desig 0.0'),,,,,,vdB 35=*
+vdB 37,"vdB 37, LBN 850",,REFNB,15.4,reflection,Magakian C; vdB,,Mag 96=C (desig 0.0'),vdB 37=refl (desig 0.0'),,,,,3,"vdB 37=LP*, LBN 850=RNe"
+vdB 38,vdB 38,,REFNB,28,both,Magakian C+E; vdB,,Mag 97=C+E (desig 0.2'),vdB 38=refl (desig 0.0'),Ced 44=c (desig 1.8'),,,,,vdB 38=*
+vdB 39,vdB 39,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 98=C (desig 0.1'),vdB 39=refl (desig 0.0'),,,,,,vdB 39=*
+vdB 40,vdB 40,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 99=C (desig 0.1'),vdB 40=refl (desig 0.0'),inside 1: Ced 45,,,,,vdB 40=*
+vdB 41,vdB 41,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 101=C (desig 0.0'),vdB 41=refl (desig 0.0'),,,,,,vdB 41=*
+vdB 42,vdB 42,,REFNB,5.6,reflection,Magakian C; vdB,,Mag 105=C (desig 0.1'),vdB 42=refl (desig 0.0'); inside 1: vdB 36,,,,,,vdB 42=Ae*
+vdB 43,vdB 43,,REFNB,2.2,reflection,Magakian C; vdB,,Mag 106=C (desig 0.1'),vdB 43=refl (desig 0.0'),,,,,,vdB 43=*
+vdB 45,vdB 45,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 111=C (desig 0.1'),vdB 45=refl (desig 0.0'),,,,,,vdB 45=*
+vdB 47,vdB 47,,REFNB,10.2,reflection,Magakian C; vdB,,Mag 123=C (desig 0.1'),vdB 47=refl (desig 0.0'),,,,,,vdB 47=s*r
+vdB 48,"vdB 48, LBN 928",,REFNB,28,reflection,Magakian C; vdB,,Mag 118=C (desig 0.1'),vdB 48=refl (desig 0.0'),,,,,1,"vdB 48=**, LBN 928=RNe"
+vdB 49,"vdB 49, LBN 894",,REFNB,42,reflection,Magakian C; vdB,,Mag 127=C (desig 0.2'),vdB 49=refl (desig 0.0'),,,,,1,"vdB 49=Be*, LBN 894=RNe"
+vdB 53,vdB 53,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 134=C (desig 0.3'),vdB 53=refl (desig 0.0'),,,,,,vdB 53=*
+vdB 54,vdB 54,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 138=C (desig 1.5'),vdB 54=refl (desig 0.0'),,,,,,vdB 54=*
+vdB 55,vdB 55,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 139=C (desig 0.1'),vdB 55=refl (desig 0.0'),,,,,,vdB 55=Y*O
+vdB 56,vdB 56,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 142=C (desig 0.1'),vdB 56=refl (desig 0.0'),,,,,,vdB 56=*
+vdB 58,vdB 58,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 143=C (desig 0.0'),vdB 58=refl (desig 0.0'),,,,,,vdB 58=*
+vdB 61,vdB 61,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 156=C (desig 0.1'),vdB 61=refl (desig 0.0'),,,,,,vdB 61=*
+vdB 62,vdB 62,,REFNB,2.8,reflection,"Magakian C,CN?; vdB",,"Mag 159=C,CN? (desig 0.3')",vdB 62=refl (desig 0.0'),,,,,,vdB 62=RNe
+vdB 63,vdB 63,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 160=C (desig 0.1'),vdB 63=refl (desig 0.0'),,,,,,vdB 63=*
+vdB 64,vdB 64,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 163=C (desig 0.0'); Mag 162=C (desig 2.4'),vdB 64=refl (desig 0.0'),,,,,,vdB 64=RNe
+vdB 65,"vdB 65, LBN 823",,REFNB,4.6,reflection,Magakian C; vdB,,Mag 170=C (desig 1.1'),vdB 65=refl (desig 0.0'),Ced 61=- (desig 1.3'),,,,1,"vdB 65=*, LBN 823=RNe"
+vdB 68,"vdB 68, LBN 993",,REFNB,6.8,reflection,Magakian C; vdB,,Mag 174=C (desig 0.1'),vdB 68=refl (desig 0.0'),Ced 65=c (desig 0.3'),,,,1,"vdB 68=Y*O, LBN 993=HII"
+vdB 69,"vdB 69, LBN 995",,REFNB,6.2,reflection,Magakian C; vdB,,Mag 175=C (desig 0.1'),vdB 69=refl (desig 0.0'),Ced 66=c (desig 0.2'),,,,1,"vdB 69=EB*, LBN 995=HII"
+vdB 70,"vdB 70, LBN 990",,REFNB,12,reflection,Magakian C; vdB,,Mag 178=C (desig 0.1'),vdB 70=refl (desig 0.0'),,,,,2,"vdB 70=Y*O, LBN 990=RNe"
+vdB 71,vdB 71,,REFNB,3.4,reflection,Magakian C; vdB,,Mag 180=C (desig 0.1'),vdB 71=refl (desig 0.0'),,,,,,vdB 71=*
+vdB 74,"vdB 74, LBN 1000",,REFNB,1.2,reflection,Magakian C; vdB,,Mag 183=C (desig 0.4'),vdB 74=refl (desig 0.0'),Ced 71=c (desig 0.5'),,,,1,"vdB 74=Y*O, LBN 1000=HII"
+vdB 77,vdB 77,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 195=C (desig 0.0'),vdB 77=refl (desig 0.0'),,,,,,vdB 77=*
+vdB 78,vdB 78,,REFNB,5.6,reflection,Magakian C; vdB,,Mag 199=C (desig 0.1'),vdB 78=refl (desig 0.0'),,,,,,vdB 78=~
+vdB 79,vdB 79,,REFNB,5.2,reflection,Magakian C; vdB,,Mag 201=C (desig 0.2'),vdB 79=refl (desig 0.0'),,,,,,vdB 79=*
+vdB 80,"vdB 80, LBN 1015",,REFNB,11.4,reflection,Magakian C; vdB,,Mag 198=C (desig 0.1'),vdB 80=refl (desig 0.0'),,,,,1,"vdB 80=Or*, LBN 1015=RNe"
+vdB 83,vdB 83,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 212=C (desig 0.6'),vdB 83=refl (desig 0.0'),,,,,,vdB 83=*
+vdB 84,vdB 84,,REFNB,2.8,reflection,Magakian C; vdB,,Mag 213=C (desig 0.3'),vdB 84=refl (desig 0.0'),,,,,,vdB 84=*
+vdB 86,vdB 86,,REFNB,4,reflection,Magakian C; vdB,,Mag 222=C (desig 0.1'),vdB 86=refl (desig 0.0'),,,,,,vdB 86=*
+vdB 87,"vdB 87, LBN 1023",,REFNB,2.8,both,Magakian C+E; vdB,,Mag 232=C+E (desig 0.2'),vdB 87=refl (desig 0.0'),,,,,1,"vdB 87=*, LBN 1023=RNe"
+vdB 88,vdB 88,,REFNB,14.2,both,Magakian C+E; WISE K; vdB,WISE G224.149-02.913=K (pos 3.7'),Mag 233=C+E (desig 0.1'),vdB 88=refl (desig 0.0'),,,,,,vdB 88=Ae*
+vdB 89,vdB 89,,REFNB,2.2,reflection,Magakian C; vdB,,Mag 235=C (desig 0.1'),vdB 89=refl (desig 0.0'),,,,,,vdB 89=*
+vdB 90,vdB 90,,REFNB,8,both,Magakian C; Magakian C+E; WISE K; vdB,WISE G224.405-02.740=K (pos 0.5'),Mag 236=C+E (desig 0.1'); Mag 238=C (desig 4.0'),vdB 90=refl (desig 0.0'),,,,,,vdB 90=SB*
+vdB 91,vdB 91,,REFNB,1.8,reflection,Magakian C; vdB,,Mag 239=C (desig 0.1'),vdB 91=refl (desig 0.0'),,,,,,vdB 91=*
+vdB 92,vdB 92,,REFNB,4,reflection,Magakian C; vdB,inside 1: WISE G224.895-02.059,Mag 242=C (desig 0.1'),vdB 92=refl (desig 0.0'),,,,,,vdB 92=RNe
+vdB 93,vdB 93,,REFNB,20,both,Magakian C+E; WISE K; vdB,WISE G223.765-01.861=K (pos 4.1'),Mag 246=C+E (desig 0.1'),vdB 93=refl (desig 0.0'),,,,,,vdB 93=RNe
+vdB 95,vdB 95,,REFNB,5.6,reflection,Magakian C; vdB,inside 1: WISE G224.895-02.059,Mag 248=C (desig 0.1'),vdB 95=refl (desig 0.0'),,,,,,vdB 95=**
+vdB 96,"vdB 96, LBN 1058",,REFNB,5.6,reflection,Magakian C; vdB,,Mag 258=C (desig 0.1'),vdB 96=refl (desig 0.0'),Ced 96a=c (pos 0.8'),,,,1,"vdB 96=*, LBN 1058=Y*O"
+vdB 97,vdB 97,,REFNB,2.2,reflection,Magakian C; vdB,,Mag 275=C (desig 1.0'),vdB 97=refl (desig 0.0'),,,,,,vdB 97=*
+vdB 98,"vdB 98, LBN 1062",,REFNB,16,reflection,Magakian C; vdB,,Mag 281=C (desig 0.1'),vdB 98=refl (desig 0.0'),Ced 101=c (desig 1.1'),,,,1,"vdB 98=**, LBN 1062=HII"
+vdB 99,vdB 99,,REFNB,200,reflection,Magakian C; vdB,,"Mag 644=C (desig 0.1'); contains 2: Mag 645, Mag 639",vdB 99=refl (desig 0.0'),"contains 2: Ced 125d, Ced 125b",,,,,vdB 99=SB*
+vdB 101,vdB 101,,REFNB,11.4,reflection,Magakian C; vdB,,Mag 660=C (desig 0.1'),vdB 101=refl (desig 0.0'),Ced 129a=c (pos 1.1'),,,,,vdB 101=*
+vdB 102,vdB 102,,REFNB,14.2,reflection,Magakian C; vdB,,Mag 661=C (desig 0.8'),vdB 102=refl (desig 0.0'),Ced 129b=C (pos 0.3'); inside 1: Ced 129c,,,,,vdB 102=a2*
+vdB 103,vdB 103,,REFNB,9,reflection,Magakian C; vdB,,Mag 662=C (desig 0.2'),vdB 103=refl (desig 0.0'),Ced 129c=C (pos 0.8'); inside 1: Ced 129b,,,,,vdB 103=*
+vdB 104,"vdB 104, LBN 1104",,REFNB,56,both,Magakian C+E; vdB,,Mag 663=C+E (desig 0.1'),vdB 104=refl (desig 0.0'),Ced 130=c (desig 0.2'),,,,1,"vdB 104=bC*, LBN 1104=HII"
+vdB 107,"vdB 107, LBN 1108",,REFNB,234,reflection,Magakian C; vdB,,"Mag 668=C (desig 0.1'); contains 2: Mag 669, Mag 664",vdB 107=refl (desig 0.0'); contains 1: vdB 108,"Ced 132=c (desig 0.5'); contains 2: Ced 134, Ced 133",contains 1: PN G352.2+14.6 Kn J1631.3-2629,,,3,"vdB 107=s*r, LBN 1108=s*r"
+vdB 109,"vdB 109, LBN 5",,REFNB,36,reflection,Magakian C; vdB,,Mag 678=C (desig 0.2'),vdB 109=refl (desig 0.0'),,,,,2,"vdB 109=*, LBN 5=HII"
+vdB 110,vdB 110,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 711=C (desig 0.1'),vdB 110=refl (desig 0.0'),,,,,,vdB 110=Pe*
+vdB 111,"vdB 111, LBN 88",,REFNB,12.4,reflection,Magakian C; vdB,,Mag 716=C (desig 0.0'),vdB 111=refl (desig 0.0'),,,,,1,"vdB 111=dS*, LBN 88=RNe"
+vdB 112,vdB 112,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 733=C (desig 0.1'),vdB 112=refl (desig 0.0'),,,,,,vdB 112=*
+vdB 113,"vdB 113, LBN 40",,REFNB,17,reflection,Magakian C; vdB,,Mag 748=C (desig 0.1'),vdB 113=refl (desig 0.0'),,,,,1,"vdB 113=sg*, LBN 40=HII"
+vdB 114,vdB 114,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 749=C (desig 1.9'),vdB 114=refl (desig 0.0'),,,,,,vdB 114=*
+vdB 116,vdB 116,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 752=C (desig 0.0'),vdB 116=refl (desig 0.0'),,,,,,vdB 116=*
+vdB 117,vdB 117,,REFNB,2.2,reflection,Magakian C; vdB,,Mag 756=C (desig 0.6'),vdB 117=refl (desig 0.0'),,,,,,vdB 117=*
+vdB 120,vdB 120,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 759=C (desig 0.2'),vdB 120=refl (desig 0.0'),,,,,,vdB 120=*
+vdB 121,vdB 121,,REFNB,0.6,reflection,Magakian C; vdB,,Mag 760=C (desig 0.1'),vdB 121=refl (desig 0.0'),,,,,,vdB 121=*
+vdB 122,vdB 122,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 764=C (desig 0.2'),vdB 122=refl (desig 0.0'),,,,,,vdB 122=SB*
+vdB 123,"vdB 123, LBN 96",,REFNB,3.4,reflection,Magakian C; vdB,,Mag 770=C (desig 0.2'),vdB 123=refl (desig 0.0'),,,,,1,"vdB 123=Or*, LBN 96=PN"
+vdB 125,vdB 125,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 787=C (desig 0.0'),vdB 125=refl (desig 0.0'),,,,,,vdB 125=*
+vdB 126,"vdB 126, LBN 134",,REFNB,8,reflection,Magakian C; vdB,,Mag 788=C (desig 0.1'),vdB 126=refl (desig 0.0'),Ced 167=c (desig 0.7'),,,,1,"vdB 126=*, LBN 134=RNe"
+vdB 127,vdB 127,,REFNB,66,reflection,vdB,contains 1: WISE G055.855-03.803,,vdB 127=refl (desig 0.0'),,contains 1: PN G055.7-03.8 IPHASX J194905.2+181503,,,,vdB 127=SB*
+vdB 128,vdB 128,,REFNB,8,reflection,Magakian C; vdB,,Mag 807=C (desig 0.1'),vdB 128=refl (desig 0.0'),,,,,,vdB 128=s*b
+vdB 129,vdB 129,,REFNB,96,reflection,Magakian C; vdB,,Mag 810=C (desig 0.2'),vdB 129=refl (desig 0.0'),,,,,,vdB 129=SB*
+vdB 130,vdB 130,,REFNB,1.2,reflection,Magakian C; vdB,,Mag 813=C (desig 1.7'),vdB 130=refl (desig 0.0'),,,,,,vdB 130=*
+vdB 131,vdB 131,,REFNB,5.6,reflection,Magakian C; vdB,,Mag 821=C (desig 0.1'),vdB 131=refl (desig 0.0'),,,,,,vdB 131=Be*
+vdB 132,vdB 132,,REFNB,5.6,reflection,Magakian C; vdB,,Mag 825=C (desig 0.1'),vdB 132=refl (desig 0.0'),,,,,,vdB 132=*
+vdB 133,"vdB 133, LBN 218",,REFNB,11.4,reflection,Magakian C; vdB,,Mag 830=C (desig 0.2'),vdB 133=refl (desig 0.0'),,,,,1,"vdB 133=*, LBN 218=HII"
+vdB 134,"vdB 134, LBN 379",,REFNB,22,reflection,Magakian C; vdB,,Mag 829=C (desig 0.1'),vdB 134=refl (desig 0.0'),,,,,1,"vdB 134=Pu*, LBN 379=HII"
+vdB 135,vdB 135,,REFNB,2.8,reflection,Magakian C; vdB,,Mag 833=C (desig 0.1'),vdB 135=refl (desig 0.0'),,,,,,vdB 135=*
+vdB 136,vdB 136,,REFNB,8.6,reflection,Magakian C; vdB,inside 1: WISE G081.452+00.594,Mag 835=C (desig 0.1'),vdB 136=refl (desig 0.0'),,,,,,vdB 136=*
+vdB 138,"vdB 138, LBN 403",,REFNB,7.4,reflection,Magakian C; vdB,,Mag 840=C (desig 0.1'),vdB 138=refl (desig 0.0'),,,,,1,"vdB 138=**, LBN 403=RNe"
+vdB 140,"vdB 140, LBN 446",,REFNB,20,reflection,Magakian C; vdB,,Mag 857=C (desig 0.0'),vdB 140=refl (desig 0.0'),Ced 191=c (far 473.8'),,,,1,"vdB 140=Be*, LBN 446=HII"
+vdB 141,"vdB 141, LBN 495",,REFNB,8.4,reflection,Magakian C; vdB,,Mag 856=C (desig 0.0'),vdB 141=refl (desig 0.0'),,,,,3,"vdB 141=*, LBN 495=RNe"
+vdB 142,vdB 142,,REFNB,1.2,reflection,Magakian CN; vdB,inside 1: WISE G099.484+03.801,Mag 863=CN (desig 0.1'),vdB 142=refl (desig 0.0'),,,,,,vdB 142=Y*O
+vdB 143,vdB 143,,REFNB,9.6,reflection,Magakian C; vdB,,Mag 864=C (desig 0.1'),vdB 143=refl (desig 0.0'),Ced 194=c (far 339.9'),,,,,vdB 143=Be*
+vdB 144,vdB 144,,REFNB,3.4,reflection,Magakian C; vdB,,Mag 865=C (desig 0.1'),vdB 144=refl (desig 0.0'),,,,,,vdB 144=*
+vdB 145,vdB 145,,REFNB,8.6,reflection,Magakian C; vdB,,Mag 869=C (desig 0.0'),vdB 145=refl (desig 0.0'),,,,,,vdB 145=SB*
+vdB 147,vdB 147,,REFNB,1.8,reflection,Magakian C; vdB,inside 1: WISE G094.389-05.513,Mag 874=C (desig 0.2'),vdB 147=refl (desig 0.0'),,,,,,vdB 147=Ae*
+vdB 148,vdB 148,,REFNB,3.4,reflection,Magakian C; vdB,,Mag 878=C (desig 0.0'),vdB 148=refl (desig 0.0'),,,,,,vdB 148=*
+vdB 149,"vdB 149, LBN 541",,REFNB,5.2,reflection,Magakian C; vdB,,Mag 879=C (desig 0.0'),vdB 149=refl (desig 0.0'),,,,,1,"vdB 149=Y*O, LBN 541=RNe"
+vdB 150,"vdB 150, LBN 546",,REFNB,11.4,reflection,Magakian C; vdB,,Mag 880=C (desig 0.1'),vdB 150=refl (desig 0.0'),,,,,1,"vdB 150=Y*O, LBN 546=RNe"
+vdB 151,vdB 151,,REFNB,10.8,reflection,Magakian C; vdB,,Mag 881=C (desig 0.1'),vdB 151=refl (desig 0.0'),,,,,,vdB 151=**
+vdB 152,"vdB 152, LBN 531",Wolf's Cave,REFNB,13.6,reflection,Magakian C; vdB,,Mag 882=C (desig 0.0'),vdB 152=refl (desig 0.0'),Ced 201=C (desig 0.4'),,,,3,"vdB 152=Y*O, LBN 531=RNe"
+vdB 153,"vdB 153, LBN 508",,REFNB,2.8,reflection,Magakian C; vdB,,Mag 889=C (desig 0.1'),vdB 153=refl (desig 0.0'),,,,,2,"vdB 153=Be*, LBN 508=RNe"
+vdB 154,"vdB 154, LBN 523",,REFNB,10.2,reflection,Magakian C; vdB,inside 1: WISE G108.503+06.356,Mag 894=C (desig 0.0'),vdB 154=refl (desig 0.0'),,,,,1,"vdB 154=bC*, LBN 523=RNe"
+vdB 155,vdB 155,,REFNB,6.2,reflection,Magakian C; vdB,,Mag 898=C (desig 0.1'); contains 1: Mag 899,vdB 155=refl (desig 0.0'),,,,,,vdB 155=Ae*
+vdB 156,vdB 156,,REFNB,188,reflection,Magakian C; vdB,,Mag 902=C (desig 0.0'),vdB 156=refl (desig 0.0'),,,,,,vdB 156=Be*
+vdB 157,vdB 157,,REFNB,4.6,reflection,Magakian C; vdB,,Mag 903=C (desig 0.0'),vdB 157=refl (desig 0.0'),,,,,,vdB 157=*
+vdB 158,vdB 158,,REFNB,3.4,reflection,Magakian C; vdB,,Mag 907=C (desig 0.1'),vdB 158=refl (desig 0.0'),,,,,,vdB 158=Pu*
+WPS 46,WPS 46,Vulcan Nebula,REFNB,80,none,,,,,,PN G143.5+38.7 WPS 46=P (desig 19.0'),,,,WPS 46=WD*
+WR 8,WR 8,,BRTNB,3.8,emission,WR ring,,,,,,,WR 8,,WR 8=WR*
+WR 16,WR 16,,BRTNB,7.4,emission,WR ring,,,,,,,WR 16,,WR 16=WR*
+WR 102,WR 102,,BRTNB,6.2,emission,WR ring,,,,,,,WR 102,,WR 102=WR*
+WR 128,WR 128,,BRTNB,10.7,emission,WR ring,,,inside 1: vdB 127,,,,WR 128,,WR 128=WR*
+WR 134,WR 134,,BRTNB,21.6,emission,WR ring,,,,,contains 1: PN G073.4+01.5 IRAS 20084+3604,,WR 134,,WR 134=WR*
+LBN 788,LBN 788,,BRTNB,5,reflection,Magakian CN,,Mag 67=CN (desig 0.6'),,Ced 33=C (desig 1.4'),,,,3,LBN 788=TT*
+LBN 814,LBN 814,,BRTNB,12.5,reflection,Magakian C,,Mag 68=C (desig 1.5'),,Ced 34=c (desig 1.5'),,,,1,LBN 814=HII
+LBN 879,LBN 879,,BRTNB,3,reflection,Magakian CN,,Mag 144=CN (desig 1.0'),,Ced 59=C+E (desig 1.3'),,,,3,LBN 879=HII
+LBN 183,LBN 183,,BRTNB,15,none,,,,,Ced 174=E (far 35.4'),,,,3,LBN 183=HII
+RCW 32,RCW 32,,BRTNB,20,none,,,,,Ced 106n=c (pos 1.9'),,,,,RCW 32=HII
+RCW 38,RCW 38,,BRTNB,20,emission,WISE K,WISE G267.935-01.075=K (desig 8.3'); WISE G267.710-00.814=K (desig 16.9'); contains 1: WISE G268.057-00.946,,,,,,,,RCW 38=SFR
+RCW 52,RCW 52,,BRTNB,7.3,emission,WISE K,WISE G287.247+00.355=K (pos 0.9'),,,,,,,,RCW 52=HII
+RCW 40,RCW 40,,BRTNB,7,emission,WISE K,WISE G269.174-01.436=K (desig 1.6'),,,,,,,,RCW 40=HII
+RCW 61,RCW 61,,BRTNB,15,both,Magakian C+E,,Mag 556=C+E (pos 1.1'),,Ced 117=e (pos 1.1'),,,,,RCW 61=HII
+Abell 11,Abell 11,,BRTNB,0.57,none,,,,,,,,,,Abell 11=G

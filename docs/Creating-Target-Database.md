@@ -32,6 +32,7 @@ that explains it. All intermediate files and logs are in
 | `validate.log` | Validation output for each input file (informational) |
 | `merge.log` | Files merged and duplicate warnings |
 | `scrubber.log` | Every change the scrubber made, record by record |
+| `nebula_types.log`, `nebula-types-report.txt` | The nebulae whose type `nebula_types.py` set; the ones whose type rests on no evidence, and the disputed ones |
 | `compare-report.txt` | Full comparison with the previous database |
 
 ## The pipeline
@@ -52,6 +53,7 @@ original/lbn_VII_9.tsv ────────┘  converters read    │
                     └────────── merge ───────────────┘
                                   │ fill galaxies' Mag from B-Mag
                                   │ apply "merged" overrides
+                                  │ apply nebula_types.csv
                                 scrub
                                   │
                   compare with src/data/ database ── fail? stop
@@ -120,7 +122,10 @@ added whole. To *replace* a value, use `manual/overrides.csv`.
 After the merge, `fill_bmag.py` gives a galaxy still without `Mag`, and
 whose twins have none, OpenNGC's `B-Mag` minus the galaxies' median B − V
 (0.76; see "Magnitude" in [data-decisions.md](data-decisions.md)). Then
-overrides with stage `merged` are applied.
+overrides with stage `merged` are applied, and last
+`nebula_types.py apply` sets the type of every nebula in
+`manual/nebula_types.csv` ("Nebula types" in
+[data-decisions.md](data-decisions.md)).
 
 **3. Scrub** (`scrubber.py`, full reference in [scrubber.md](scrubber.md)).
 The options `build.sh` uses, in the order the scrubber runs them. The
@@ -140,6 +145,11 @@ table](#the-catalogue-table)):
 | `--to-stars` | Change types 1STAR, 2STAR, ASTER to `Stars`, with Common "Single Star", "Double Star", "Asterism" |
 | `--null-sentinels` | Blank the placeholder magnitudes 79.9 and 99.9 |
 | `--catalogues` | Also add the `Group` column: twins (records joined through `Other`, taken after `--fill`) share the name of the member still in the database that ranks first in `Fill_rank` |
+
+After the scrub, `nebula_types.py check` stops the build when a listed
+nebula is missing or has another type, or when the twins of a group are
+different kinds, and writes `build/nebula-types-report.txt`: the nebulae
+whose type nothing backs, and the disputed ones.
 
 **4. Compare** (`compare.py`). The new database is compared with the one
 named in `src/data/targets-meta.json`. It prints totals, counts by catalogue
@@ -343,3 +353,8 @@ stays 3.
 scrubber keeps a Galactic-coordinate name (`PN G036.1-57.1`,
 `SNR G184.6-05.8`) without a space after the G when it normalizes `Other`.
 The CSV is unchanged; `format` stays 3.
+
+**v13 (December 2026).** Nebula types are settled from published evidence:
+`manual/nebula_types.csv`, applied after the merge and checked after the
+scrub by `bin/nebula_types.py` (astryx #526). The CSV is unchanged;
+`format` stays 3.

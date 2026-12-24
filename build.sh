@@ -16,8 +16,10 @@
 #      is the primary), then the manual lists, each filling gaps, then the
 #      names the Lynds converters add to existing targets;
 #      fill galaxies' empty Mag from OpenNGC's B-Mag (bin/fill_bmag.py);
-#      apply the "merged" overrides
-#   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py)
+#      apply the "merged" overrides, then the nebula types settled from
+#      published evidence (bin/nebula_types.py)
+#   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py); check
+#      the nebula types, and list the nebulae whose type has no evidence
 #   4. Compare the result with the database named in src/data/targets-meta.json
 #   5. Install into src/data/ (new CSV + targets-meta.json; previous CSV removed)
 #
@@ -42,7 +44,7 @@ for arg in "$@"; do
     case "$arg" in
         --dry-run) DRY_RUN=1 ;;
         --force)   FORCE=1 ;;
-        -h|--help) sed -n '2,24p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        -h|--help) sed -n '2,26p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
         *) echo "Unknown option: $arg (try --help)" >&2; exit 2 ;;
     esac
 done
@@ -128,7 +130,10 @@ step "2. Merge"
     > "$OUT/merged.bmag.csv" 2>"$OUT/fill_bmag.log"
 sed 's/^fill_bmag: /   /' "$OUT/fill_bmag.log"
 "$PY" bin/apply_overrides.py --stage merged --overrides manual/overrides.csv \
-    "$OUT/merged.bmag.csv" > "$OUT/merged.csv" 2>>"$OUT/overrides.log"
+    "$OUT/merged.bmag.csv" > "$OUT/merged.overrides.csv" 2>>"$OUT/overrides.log"
+# The types settled from published evidence, before the scrubber copies types to twins (astryx #526)
+"$PY" bin/nebula_types.py apply manual/nebula_types.csv "$OUT/merged.overrides.csv" \
+    > "$OUT/merged.csv" 2>"$OUT/nebula_types.log"
 echo "   $(( $(wc -l < "$OUT/merged.csv") - 1 )) records"
 echo "   $(grep -c '^override:' "$OUT/overrides.log" || true) overrides applied (details: build/overrides.log)"
 
@@ -159,6 +164,9 @@ TWIN_SIZE=$("$PY" bin/catalogues.py option manual/catalogues.csv twin-size)
     > "$OUT/scrubber-stdout.log" 2>&1
 COUNT=$(( $(wc -l < "$OUT/$TARGET_FILE") - 1 ))
 echo "   $COUNT records -> build/$TARGET_FILE"
+"$PY" bin/nebula_types.py check manual/nebula_types.csv "$OUT/$TARGET_FILE" "$OUT/nebula-types-report.txt" \
+    2> >(tee "$OUT/nebula_types-check.log" >&2)
+echo "   (listed in build/nebula-types-report.txt)"
 
 step "4. Compare with current database"
 PREV_ARGS=()

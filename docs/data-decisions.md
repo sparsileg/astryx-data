@@ -15,6 +15,47 @@ differently. Values that must replace OpenNGC's go in
 which stay identical to the published downloads so a newer release can be
 dropped in.
 
+## Nebula types
+
+OpenNGC and SAC type many nebulae by eye, or not at all, and the converters
+call an unspecified nebula `BRTNB` (emission). In December 2026 every nebula
+was checked against the specialist catalogues and, where they disagreed,
+against papers (astryx #526; the evidence is in
+`research/nebula-types-20261224/`). The result is `manual/nebula_types.csv`:
+one row per nebula, with its type and the source of it. `bin/nebula_types.py`
+applies it after the merge, over whatever the sources say.
+
+The order in which a type is decided:
+
+1. A paper that studied the nebula, where the catalogues conflict.
+2. Planetary nebula: HASH. Supernova remnant: Green's catalogue.
+3. Reflection nebula: Magakian (2003) and van den Bergh (1966), with
+   Cederblad's (1946) observed spectra.
+4. Emission nebula: the WISE catalogue of H II regions (Anderson et al.
+   2014), class K, a region with measured ionized gas.
+5. Otherwise the type its source gives, which the build reports.
+
+- *Mixed nebulae.* Many have both glowing gas and reflecting dust. The
+  database has one type per target, so a mixed nebula takes the type of its
+  main part, and its row says `mixed` and why.
+- *No evidence.* 387 nebulae are in none of these, and keep their source's
+  type. Each build lists them, and the disputed ones, in
+  `build/nebula-types-report.txt`.
+- *Checks.* The build stops when a listed nebula is missing or ends with
+  another type, or when two designations of one nebula have different kinds.
+
+Decisions worth knowing:
+
+- IC 63 (LBN 623) is `BRTNB`: hydrogen lit by Gamma Cassiopeiae is its main
+  part, though it also reflects the star's blue light.
+- vdB 34 (IC 405, the Flaming Star) and vdB 85 stay `BRTNB`: van den Bergh
+  lists them for their dust, but vdB 34 is an H II region in WISE and papers
+  treat vdB 85 (NGC 2282) as one.
+- Abell 35 (Sh 2-313) is `BRTNB`: HASH leaves it out, and its star ionizes
+  the gas around it (arXiv 1210.7614). NGC 6813 is `BRTNB` too.
+- Sh 2-52 is a planetary, Abell 65.
+- IC 1310, NGC 6250 and Abell 11 are left as they were.
+
 ## Position angle
 
 `Pos_angle` comes from OpenNGC only (its NGC file and addendum), about
@@ -128,6 +169,22 @@ Overrides at stage `openngc` correct them: NGC 755's `0764` (a double star
 - B 76 was given LDN 93 in `no-size-nebulae.csv`; LDN 93 is B 86, the Ink
   Spot, 552′ away.
 
+**Sharpless regions that are another object** (December 2026, astryx #526).
+`sharpless.csv` now names the other designation, so the two are twins:
+Sh 2-6 is NGC 6302, 2-52 Abell 65, 2-95 NGC 6842, 2-128 Abell 77,
+2-136 vdB 141, 2-189 Abell 3, 2-221 SNR G160.9+02.6, 2-238 NGC 1555,
+2-292 vdB 93, 2-293 vdB 88 and 2-295 vdB 90. Sh 2-52, 2-128 and 2-189 take
+the Abell object's position and size.
+
+- Seven more are the nebula of an object typed `CL+NB` (cluster with
+  nebula), and are not linked, because twins must be one kind of object:
+  Sh 2-11 (NGC 6357), 2-125 (IC 5146), 2-158 (NGC 7538), 2-190 (IC 1805),
+  2-199 (IC 1848), 2-222 (NGC 1579) and 2-281 (M 42).
+- Sh 2-249 listed IC 444, a separate small reflection nebula inside it.
+- Sh 2-191 is Maffei 1 and Sh 2-197 Maffei 2, both galaxies. Sh 2-191 named
+  LBN 663, which is not the galaxy; without the link LBN 663 is below the
+  LBN catalogue's cut and is no longer a target.
+
 Left as they are: M 102 = NGC 5866 (see "Overrides in use"), and SAC
 links OpenNGC can't check between objects that touch, such as NGC 5504A to
 NGC 5504, 1′ apart (OpenNGC has no NGC 5504A).
@@ -163,6 +220,10 @@ remnant, a bright nebula; overrides type it `SNREM`. OpenNGC types
 NGC 6334 (the Cat's Paw Nebula), an H II region, `SNREM`; an override
 makes it `BRTNB`, as SAC has it. In `sharpless.csv`, Sh 2-103 (the Cygnus
 Loop), Sh 2-244 (the Crab) and Sh 2-248 (IC 443) are `SNREM`.
+
+**IC 1318 is the nebula, not the star.** OpenNGC gives IC 1318 the names and
+magnitude (2.23) of Gamma Cygni, the star in front of it. Overrides blank
+them; Mag is now SAC's 14.9.
 
 **Collinder 399 renamed.** OpenNGC names Brocchi's Cluster (the Coathanger)
 `Cl399`; it is renamed to `Cr 399`, catalogue `Cr`, the prefix the converter
@@ -277,12 +338,13 @@ like the LDN converter (`bin/lynds.py`, `build/lbn-report.txt`,
 - *Named nebulae* get in whatever their brightness or size. SIMBAD's
   `NAME` identifiers for LBN objects all belong to nebulae the database
   has already. `manual/lbn_names.csv` holds names imagers use: Gecko
-  Nebula (LBN 437), Baby Eagle Nebula (LBN 777).
+  Nebula (LBN 437), Baby Eagle or Vulture Head Nebula (LBN 777).
 - *Size, position, type.* Lynds' two dimensions, no position angle.
   SIMBAD's position where it has the object (`simbad_lbn_positions.tsv`),
   otherwise Lynds' (B1950 to the nearest minute, precessed by VizieR);
   both are coarse, which the 10′ cut makes matter less. REFNB where
-  SIMBAD calls it a reflection nebula, otherwise BRTNB. Mag empty.
+  SIMBAD calls it a reflection nebula, otherwise BRTNB; then
+  `nebula_types.csv` decides ("Nebula types" above). Mag empty.
 - *IC 1396A and IC 1396B* (LBN 452, 14′ × 2′, and LBN 451, 12′ × 4′,
   both brightness 2), the Elephant's Trunk and its neighbour, are IC
   targets in `ic_addendum.csv`, at Lynds' positions. The name Elephant's
@@ -340,7 +402,7 @@ Extra, typed emission nebulae, and the rest were missing. Why each choice:
   red Sky Survey prints; the size is a circle twice the larger one, with no
   position angle. vdB 76 has neither radius and is dropped by
   `--rm-no-size`; it lies within IC 2169, which is in the database.
-- *Type* REFNB for all. A vdB that is also an NGC/IC object takes that
+- *Type* REFNB for all, unless `nebula_types.csv` says otherwise. A vdB that is also an NGC/IC object takes that
   record's position, type, size and names through `--fill`, as Messier and
   Caldwell do (NGC and IC rank above vdB in `--prefer`); the app then shows
   it once, under NGC or IC.
