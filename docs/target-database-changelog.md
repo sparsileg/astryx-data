@@ -8,6 +8,14 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798264866 (2026-12-26)
+
+15,683 targets (0). Sources unchanged. Compared with 1798260612: added 0,
+removed 0, changed 2.
+
+NGC 2359 and its twin LBN 1041 give Thor's Helmet, the usual name, before
+Duck Nebula, as Sh 2-298 already did.
+
 ## 1798260612 (2026-12-26)
 
 15,683 targets (+2). Sources unchanged. Compared with 1798245086: added 5,
