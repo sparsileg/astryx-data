@@ -21,7 +21,8 @@
 #   3. Scrub: cross-fill, dedupe, filter catalogues (bin/scrubber.py); check
 #      the nebula types, and list the nebulae whose type has no evidence
 #   4. Compare the result with the database named in src/data/targets-meta.json
-#   5. Install into src/data/ (new CSV + targets-meta.json; previous CSV removed)
+#   5. Install into src/data/ (new CSV, its imaging notes and
+#      targets-meta.json; previous CSV and notes removed)
 #
 # Full documentation: docs/Creating-Target-Database.md
 #
@@ -44,7 +45,7 @@ for arg in "$@"; do
     case "$arg" in
         --dry-run) DRY_RUN=1 ;;
         --force)   FORCE=1 ;;
-        -h|--help) sed -n '2,26p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+        -h|--help) sed -n '2,27p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
         *) echo "Unknown option: $arg (try --help)" >&2; exit 2 ;;
     esac
 done
@@ -140,6 +141,7 @@ echo "   $(grep -c '^override:' "$OUT/overrides.log" || true) overrides applied 
 step "3. Scrub"
 EPOCH=$(date +%s)
 TARGET_FILE="astryx-targets-${EPOCH}.csv"
+NOTES_FILE="astryx-target-notes-${EPOCH}.json"
 # Which catalogues to keep, prefer and turn into Extra: manual/catalogues.csv (astryx #477)
 KEEP=$("$PY" bin/catalogues.py option manual/catalogues.csv keep)
 PREFER=$("$PY" bin/catalogues.py option manual/catalogues.csv prefer)
@@ -199,13 +201,16 @@ fi
 
 step "5. Install into src/data/"
 mkdir -p "$DATA"
-cp "$OUT/$TARGET_FILE" "$DATA/"
-"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv manual/target-notes.md "$OUT/$TARGET_FILE" "$EPOCH" > "$OUT/targets-meta.json"
-cp "$OUT/targets-meta.json" "$DATA/targets-meta.json"
-for old in "$DATA"/astryx-targets-*.csv; do
-    [[ "$(basename "$old")" == "$TARGET_FILE" ]] || { rm -- "$old"; echo "   removed $(basename "$old")"; }
+"$PY" bin/target_notes.py export manual/target-notes.md "$OUT/$TARGET_FILE" > "$OUT/$NOTES_FILE"
+"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv "$OUT/$TARGET_FILE" "$OUT/$NOTES_FILE" "$EPOCH" > "$OUT/targets-meta.json"
+cp "$OUT/$TARGET_FILE" "$OUT/$NOTES_FILE" "$OUT/targets-meta.json" "$DATA/"
+for old in "$DATA"/astryx-targets-*.csv "$DATA"/astryx-target-notes-*.json; do
+    case "$(basename "$old")" in
+        "$TARGET_FILE"|"$NOTES_FILE") ;;
+        *) rm -- "$old"; echo "   removed $(basename "$old")" ;;
+    esac
 done
-echo "   installed $TARGET_FILE ($COUNT records) and targets-meta.json"
+echo "   installed $TARGET_FILE ($COUNT records), $NOTES_FILE and targets-meta.json"
 echo
 echo "Next: add an entry to docs/target-database-changelog.md, commit,"
 echo "then ./deploy.sh to copy the database into the astryx repo."

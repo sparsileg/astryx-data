@@ -7,7 +7,9 @@
         names no target, has no text or no source, or two are on one object
         (one Group).
 
-sources.py meta puts the notes in targets-meta.json with load().
+    target_notes.py export manual/target-notes.md TARGETS.csv
+        Check them the same way and print them as the JSON the app reads,
+        {designation: text}, a line of text to a paragraph or bullet.
 
 The file is Markdown. Each note starts with a "## " heading, the target's
 designation, and runs to the next one:
@@ -27,6 +29,7 @@ Uses only the Python standard library.
 """
 
 import csv
+import json
 import re
 import sys
 
@@ -89,14 +92,17 @@ def load(path, rows):
 
 
 def main():
-    if len(sys.argv) != 4 or sys.argv[1] != 'check':
+    if len(sys.argv) != 4 or sys.argv[1] not in ('check', 'export'):
         print(__doc__, file=sys.stderr)
         return 2
     with open(sys.argv[3], newline='', encoding='utf-8') as f:
         notes = load(sys.argv[2], list(csv.DictReader(f)))
     if notes is None:
         return 1
-    print(f'   {len(notes)} imaging notes')
+    if sys.argv[1] == 'export':
+        print(json.dumps(notes, indent=4, ensure_ascii=False))
+    else:
+        print(f'   {len(notes)} imaging notes')
     return 0
 
 

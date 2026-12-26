@@ -35,7 +35,7 @@ intended.
 | Path | What it is |
 |---|---|
 | `build.sh`, `deploy.sh` | Build the database; copy it to the astryx repo |
-| `src/data/` | The current database (`astryx-targets-<version>.csv`) and `targets-meta.json`, which the app reads |
+| `src/data/` | The current database (`astryx-targets-<version>.csv`), its imaging notes (`astryx-target-notes-<version>.json`) and `targets-meta.json`, which names both; the app reads all three |
 | `target-lists/original/` | Downloaded source catalogues, unmodified. Versions and checksums in `sources.json`; see [SOURCES.md](target-lists/original/SOURCES.md) |
 | `target-lists/manual/` | Hand-made lists and corrections merged on top of the sources |
 | `target-lists/bin/` | The Python scripts `build.sh` runs |

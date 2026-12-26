@@ -166,14 +166,15 @@ build unless `--force` is given:
 It also warns, without stopping, about objects in the manual lists that
 aren't in the result.
 
-**5. Install.** The new `astryx-targets-<version>.csv` and
-`targets-meta.json` go into `src/data/`, and the previous CSV is removed.
+**5. Install.** The new `astryx-targets-<version>.csv`, its imaging notes
+(`astryx-target-notes-<version>.json`) and `targets-meta.json` go into
+`src/data/`, and the previous CSV and notes are removed.
 The version is the Unix time of the build; the app reloads its targets
 whenever the version is newer than the one it has stored.
 
 **Deploy.** `deploy.sh` checks the record count against `targets-meta.json`,
-copies both files to `astryx/src/data/`, removes older CSVs there, and shows
-the astryx `git status`. It doesn't commit.
+copies the three files to `astryx/src/data/`, removes older CSVs and notes
+there, and shows the astryx `git status`. It doesn't commit.
 
 **Delivery.** Committing and pushing astryx publishes the database:
 
@@ -230,12 +231,16 @@ the app reads; `catalogues`, the kept catalogues of the catalogue table in
 display order, each with its `name`, designation `prefixes`, display `rank`
 and `count`; `renames`, each former target name with the name it has now
 (from `manual/renames.csv`), so the app finds data saved under the old
-one; `notes`, the imaging notes by designation (from
-`manual/target-notes.md`; a paragraph a line, a list item starting `- `);
+one; `notesFilename`, the file of imaging notes that goes with the CSV;
 and `generated` and `sources` (source versions) for people. `format`
 (set in `bin/sources.py`) is
 raised only when the CSV changes in a way older apps can't read; they then
 ignore the new database instead of breaking. A file without it is format 1.
+
+`astryx-target-notes-<version>.json` holds the imaging notes, the text by
+designation (from `manual/target-notes.md`; a paragraph a line, a list item
+starting `- `). It has the CSV's version, and the app downloads the two
+together. A change to the notes alone needs a build too.
 
 ## Updating a source catalogue
 
@@ -365,3 +370,8 @@ scrub by `bin/nebula_types.py` (astryx #526). The CSV is unchanged;
 `manual/target-notes.md`, checked by `bin/target_notes.py` against the
 scrubbed database, goes into `targets-meta.json` as `notes`. The CSV is
 unchanged; `format` stays 3, and an older app ignores the notes.
+
+**v15 (December 2026).** The imaging notes move from `targets-meta.json` to
+a file of their own, `astryx-target-notes-<version>.json`, which
+`targets-meta.json` names as `notesFilename` (astryx #530). `format` stays
+3; Astryx 1.133.0, which looks for them in `targets-meta.json`, shows none.

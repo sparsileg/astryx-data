@@ -4,8 +4,8 @@
 #
 #   ./deploy.sh [ASTRYX_REPO]      default: ../astryx next to this repo
 #
-# Copies src/data/targets-meta.json and the CSV it names into
-# ASTRYX_REPO/src/data/, removes any other astryx-targets-*.csv there, and
+# Copies src/data/targets-meta.json and the CSV and imaging notes it names
+# into ASTRYX_REPO/src/data/, removes any other version of the two there, and
 # shows the resulting git status. It does not commit in the astryx repo.
 
 set -euo pipefail
@@ -21,8 +21,10 @@ fail() { echo "DEPLOY FAILED: $*" >&2; exit 1; }
 [[ -d "$DEST" ]] || fail "$DEST does not exist (pass the astryx repo path as an argument)"
 
 NAME=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["filename"])' "$SRC/targets-meta.json")
+NOTES=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["notesFilename"])' "$SRC/targets-meta.json")
 COUNT=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["count"])' "$SRC/targets-meta.json")
 [[ -f "$SRC/$NAME" ]] || fail "targets-meta.json names $NAME, which is not in $SRC"
+[[ -f "$SRC/$NOTES" ]] || fail "targets-meta.json names $NOTES, which is not in $SRC"
 
 ACTUAL=$(( $(wc -l < "$SRC/$NAME") - 1 ))
 [[ "$ACTUAL" -eq "$COUNT" ]] || fail "$NAME has $ACTUAL records but targets-meta.json says $COUNT"
@@ -32,12 +34,15 @@ if [[ -n "$(git -C "$ROOT" status --porcelain -- src/data target-lists/manual ta
     echo "         Consider committing them so the deployed database is recorded."
 fi
 
-cp "$SRC/$NAME" "$SRC/targets-meta.json" "$DEST/"
-for old in "$DEST"/astryx-targets-*.csv; do
-    [[ "$(basename "$old")" == "$NAME" ]] || { rm -- "$old"; echo "removed $(basename "$old")"; }
+cp "$SRC/$NAME" "$SRC/$NOTES" "$SRC/targets-meta.json" "$DEST/"
+for old in "$DEST"/astryx-targets-*.csv "$DEST"/astryx-target-notes-*.json; do
+    case "$(basename "$old")" in
+        "$NAME"|"$NOTES") ;;
+        *) [[ ! -e "$old" ]] || { rm -- "$old"; echo "removed $(basename "$old")"; } ;;
+    esac
 done
 
-echo "Deployed $NAME ($COUNT records) to $DEST"
+echo "Deployed $NAME ($COUNT records) and $NOTES to $DEST"
 echo
 git -C "$ASTRYX" status --short -- src/data || true
 echo
