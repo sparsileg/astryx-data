@@ -214,7 +214,7 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other,Pos_a
 |---|---|
 | Object | Designation: `M 31`, `NGC 224`, `Sh 2-155`, `B 33` |
 | Catalogue | A kept catalogue of `manual/catalogues.csv`: Messier, NGC, IC, Caldwell, Sharpless, Barnard, vdB, LDN, LBN, Abell, Arp, SNR, Extra, Exotic, Minor Planet, Planet |
-| Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL, Stars (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
+| Type | SAC type code: GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, GALCL, Stars; Astryx's own CL+EN and CL+RN, cluster with emission or reflection nebula, in place of SAC's CL+NB (also QUASR, MPLAN (minor planet), PLNET (planet) in manual lists) |
 | RA | Right ascension, decimal hours, J2000 |
 | Dec | Declination, decimal degrees, J2000 |
 | Const | Constellation, three-letter upper case |
@@ -375,3 +375,10 @@ unchanged; `format` stays 3, and an older app ignores the notes.
 a file of their own, `astryx-target-notes-<version>.json`, which
 `targets-meta.json` names as `notesFilename` (astryx #530). `format` stays
 3; Astryx 1.133.0, which looks for them in `targets-meta.json`, shows none.
+
+**v16 (December 2026).** SAC's `CL+NB`, cluster with nebulosity, is split
+into `CL+EN` (emission nebula) and `CL+RN` (reflection nebula) (astryx
+#533). The sources and converters still say `CL+NB`;
+`manual/nebula_types.csv` gives every one its kind, and the build stops at
+one left without. The CSV's columns are unchanged; `format` stays 3, and an
+Astryx before 1.135.0 shows the two codes as they are.

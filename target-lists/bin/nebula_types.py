@@ -26,7 +26,7 @@ nebula_types.csv columns:
     Source   the catalogue or paper that says so
 
 The check fails, and stops the build, when a listed nebula is missing or has
-another type, or when the twins of a group (one object) are different kinds
+another type, when a cluster with nebula has no kind (CL+NB), or when the twins of a group (one object) are different kinds
 of nebula. Uses only the Python standard library.
 """
 
@@ -38,7 +38,10 @@ FIELDS = ['Objects', 'Type', 'Status', 'Reason', 'Source']
 STATUSES = {'settled', 'mixed', 'disputed'}
 # The types reported when nothing backs them. PLNNB and SNREM come from
 # HASH and Green, the specialists, and need no entry here.
-UNPROVEN_TYPES = {'BRTNB', 'REFNB', 'CL+NB'}
+UNPROVEN_TYPES = {'BRTNB', 'REFNB', 'CL+EN', 'CL+RN'}
+# The sources' cluster with nebulosity: the list must say which kind it is,
+# CL+EN (emission) or CL+RN (reflection) (astryx #533)
+UNSPLIT_TYPE = 'CL+NB'
 
 
 def fail(problems):
@@ -110,6 +113,9 @@ def check(list_path, targets_path, report_path):
             problems.append(f'{name} is in {list_path} but not in the database')
         elif targets[name]['Type'] != entry['Type']:
             problems.append(f"{name} is {targets[name]['Type']}, {list_path} says {entry['Type']}")
+
+    problems += [f"{r['Object']} is {UNSPLIT_TYPE}; give it CL+EN or CL+RN in {list_path}"
+                 for r in rows if r['Type'] == UNSPLIT_TYPE]
 
     groups = defaultdict(list)
     for row in rows:

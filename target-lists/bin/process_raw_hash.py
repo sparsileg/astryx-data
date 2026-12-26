@@ -62,7 +62,7 @@ SIZE_PLACES = 2
 NAME_PREFIX = 'PN'
 PNG_PREFIX = 'PN G'
 # The target types a planetary can already be in the database as
-NEBULA_TYPES = {'PLNNB', 'BRTNB', 'REFNB', 'CL+NB', 'SNREM'}
+NEBULA_TYPES = {'PLNNB', 'BRTNB', 'REFNB', 'CL+EN', 'CL+RN', 'SNREM'}
 
 
 def app_prefix(name):

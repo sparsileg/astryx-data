@@ -77,7 +77,7 @@ TYPE_MAPPINGS = {
    '*Ass': 'ASTER',
    'OCl': 'OPNCL',
    'GCl': 'GLOCL',
-   'Cl+N': 'CL+NB',
+   'Cl+N': 'CL+NB',   # nebula_types.csv says which kind: CL+EN or CL+RN
    'G': 'GALXY',
    'GPair': 'GALCL',
    'GTrpl': 'GALCL',

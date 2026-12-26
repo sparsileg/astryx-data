@@ -26,7 +26,7 @@ import catalogues
 
 # Approved Type field values (Field 2)
 VALID_TYPES = {
- 'ASTER', 'BRTNB', 'CL+NB', 'DRKNB', 'GALCL', 'GALXY', 'GLOCL', 'GX+DN', 'GX+GC', 'G+C+N',
+ 'ASTER', 'BRTNB', 'CL+NB', 'CL+EN', 'CL+RN', 'DRKNB', 'GALCL', 'GALXY', 'GLOCL', 'GX+DN', 'GX+GC', 'G+C+N',
  'LMCCN', 'LMCDN', 'LMCGC', 'LMCOC', 'OPNCL', 'PLNNB', 'SMCCN', 'SMCDN', 'SMCGC',
  'SMCOC', 'SNREM', 'QUASR', '1STAR', '2STAR', 'MSTAR', 'REFNB', 'OTHER', 'EMISS'
 }

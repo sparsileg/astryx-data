@@ -35,7 +35,8 @@ Object,Catalogue,Type,RA,Dec,Const,Mag,Subr,Size_max,Size_min,Common,Other
   `NGC 7789,NGC,,,,,,,,,Caroline's Rose,`
 - **New object:** fill every field you can. RA in decimal hours, Dec in
   decimal degrees, sizes in arcminutes, Type a code used in the database
-  (GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, CL+NB, GALCL).
+  (GALXY, OPNCL, GLOCL, BRTNB, REFNB, DRKNB, PLNNB, SNREM, GALCL,
+  and for a cluster with nebula CL+EN, emission, or CL+RN, reflection).
   **Give it a size**, or the scrubber removes it.
   `WPS 46,Extra,REFNB,9.4186,69.0365,UMA,,,80,80,Vulcan Nebula,`
 - Quote a field that contains commas: `"Cygnus X-1, Cyg X-1"`.

@@ -83,3 +83,15 @@ hash_pn,MWP 1,Common,Methuselah Nebula,HASH gives designations only; the name im
 hash_pn,Kn 61,Common,Soccer Ball Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
 hash_pn,JnEr 1,Common,Headphone Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
 hash_pn,PN Sh 1-89,Common,Moth Nebula,HASH gives designations only; the name imagers and papers use (research/nebula-types-20261224/common-names.csv)
+sac,IC 2162,Other,Sh 2-255,"SAC says Sh 2-256. IC 2162 is Sh 2-255 (3', the same place; Lynds, Anderson 2014, SIMBAD and Sejong survey V, arXiv 1511.00343); Sh 2-256 is a small neighbour 2' south."
+sac,IC 2177,Other,Sh 2-292,"SAC says Sh 2-296, Gum 2 and RCW 1, the whole 200' Seagull. IC 2177 is its head, Sh 2-292 = vdB 93 = LBN 1027 (20' against 21', the same place; SIMBAD, Lynds and Anderson 2014)."
+sac,IC 63,Other,LBN 622,"SAC says LBN 623, which Lynds calls S 185, the 120' region around it; LBN 622 is Lynds' IC 63 (OpenNGC and SIMBAD agree)."
+sac,Sh 2-55,Other,LBN 73,"SAC says LBN 74. Lynds gives LBN 73 the name S 55, and SIMBAD agrees."
+sac,Sh 2-88,Other,LBN 139,"SAC says LBN 149, which Lynds calls S 95, 4 degrees north. LBN 139 is Lynds' S 88, the same place and size (SIMBAD agrees)."
+sac,Sh 2-132,Other,LBN 473,"SAC says LBN 470, a nebula 27 degrees away. LBN 473 is Lynds' S 132 (SIMBAD agrees)."
+sac,Sh 2-263,Other,LBN 867,"SAC says LBN 866, which is the 3' core Lynds calls Ced 44. LBN 867 is Lynds' S 263 (20'; SIMBAD agrees)."
+sac,PK 101- 8.1,Other,"Abell 75, NGC 7076","NGC 7076 is Abell 75 (SIMBAD: NGC 7076, PN A66 75 and PN G101.8+08.7 are one planetary nebula)."
+openngc,NGC 6618,Size_min,12.6,"OpenNGC gives only a major axis; without this Sh 2-45's 60' fills Size_min and is swapped into Size_max. See IC 349."
+openngc,NGC 2264,Size_min,11.4,"OpenNGC gives only a major axis; without this Sh 2-273's 250' fills Size_min and is swapped into Size_max. See IC 349."
+openngc,NGC 2467,Size_min,4.2,"OpenNGC gives only a major axis; without this Sh 2-311's 12' fills Size_min and is swapped into Size_max. See IC 349."
+openngc,NGC 1624,Size_min,3,"OpenNGC gives only a major axis; without this Sh 2-212's 5' fills Size_min and is swapped into Size_max. See IC 349."

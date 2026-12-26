@@ -8,6 +8,36 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798260612 (2026-12-26)
+
+15,683 targets (+2). Sources unchanged. Compared with 1798245086: added 5,
+removed 3, changed 199 (astryx #533).
+
+*Clusters with nebula* (`CL+NB`) are now two types: 90 targets are `CL+EN`,
+with an emission nebula, and 22 `CL+RN`, with a reflection nebula: IC 348,
+IC 446, IC 1985, IC 2167, NGC 1333, 1579, 1977 (the Running Man), 1981,
+2071, 6250 and 7129, and their LBN, vdB and Sharpless twins ("Nebula types"
+in [data-decisions.md](data-decisions.md); "v16" in
+[Creating-Target-Database.md](Creating-Target-Database.md)). IC 1310,
+NGC 1981 and NGC 6250 may be plain open clusters.
+
+Records of one object that weren't linked now are, through Other, and take
+its type, position and names. Most are Sharpless entries of an NGC or IC
+object: the Lagoon, Trifid, Eagle, Swan, North America, California, Pacman,
+Heart, Soul, Cocoon, Flaming Star, Crescent and Orion nebulae among them.
+
+- *Corrected*: IC 2177 is Sh 2-292, not the whole Seagull (Sh 2-296), which
+  is RCW 1 and LBN 1033; IC 2162 is Sh 2-255, not 2-256; the Rosette's
+  cluster is no longer LBN 949; LBN 428 is Sh 2-126, not 2-129; LBN 543 is
+  Sh 2-159, not 2-158; LBN 149 is the planetary NGC 6842; IC 63 is LBN 622,
+  and LBN 623 is Sh 2-185.
+- *Renamed*, so data saved under the old number is found: LBN 470 is
+  LBN 473 (Sh 2-132), LBN 866 is LBN 867 (Sh 2-263), LBN 74 is LBN 73
+  (Sh 2-55).
+- *New*: LBN 139 (Sh 2-88) and LBN 622.
+
+498 imaging notes, one more.
+
 ## 1798245086 (2026-12-26)
 
 15,681 targets (0). Sources unchanged. Compared with 1798132078: added 0,

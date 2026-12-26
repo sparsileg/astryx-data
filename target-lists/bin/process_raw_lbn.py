@@ -62,7 +62,7 @@ MIN_SIZE = 10
 # Rival claims listed in the report before 'and n more'
 MAX_LISTED = 5
 # The target types a Lynds bright nebula can be part of
-NEBULA_TYPES = {'BRTNB', 'REFNB', 'CL+NB', 'PLNNB', 'SNREM'}
+NEBULA_TYPES = {'BRTNB', 'REFNB', 'CL+EN', 'CL+RN', 'PLNNB', 'SNREM'}
 # Lynds' prefixes for other names -> the database's
 OTHER_PREFIXES = {'S': 'Sh 2-', 'C': 'Ced ', 'NGC': 'NGC ', 'IC': 'IC ', 'DG': 'DG '}
 

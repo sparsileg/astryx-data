@@ -36,6 +36,7 @@ Two kinds of nebula in one: a rim glowing in H-alpha, and faint blue dust reflec
 - Mono camera: put most of the narrowband time into H-alpha.
 - Gamma Cassiopeiae (magnitude 2) is only 23' away. Watch for halos and internal reflections, and try turning or shifting the frame if they fall on the nebula.
 - IC 59, 20' away, fits in the same frame.
+- Some sources classify it as a reflection nebula rather than an emission nebula.
 
 ## IC 59
 Sources: https://arxiv.org/abs/2401.06941, https://en.wikipedia.org/wiki/Sh_2-185
@@ -61,12 +62,13 @@ Emission and reflection together: red hydrogen, with blue dust near the star AE 
 - IC 410 is about 1.6° away: a wide field takes in the two.
 
 ## NGC 1977
-Sources: https://en.wikipedia.org/wiki/Sh2-279, https://arxiv.org/abs/0809.4006
+Sources: https://en.wikipedia.org/wiki/Sh2-279, https://arxiv.org/abs/0809.4006, https://arxiv.org/abs/2005.03917
 
 The Running Man is mostly blue reflected light, with fainter hydrogen emission around it.
 
 - Broadband first. A dual-band filter dims the blue and leaves little of the figure.
 - M 42 is 33' south and very much brighter. In a frame with both, its core sets the exposure.
+- Some sources classify it as an emission nebula, others as a reflection nebula.
 
 ## M 42
 Sources: https://en.wikipedia.org/wiki/Orion_Nebula
@@ -203,19 +205,21 @@ The Cocoon is both emission and reflection, at the end of a long dark cloud, Bar
 - Leave room in the frame for the dark trail, much longer than the nebula.
 
 ## NGC 1579
-Sources: https://en.wikipedia.org/wiki/NGC_1579
+Sources: https://en.wikipedia.org/wiki/NGC_1579, VizieR J/A+A/399/141, https://arxiv.org/abs/0809.2276
 
 A small emission region wrapped in dust, around the star LkHa 101.
 
 - Broadband shows its dust, which H-alpha alone misses.
+- Sources differ on its kind: Sharpless listed it as an emission nebula (Sh 2-222), while later studies call it mostly a reflection nebula.
 
 ## NGC 6726
-Sources: https://en.wikipedia.org/wiki/NGC_6729
+Sources: https://en.wikipedia.org/wiki/NGC_6729, VizieR J/A+A/399/141
 
 Blue reflection nebulae at the head of the long Corona Australis dust cloud.
 
 - Broadband under a dark sky.
 - The variable nebula NGC 6729 is a few arcminutes away, and the globular cluster NGC 6723 about half a degree: a good three-in-one field.
+- Some sources list it as an emission nebula as well as a reflection nebula.
 
 ## NGC 6729
 Sources: https://en.wikipedia.org/wiki/NGC_6729, https://en.wikipedia.org/wiki/R_Coronae_Australis
@@ -661,10 +665,16 @@ The Soul Nebula: a large H-alpha cavity with pillars along its rim.
 ## IC 2177
 Sources: https://en.wikipedia.org/wiki/Seagull_Nebula
 
-The bird's round head is a region of glowing gas around the star HD 53367. The wings mix gas and reflecting dust.
+The round head of the Seagull: a region of glowing gas around the star HD 53367.
+
+- The whole bird is Sh 2-296, about ten times as wide.
+
+## Sh 2-296
+Sources: https://en.wikipedia.org/wiki/Seagull_Nebula
+
+The whole Seagull. Its round head, IC 2177, is a region of glowing gas around the star HD 53367. The wings mix gas and reflecting dust.
 
 - H-alpha shows the wings. Add RGB for the blue dust.
-- The whole bird is far larger than the listed size, which covers only its head.
 
 ## NGC 3324
 Sources: https://en.wikipedia.org/wiki/NGC_3324
@@ -1129,11 +1139,12 @@ A bright reflection nebula in the dusty Chamaeleon clouds, lit by one young star
 - Broadband under a dark, moonless sky.
 
 ## NGC 6589
-Sources: https://en.wikipedia.org/wiki/NGC_6589
+Sources: https://en.wikipedia.org/wiki/NGC_6589, VizieR J/A+A/399/141
 
 One of two small blue reflection nebulae, with NGC 6590, beside the red nebula IC 1284.
 
 - RGB records the color contrast. A dual-band filter keeps only the red.
+- Some sources list it as an emission nebula as well as a reflection nebula.
 
 ## IC 1284
 Sources: https://en.wikipedia.org/wiki/IC_1284
@@ -1174,11 +1185,12 @@ A blue reflection nebula around a pair of stars, near the larger IC 4592.
 - Broadband under a dark, moonless sky. IC 4592 is 2° away.
 
 ## IC 447
-Sources: https://en.wikipedia.org/wiki/IC_447
+Sources: https://en.wikipedia.org/wiki/IC_447, VizieR J/A+A/399/141
 
 A reflection nebula lit by several hot stars, at one end of a long strand of dust.
 
 - Broadband under a dark sky, with room for the dust.
+- Some sources list it as an emission nebula as well as a reflection nebula.
 
 ## Sh 2-136
 Sources: https://apod.nasa.gov/apod/ap201026.html
@@ -1357,11 +1369,12 @@ A broken ring, bright on the southwest side where it plows into the gas ahead of
 - H-alpha for the bright arc. The faint far side needs a long total exposure.
 
 ## Sh 2-68
-Sources: https://en.wikipedia.org/wiki/Sh_2-68
+Sources: https://en.wikipedia.org/wiki/Sh_2-68, https://arxiv.org/abs/0910.2200
 
 Faint, with an OIII core around a blue star that sits off center.
 
 - Take both OIII and H-alpha.
+- Some sources classify it as a planetary nebula.
 
 ## PuWe 1
 Sources: https://en.wikipedia.org/wiki/PuWe_1
@@ -3179,10 +3192,10 @@ A barred spiral with one strong arm.
 
 - Broadband with a long focal length, plus some H-alpha.
 
-## NGC 7320
+## HCG 92
 Sources: https://en.wikipedia.org/wiki/Stephan%27s_Quintet, https://en.wikipedia.org/wiki/NGC_7320
 
-Stephan's Quintet: four galaxies pulling at each other, and this fifth one, much nearer, in front of them.
+Stephan's Quintet: four galaxies pulling at each other, and a fifth, NGC 7320, much nearer, in front of them.
 
 - Broadband with a long focal length. The faint tails need a long total exposure.
 - H-alpha filters pass NGC 7320's red gas but not that of the other four, which move away too fast.

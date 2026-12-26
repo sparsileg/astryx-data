@@ -46,7 +46,7 @@ The order in which a type is decided:
 
 Decisions worth knowing:
 
-- IC 63 (LBN 623) is `BRTNB`: hydrogen lit by Gamma Cassiopeiae is its main
+- IC 63 (LBN 622) is `BRTNB`: hydrogen lit by Gamma Cassiopeiae is its main
   part, though it also reflects the star's blue light.
 - vdB 34 (IC 405, the Flaming Star) and vdB 85 stay `BRTNB`: van den Bergh
   lists them for their dust, but vdB 34 is an H II region in WISE and papers
@@ -54,7 +54,16 @@ Decisions worth knowing:
 - Abell 35 (Sh 2-313) is `BRTNB`: HASH leaves it out, and its star ionizes
   the gas around it (arXiv 1210.7614). NGC 6813 is `BRTNB` too.
 - Sh 2-52 is a planetary, Abell 65.
-- IC 1310, NGC 6250 and Abell 11 are left as they were.
+- Abell 11 is left as it was.
+- *Clusters with nebula* (astryx #533). SAC and OpenNGC have one type for
+  them, `CL+NB`. The database departs from SAC and has two, `CL+EN` for an
+  emission nebula and `CL+RN` for a reflection nebula, because the kind
+  decides the filter to image through. `CL+NB` is not in the database.
+- NGC 1977, the Running Man, has both kinds and is `CL+RN`: the blue
+  reflected light is what makes the figure. NGC 3324 has both and is `CL+EN`.
+- NGC 2818A is `CL+EN`: the glowing gas in it is the planetary NGC 2818.
+- IC 1310, NGC 6250 and NGC 1981 may be plain open clusters. They keep
+  their nebula, as `CL+EN`, `CL+RN` and `CL+RN`, on weak evidence.
 
 ## Position angle
 
@@ -176,10 +185,28 @@ Sh 2-6 is NGC 6302, 2-52 Abell 65, 2-95 NGC 6842, 2-128 Abell 77,
 2-292 vdB 93, 2-293 vdB 88 and 2-295 vdB 90. Sh 2-52, 2-128 and 2-189 take
 the Abell object's position and size.
 
-- Seven more are the nebula of an object typed `CL+NB` (cluster with
-  nebula), and are not linked, because twins must be one kind of object:
-  Sh 2-11 (NGC 6357), 2-125 (IC 5146), 2-158 (NGC 7538), 2-190 (IC 1805),
-  2-199 (IC 1848), 2-222 (NGC 1579) and 2-281 (M 42).
+- 27 more were missed then and linked afterwards: Sh 2-8 (NGC 6334), 2-11
+  (NGC 6357), 2-25 (M 8), 2-30 (M 20), 2-44 (IC 4701), 2-45 (M 17), 2-49
+  (M 16), 2-105 (NGC 6888), 2-117 (NGC 7000), 2-125 (IC 5146), 2-156
+  (IC 1470), 2-158 (NGC 7538), 2-184 (NGC 281), 2-190 (IC 1805), 2-199
+  (IC 1848), 2-206 (NGC 1491), 2-212 (NGC 1624), 2-220 (NGC 1499), 2-222
+  (NGC 1579), 2-229 (IC 405), 2-237 (NGC 1931), 2-273 (NGC 2264), 2-281
+  (M 42), 2-288 (IC 466), 2-298 (NGC 2359) and 2-311 (NGC 2467), and
+  2-255 in place of 2-256 as IC 2162. Each identification is SIMBAD's,
+  Anderson et al. 2014's (the WISE H II regions) or another published
+  source's; lying close together isn't proof.
+- One object has one type. Where the NGC, IC or Messier record is a cluster
+  with nebula, its Sharpless twin is too.
+- A region that takes in several targets is not linked to one of them:
+  Sh 2-279 holds NGC 1973, 1975 and 1977.
+- IC 2177 is Sh 2-292, the head of the Seagull (vdB 93, LBN 1027), not
+  Sh 2-296, the whole of it (RCW 1, LBN 1033), as SAC has it.
+- IC 4703 is the nebula of M 16, and NGC 7076 is Abell 75.
+- SAC gives five nebulae the LBN number of another: IC 63 is LBN 622,
+  Sh 2-55 LBN 73, 2-88 LBN 139, 2-132 LBN 473, 2-263 LBN 867, all by Lynds'
+  own names (`overrides.csv`). LBN 428 is Sh 2-126, not 2-129; LBN 543 is
+  Sh 2-159, not 2-158, whatever Lynds' name for it says: its position and
+  size are 2-159's, and SIMBAD agrees. LBN 623 is Lynds' S 185.
 - Sh 2-249 listed IC 444, a separate small reflection nebula inside it.
 - Sh 2-191 is Maffei 1 and Sh 2-197 Maffei 2, both galaxies. Sh 2-191 named
   LBN 663, which is not the galaxy; without the link LBN 663 is below the
