@@ -8,6 +8,21 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798343549 (2026-12-26)
+
+15,690 targets (+7). Sources unchanged. Compared with 1798264866: added 7,
+removed 0, changed 0.
+
+Seven asteroids worth imaging for themselves (`minor_planets.csv`):
+
+- Flybys of the Earth: MP 4953 (1990 MU) in June 2027, MP 137108 (1999 AN10)
+  in August 2027 and MP 35396 (1997 XF11) in October 2028. They have no
+  name, so Common is the provisional designation.
+- Bright in the main belt: MP 3 Juno, MP 6 Hebe and MP 15 Eunomia; and
+  MP 16 Psyche, which NASA's Psyche spacecraft is to reach in 2029.
+
+Mag is the brightest JPL Horizons gives from 2000 to 2050.
+
 ## 1798264866 (2026-12-26)
 
 15,683 targets (0). Sources unchanged. Compared with 1798260612: added 0,

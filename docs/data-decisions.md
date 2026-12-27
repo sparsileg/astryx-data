@@ -491,6 +491,11 @@ sizes" below). The dwarf planets bright enough to image, down to Eris
 Haumea, MP 136199 Eris and MP 136472 Makemake. Ceres was already in. The
 app works out their positions from Minor Planet Center orbits, as for the
 other minor planets.
+Seven more were added on 2026-12-26 as imaging targets in their own right:
+MP 3 Juno, MP 6 Hebe, MP 15 Eunomia and MP 16 Psyche, bright in the main
+belt, and three that fly past the Earth, MP 4953 (1990 MU), MP 35396
+(1997 XF11) and MP 137108 (1999 AN10). Famous but faint ones, such as Bennu,
+Ryugu and Didymos (mag 19 or fainter through 2029), were left out.
 
 **PNe** (December 2026, astryx #492). Planetary nebulae from the HASH PN
 database (hashpn.space), a self-service export saved as
