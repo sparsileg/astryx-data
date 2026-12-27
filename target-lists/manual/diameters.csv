@@ -1,0 +1,32 @@
+Object,Diameter,Source,Note
+Mercury,4881,https://ssd.jpl.nasa.gov/planets/phys_par.html,Equatorial
+Venus,12103.6,https://ssd.jpl.nasa.gov/planets/phys_par.html,Equatorial
+Mars,6792.4,https://ssd.jpl.nasa.gov/planets/phys_par.html,Equatorial
+Jupiter,142984,https://ssd.jpl.nasa.gov/planets/phys_par.html,"Equatorial, at 1 bar"
+Saturn,120536,https://ssd.jpl.nasa.gov/planets/phys_par.html,"Equatorial, at 1 bar, without the rings"
+Uranus,51118,https://ssd.jpl.nasa.gov/planets/phys_par.html,"Equatorial, at 1 bar"
+Neptune,49528,https://ssd.jpl.nasa.gov/planets/phys_par.html,"Equatorial, at 1 bar"
+MP 1,939.4,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1,
+MP 2,513,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2,
+MP 3,246.6,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3,
+MP 4,522.8,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4,
+MP 6,185.2,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=6,
+MP 7,199.8,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=7,
+MP 8,147.5,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=8,
+MP 15,231.7,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=15,
+MP 16,222,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=16,
+MP 433,16.84,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433,
+MP 1036,37.7,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1036,
+MP 1566,1.44,https://en.wikipedia.org/wiki/1566_Icarus,Radar 2015; JPL lists 1.0 from 1994
+MP 1620,2.56,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1620,
+MP 3122,4.9,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3122,
+MP 3200,6.25,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3200,
+MP 4179,2.45,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4179,"Mean of its radar shape, 1.70 x 2.03 x 4.26 km; the 5.4 JPL lists is from 1994"
+MP 4953,2.8,https://en.wikipedia.org/wiki/(4953)_1990_MU,
+MP 35396,0.704,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=35396,
+MP 99942,0.34,https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=99942,
+MP 134340,2376.6,https://ssd.jpl.nasa.gov/planets/phys_par.html,
+MP 136108,1544,https://en.wikipedia.org/wiki/Haumea,"Mean; it is about 2122 x 1688 x 1036 km"
+MP 136199,2326,https://en.wikipedia.org/wiki/Eris_(dwarf_planet),
+MP 136472,1430,https://en.wikipedia.org/wiki/Makemake,
+MP 137108,,https://en.wikipedia.org/wiki/(137108)_1999_AN10,"Not measured: only estimates, 0.8 to 1.8 km"

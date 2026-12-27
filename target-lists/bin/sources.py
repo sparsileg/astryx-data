@@ -19,16 +19,18 @@ Source-file checks and database metadata for build.sh.
         first item is a script in bin/; "{key}" stands for that source's
         file in original/; other paths are relative to target-lists/.
 
-    sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv TARGETS.csv NOTES.json VERSION
+    sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv manual/diameters.csv TARGETS.csv NOTES.json VERSION
         Print targets-meta.json for TARGETS.csv to stdout. The app reads
         format, filename, version and count; catalogues lists the kept
         catalogues in the app's display order, with their designation
         prefixes and counts; renames maps each target's former names to
         its name in TARGETS.csv, so the app finds data saved under an old
-        one (astryx #477); notesFilename names the file of imaging notes
+        one (astryx #477); diameters gives planets and minor planets their
+        diameter in km, for their angular size (astryx #548); notesFilename names the file of imaging notes
         that goes with TARGETS.csv (astryx #530, target_notes.py); sources
         is for people. Exit 1 if a rename's new name is not a target, or
-        its old name still is.
+        its old name still is, or if the diameters don't fit the planets
+        and minor planets in TARGETS.csv.
 
 Uses only the Python standard library.
 """
@@ -122,12 +124,50 @@ def load_renames(path, objects):
     return None if problems else renames
 
 
-def meta(sources_path, table_path, renames_path, targets_path, notes_path, version):
+# The catalogues whose targets need a row in manual/diameters.csv
+SOLAR_SYSTEM = {'Planet', 'Minor Planet'}
+
+
+def load_diameters(path, rows):
+    """Object -> diameter in km, leaving out those with none measured; None,
+    after printing the problems, if the file doesn't have one row, with its
+    source, for each planet and minor planet."""
+    needed = {r['Object'] for r in rows if r['Catalogue'] in SOLAR_SYSTEM}
+    diameters, seen, problems = {}, set(), []
+    with open(path, newline='', encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            name = r['Object']
+            if name in seen:
+                problems.append(f'{name} has two rows')
+            seen.add(name)
+            if name not in needed:
+                problems.append(f'{name} is not a planet or minor planet in the database')
+            if not r['Source']:
+                problems.append(f'{name} has no Source')
+            if not r['Diameter']:
+                if not r['Note']:
+                    problems.append(f'{name} has no Diameter, and no Note saying why')
+                continue
+            try:
+                diameters[name] = float(r['Diameter'])
+            except ValueError:
+                problems.append(f"{name}: {r['Diameter']} is not a number")
+                continue
+            if not 0 < diameters[name] < float('inf'):
+                problems.append(f"{name}: {r['Diameter']} is not a diameter")
+    problems += [f'{name} has no row' for name in sorted(needed - seen)]
+    for problem in problems:
+        print(f'sources.py meta: {path}: {problem}', file=sys.stderr)
+    return None if problems else diameters
+
+
+def meta(sources_path, table_path, renames_path, diameters_path, targets_path, notes_path, version):
     with open(targets_path, newline='', encoding='utf-8') as f:
         rows = list(csv.DictReader(f))
     catalogues = Counter(r['Catalogue'] for r in rows)
     renames = load_renames(renames_path, {r['Object'] for r in rows})
-    if renames is None:
+    diameters = load_diameters(diameters_path, rows)
+    if renames is None or diameters is None:
         return 1
     out = {
         'format': FORMAT,
@@ -138,6 +178,7 @@ def meta(sources_path, table_path, renames_path, targets_path, notes_path, versi
         'generated': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC'),
         'catalogues': catalogue_table.for_app(catalogue_table.load(table_path), catalogues),
         'renames': renames,
+        'diameters': diameters,
         'sources': {k: s['version'] for k, s in load_sources(sources_path).items()},
     }
     print(json.dumps(out, indent=4, ensure_ascii=False))
@@ -152,7 +193,7 @@ def main():
         return 0
     if len(sys.argv) == 4 and sys.argv[1] == 'convert':
         return convert(sys.argv[2], sys.argv[3])
-    if len(sys.argv) == 8 and sys.argv[1] == 'meta':
+    if len(sys.argv) == 9 and sys.argv[1] == 'meta':
         return meta(*sys.argv[2:])
     print(__doc__, file=sys.stderr)
     return 2

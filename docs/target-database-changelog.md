@@ -8,6 +8,18 @@ of the build. Copy the totals and the added / removed / changed lists from
 Changes to the build tools themselves are under "History of the format and
 tools" in [Creating-Target-Database.md](Creating-Target-Database.md).
 
+## 1798412126 (2026-12-27)
+
+15,690 targets (0). Sources unchanged. Compared with 1798343549: added 0,
+removed 0, changed 0.
+
+- An imaging note for each of the 7 planets and 24 minor planets, which had
+  none: 529 notes in all (astryx #547).
+- `targets-meta.json` has the diameters of the planets and minor planets, for
+  their angular size in Target Details (astryx #548; "v17" in
+  [Creating-Target-Database.md](Creating-Target-Database.md)). MP 137108
+  (1999 AN10) has none, as it hasn't been measured.
+
 ## 1798343549 (2026-12-26)
 
 15,690 targets (+7). Sources unchanged. Compared with 1798264866: added 7,

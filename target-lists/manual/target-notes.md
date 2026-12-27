@@ -23,6 +23,11 @@ What belongs in a note:
   exposure times, no quotes.
 - Agreement with the database's type for the target.
 
+For a planet or a minor planet: what it is, its good dates with the year
+(oppositions and flybys, from JPL Horizons, with the magnitude then), what
+shows at its size, how fast it moves or changes, and filters for a planet.
+Its size and speed tonight are in Target Details, worked out by the app.
+
 One note per object: its twins (M 42, NGC 1976) all show it. Use the name
 people know it by.
 
@@ -3619,3 +3624,275 @@ Sources: https://en.wikipedia.org/wiki/NGC_2169
 
 
 - Known as the 37 Cluster, for the shape its stars make. RGB with short exposures and a longer focal length: it is small.
+
+## Mercury
+Sources: https://en.wikipedia.org/wiki/Mercury_(planet), https://en.wikipedia.org/wiki/Transit_of_Mercury, https://ssd.jpl.nasa.gov/horizons/
+
+The planet nearest the Sun, never more than 28° from it. It shows phases like the Moon's.
+
+- Only 4.5" to 13" across. It is best around its greatest elongations, when it's about half lit.
+- At dusk or dawn it's low, in thick air. By day it's higher, and a red or near-infrared filter darkens the sky and steadies the image.
+- By day, keep the Sun out of the telescope: block it with a building, and never sweep near it.
+- In some Mays and Novembers it crosses the Sun's face. The next transit is on 13 November 2032, and needs a solar filter.
+
+## Venus
+Sources: https://en.wikipedia.org/wiki/Venus, https://arxiv.org/abs/1305.3647, https://ssd.jpl.nasa.gov/horizons/
+
+The brightest planet. In ordinary light its clouds look almost blank, but its phases and changing size are easy to record.
+
+- An ultraviolet or violet filter brings out dark markings in the clouds, best with a mono camera. The violet kind needs an IR-blocking filter too. Near-infrared shows fainter markings.
+- It grows from 10" across when nearly full to about 60" as a thin crescent. Pictures some weeks apart show the change.
+- It is brightest as a crescent, about a month before and after it passes between the Earth and the Sun.
+- Bright enough to image by day, when it's higher than at dusk. Keep the Sun out of the telescope.
+- The next transits across the Sun are in December 2117 and December 2125.
+
+## Mars
+Sources: https://en.wikipedia.org/wiki/Mars, https://arxiv.org/abs/1305.3647, https://ssd.jpl.nasa.gov/horizons/
+
+Small and hard for most of the time, and rewarding for a few weeks around opposition, about every 26 months.
+
+- Coming oppositions, with its size: February 2027 14", March 2029 14", May 2031 17", July 2033 22", September 2035 25". The nearest ones find it in the south: 28° south in July 2033, 8° south in September 2035.
+- When it's large it shows dark markings, polar caps and clouds. Red and near-infrared show the surface best, blue the clouds.
+- Dust storms can hide the whole surface, most often when Mars is nearest the Sun.
+- Its day is 40 minutes longer than ours. At the same time each night you see almost the same face, and it takes over a month to see all of it.
+
+## Jupiter
+Sources: https://en.wikipedia.org/wiki/Jupiter, https://arxiv.org/abs/1305.3647, https://ssd.jpl.nasa.gov/horizons/
+
+The easiest planet for detail: 30" to 50" across, with cloud belts, the Great Red Spot and four bright moons.
+
+- It turns in under 10 hours, so detail soon smears. Keep each video short, or derotate them when you combine several.
+- The Great Red Spot faces us for only part of each turn. Look up when it crosses the middle of the disk.
+- The moons and their shadows often cross the disk.
+- A methane filter (890 nm) shows how high the clouds are. It is very dim, and needs a large telescope.
+- Opposition comes about every 13 months. The best of the next ten years are in October 2034 and November 2035.
+
+## Saturn
+Sources: https://en.wikipedia.org/wiki/Saturn, https://ssd.jpl.nasa.gov/horizons/
+
+The globe is 15" to 20" across, and the main rings span a little over twice that. Angular Size leaves the rings out.
+
+- The rings were edge-on in 2025 and are opening: tilted 14° in mid-2027, 19° in mid-2028, 23° in mid-2029, and at their widest, 27°, around 2032. They close to edge-on again in 2038-39.
+- Around opposition, about every 54 weeks, the planet is largest and its shadow on the rings is hidden. The shadow shows best some months either side.
+- Longer exposures show its moons, Titan the brightest. They leave the planet itself burnt out, so take two sets.
+
+## Uranus
+Sources: https://en.wikipedia.org/wiki/Uranus, https://arxiv.org/abs/1305.3647, https://www.skyatnightmagazine.com/astrophotography/astrophoto-tips/how-take-photo-uranus-neptune, https://ssd.jpl.nasa.gov/horizons/
+
+A tiny blue-green disk, under 4" across, just visible to the naked eye in a dark sky.
+
+- It lies on its side. Its north pole now points almost at us, and will most directly around 2030.
+- Near-infrared shows the region around the pole brighter than the rest. It takes a large telescope and steady air.
+- Longer exposures show Titania and Oberon, its brightest moons, close to the planet.
+
+## Neptune
+Sources: https://en.wikipedia.org/wiki/Neptune, https://arxiv.org/abs/1305.3647, https://www.skyatnightmagazine.com/astrophotography/astrophoto-tips/how-take-photo-uranus-neptune, https://ssd.jpl.nasa.gov/horizons/
+
+The farthest planet: a blue disk just over 2" across, at magnitude 7.8.
+
+- At short focal lengths it's a star. Two frames some nights apart tell it from the real ones.
+- A longer exposure shows Triton, its one large moon, close beside it.
+- Bright clouds sometimes show in near-infrared, with a large telescope and steady air.
+
+## MP 1
+Sources: https://en.wikipedia.org/wiki/Ceres_(dwarf_planet), https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1, https://ssd.jpl.nasa.gov/horizons/
+
+The largest object in the asteroid belt, with about 40% of its mass, the first asteroid found (1801), and a dwarf planet.
+
+- Good oppositions: January 2027 (magnitude 6.8, 29° north in Gemini), February 2032 (6.9) and December 2035 (6.7).
+- It stays starlike: under 1" across even then.
+- The Dawn spacecraft orbited it from 2015.
+
+## MP 2
+Sources: https://en.wikipedia.org/wiki/2_Pallas, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2, https://ssd.jpl.nasa.gov/horizons/
+
+The second asteroid found (1802). Its orbit is tilted 35°, so it goes far north and south of the other asteroids, through constellations they never reach.
+
+- Good oppositions: March 2028 (magnitude 6.6, 3° north in Virgo) and February 2037 (7.1).
+- At an average opposition it reaches magnitude 8.
+
+## MP 3
+Sources: https://en.wikipedia.org/wiki/3_Juno, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3, https://ssd.jpl.nasa.gov/horizons/
+
+The third asteroid found (1804), a stony one and much smaller than Ceres, Pallas and Vesta.
+
+- Good oppositions come about every 13 years. The next is in October 2031 (magnitude 7.3, 4° south in Cetus); January 2028 is fair (7.8).
+- At most others it reaches only about magnitude 8.7.
+
+## MP 4
+Sources: https://en.wikipedia.org/wiki/4_Vesta, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4, https://ssd.jpl.nasa.gov/horizons/
+
+The brightest asteroid, and the only one regularly within reach of the naked eye, in a dark sky.
+
+- Good oppositions: July 2029 (magnitude 5.3, 23° south in Sagittarius) and May 2036 (5.5).
+- A wide field shows it well: it's one of the brighter stars in the frame, and moves from night to night.
+- Many meteorites, the HED group, are pieces of it. The Dawn spacecraft orbited it in 2011 and 2012.
+
+## MP 6
+Sources: https://en.wikipedia.org/wiki/6_Hebe, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=6, https://ssd.jpl.nasa.gov/horizons/
+
+One of the brighter asteroids, found in 1847. It may be where the H chondrites come from, about 40% of the meteorites that fall.
+
+- Good oppositions: October 2029 (magnitude 7.7, 15° south in Cetus) and August 2040 (7.7).
+- It turns once in 7.3 hours.
+
+## MP 7
+Sources: https://en.wikipedia.org/wiki/7_Iris, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=7, https://ssd.jpl.nasa.gov/horizons/
+
+The fourth-brightest object in the asteroid belt, bright for its size because its surface is.
+
+- Good oppositions: October 2028 (magnitude 7.2, 17° north in Pisces) and January 2033 (7.5).
+- At most oppositions binoculars show it.
+
+## MP 8
+Sources: https://en.wikipedia.org/wiki/8_Flora, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=8, https://ssd.jpl.nasa.gov/horizons/
+
+The innermost large asteroid, and the largest of the Flora family: pieces of one body broken up by an impact.
+
+- Good oppositions: December 2030 (magnitude 8.2) and October 2033 (8.1).
+- It turns once in 12.9 hours.
+
+## MP 15
+Sources: https://en.wikipedia.org/wiki/15_Eunomia, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=15, https://ssd.jpl.nasa.gov/horizons/
+
+Among the largest stony asteroids, and the largest of the Eunomia family.
+
+- Good oppositions: October 2028 (magnitude 8.0, 31° north in Pisces) and August 2032 (8.3).
+- It is long and irregular and turns once in 6.1 hours, so its brightness changes: one night can record a full light curve.
+
+## MP 16
+Sources: https://en.wikipedia.org/wiki/16_Psyche, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=16, https://ssd.jpl.nasa.gov/horizons/
+
+Thought to be rich in metal. NASA's Psyche spacecraft, launched in October 2023, is due there in August 2029.
+
+- It is also at opposition that August, at magnitude 9.6, 15° south in Capricornus. December 2030 is as good (9.7).
+- It turns once in 4.2 hours, short enough to follow its changing brightness in one night.
+
+## MP 433
+Sources: https://en.wikipedia.org/wiki/433_Eros, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433, https://ssd.jpl.nasa.gov/horizons/
+
+The first near-Earth asteroid found (1898), and the first a spacecraft orbited and landed on: NEAR Shoemaker, in 2000 and 2001.
+
+- It is 34 km long and 11 km wide and turns once in 5.3 hours, so its brightness can change a lot within a night.
+- Coming oppositions are poor: magnitude 11.0 in May 2028 and 10.5 in October 2032. The next great one is in January 2056, near magnitude 7.
+- Measured from many places in 1900-01 and 1930-31, it gave the distance to the Sun.
+
+## MP 1036
+Sources: https://en.wikipedia.org/wiki/1036_Ganymed, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1036, https://ssd.jpl.nasa.gov/horizons/
+
+The largest near-Earth asteroid, about 38 km across, though it never crosses the Earth's orbit. It isn't Jupiter's moon Ganymede.
+
+- It is usually magnitude 12 or fainter at its best. In October 2037 it comes within 0.47 AU and reaches 9.5, 19° north in Pegasus.
+- It turns once in 10.3 hours.
+
+## MP 1566
+Sources: https://en.wikipedia.org/wiki/1566_Icarus, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1566, https://ssd.jpl.nasa.gov/horizons/
+
+It goes from beyond the orbit of Mars to well inside Mercury's. In 1968 it was the first asteroid seen by radar.
+
+- Faint for years at a time. It passes the Earth in some Junes, 9, 19 or 28 years apart: next on 13 June 2043, at 0.059 AU.
+- It turns once in 2.3 hours, close to as fast as a loose pile of rubble can without flying apart.
+
+## MP 1620
+Sources: https://en.wikipedia.org/wiki/1620_Geographos, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1620, https://ssd.jpl.nasa.gov/horizons/
+
+A very long near-Earth asteroid, 5 km by 2 km. Its brightness changes by one to two magnitudes as it turns, every 5.2 hours: a fine light curve.
+
+- Usually faint: magnitude 14.0 in February 2033, and 12.8 in March 2040, far south.
+- Its next close pass is on 23 August 2051, at 0.048 AU.
+
+## MP 3122
+Sources: https://en.wikipedia.org/wiki/3122_Florence, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3122, https://ssd.jpl.nasa.gov/horizons/
+
+One of the largest near-Earth asteroids, nearly 5 km across, with two small moons that radar found in 2017.
+
+- In September 2017 it reached magnitude 8.5. It doesn't come as close again until 2 September 2057, at 0.050 AU. Until then it's magnitude 14.5 at best, in August 2050, and usually far fainter.
+- It turns once in 2.4 hours.
+
+## MP 3200
+Sources: https://en.wikipedia.org/wiki/3200_Phaethon, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3200, https://ssd.jpl.nasa.gov/horizons/
+
+The asteroid the Geminid meteors of December come from. It passes inside Mercury's orbit, and grows a faint tail there.
+
+- In December 2027 it comes within 0.30 AU and reaches magnitude 13.4, 33° north in Perseus. December 2050 brings it to 0.083 AU.
+- It turns once in 3.6 hours.
+
+## MP 4179
+Sources: https://en.wikipedia.org/wiki/4179_Toutatis, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4179, https://ssd.jpl.nasa.gov/horizons/
+
+Two lobes joined together, tumbling with no fixed pole. China's Chang'e 2 passed 3 km from it in December 2012.
+
+- It used to pass close every four years. The next close pass is on 5 November 2069, at 0.020 AU; until then it's magnitude 16 at best.
+- It changes brightness slowly, over days, as it tumbles.
+
+## MP 4953
+Sources: https://en.wikipedia.org/wiki/(4953)_1990_MU, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4953, https://ssd.jpl.nasa.gov/horizons/
+
+A near-Earth asteroid about 3 km across, with a close pass on 6 June 2027, at 0.031 AU.
+
+- It is brightest just after, magnitude 9.5 on 8 June 2027, moving south from Ursa Major on the 6th through Boötes to Libra on the 9th.
+- It moves up to 1° an hour then: keep the exposures short, or let it draw a trail.
+- It fades past magnitude 11 by 13 June. Its next close pass is on 5 June 2058.
+
+## MP 35396
+Sources: https://en.wikipedia.org/wiki/(35396)_1997_XF11, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=35396, https://ssd.jpl.nasa.gov/horizons/
+
+In March 1998 it was announced that it might hit the Earth in 2028. Older images, soon found, showed it would miss.
+
+- It passes on 26 October 2028 at 929,000 km, 2.4 times the Moon's distance, and reaches about magnitude 8.5 that night and the next, in Gemini and Taurus.
+- At its closest it moves 3° an hour, and trails in seconds. By 29 October it's near magnitude 10 and much slower.
+- Before the pass it's near the Sun and faint.
+
+## MP 99942
+Sources: https://en.wikipedia.org/wiki/99942_Apophis, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=99942, https://ssd.jpl.nasa.gov/horizons/
+
+A 340 m asteroid that passes 31,600 km above the Earth on 13 April 2029, nearer than the geostationary satellites. An impact has been ruled out for at least 100 years.
+
+- It reaches magnitude 3.1, visible to the naked eye from parts of Europe, Africa and western Asia, around 21:46 UT.
+- At its closest it crosses over 30° an hour: use a wide lens and a tripod. Its path depends on where you are.
+- The night before, it's magnitude 8 to 9 in Hydra, for a telescope. Afterwards it's too near the Sun.
+- It is fainter than magnitude 13 until April 2029.
+
+## MP 134340
+Sources: https://en.wikipedia.org/wiki/Pluto, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=134340, https://ssd.jpl.nasa.gov/horizons/
+
+The best known dwarf planet, a star of magnitude 14.5 in Capricornus, 23° south, at opposition in late July.
+
+- It never shows a disk: it's 0.1" across.
+- Take the same field two nights apart, at the same scale. The star that moved is Pluto.
+- Its largest moon, Charon, is over half its size and too close to split.
+
+## MP 136108
+Sources: https://en.wikipedia.org/wiki/Haumea, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=136108, https://ssd.jpl.nasa.gov/horizons/
+
+A dwarf planet of magnitude 17.3, stretched to twice as long as it is wide by its spin: once in 3.9 hours.
+
+- Its brightness changes strongly as it turns, so one long night can show a full light curve.
+- It has a ring and two moons, too faint or too close in for most telescopes.
+- It moves slowly. Leave several nights between frames to pick it out.
+
+## MP 136199
+Sources: https://en.wikipedia.org/wiki/Eris_(dwarf_planet), https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=136199, https://ssd.jpl.nasa.gov/horizons/
+
+The dwarf planet whose discovery in 2005 cost Pluto its place as a planet. It is slightly smaller than Pluto, and heavier.
+
+- Magnitude 18.7: a 200 mm telescope can record it in a good sky, with many frames stacked.
+- It is so slow that the first search for it missed it. Leave several nights between frames.
+
+## MP 136472
+Sources: https://en.wikipedia.org/wiki/Makemake, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=136472, https://ssd.jpl.nasa.gov/horizons/
+
+The second-brightest object beyond Neptune, after Pluto, at magnitude 17.0. Found in 2005, and a dwarf planet.
+
+- It moves slowly. Leave several nights between frames to pick it out.
+- Its brightness hardly changes as it turns, by 0.03 magnitude.
+
+## MP 137108
+Sources: https://en.wikipedia.org/wiki/(137108)_1999_AN10, https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=137108, https://ssd.jpl.nasa.gov/horizons/
+
+A near-Earth asteroid that passes on 7 August 2027 at 390,000 km, about as far as the Moon.
+
+- It reaches about magnitude 7.5 for a few hours, and stays brighter than magnitude 11 for only about a day and a half.
+- On 7 August it goes from Orion at 0h UT to Pegasus at 9h, when it's brightest, and Vulpecula at 18h.
+- At its closest it moves 13° an hour. Use a wide field and short exposures, or let it trail.
+- Its size isn't measured: estimates run from 0.8 to 1.8 km.

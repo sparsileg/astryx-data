@@ -231,7 +231,8 @@ the app reads; `catalogues`, the kept catalogues of the catalogue table in
 display order, each with its `name`, designation `prefixes`, display `rank`
 and `count`; `renames`, each former target name with the name it has now
 (from `manual/renames.csv`), so the app finds data saved under the old
-one; `notesFilename`, the file of imaging notes that goes with the CSV;
+one; `diameters`, planets' and minor planets' diameters in km (from
+`manual/diameters.csv`), for their angular size; `notesFilename`, the file of imaging notes that goes with the CSV;
 and `generated` and `sources` (source versions) for people. `format`
 (set in `bin/sources.py`) is
 raised only when the CSV changes in a way older apps can't read; they then
@@ -382,3 +383,8 @@ into `CL+EN` (emission nebula) and `CL+RN` (reflection nebula) (astryx
 `manual/nebula_types.csv` gives every one its kind, and the build stops at
 one left without. The CSV's columns are unchanged; `format` stays 3, and an
 Astryx before 1.135.0 shows the two codes as they are.
+
+**v17 (December 2026).** `targets-meta.json` gains `diameters`, from
+`manual/diameters.csv`, which has a row for every planet and minor planet
+(astryx #548). The build stops at one left without. `format` stays 3: an
+older Astryx ignores them.

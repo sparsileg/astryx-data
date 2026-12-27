@@ -202,7 +202,7 @@ fi
 step "5. Install into src/data/"
 mkdir -p "$DATA"
 "$PY" bin/target_notes.py export manual/target-notes.md "$OUT/$TARGET_FILE" > "$OUT/$NOTES_FILE"
-"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv "$OUT/$TARGET_FILE" "$OUT/$NOTES_FILE" "$EPOCH" > "$OUT/targets-meta.json"
+"$PY" bin/sources.py meta original/sources.json manual/catalogues.csv manual/renames.csv manual/diameters.csv "$OUT/$TARGET_FILE" "$OUT/$NOTES_FILE" "$EPOCH" > "$OUT/targets-meta.json"
 cp "$OUT/$TARGET_FILE" "$OUT/$NOTES_FILE" "$OUT/targets-meta.json" "$DATA/"
 for old in "$DATA"/astryx-targets-*.csv "$DATA"/astryx-target-notes-*.json; do
     case "$(basename "$old")" in

@@ -567,7 +567,8 @@ moved from member galaxies (NGC 3745, NGC 6027, NGC 7317) to the groups.
 
 **Planet.** The seven major planets, Mercury to Neptune, in
 `manual/planets.csv` (astryx #464), type `PLNET`. The Object is the
-planet's name, with no Common name. RA and Dec are 0 and Const is empty:
+planet's name, with no Common name. Diameters (`manual/diameters.csv`) are
+JPL's equatorial ones, Saturn's without the rings. RA and Dec are 0 and Const is empty:
 the app works out their positions from JPL's approximate planetary
 elements. Mag is the planet at its brightest.
 
